@@ -90,6 +90,138 @@
       "intervalMinutes": 15,
       "enabled": true,
       "firstSync": "future"
+    },
+    {
+      "id": "fvt-systeme-agone",
+      "name": "Système Agone",
+      "url": "https://github.com/Dellatosa/Agone/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-systeme-wallow-wide",
+      "name": "Système Wallow Wide",
+      "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-module-expanse-ui",
+      "name": "Module expanse-ui",
+      "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-systeme-dune-2d20-dellatosa",
+      "name": "Système Dune 2D20 Dellatosa",
+      "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-systeme-vampire-5ed",
+      "name": "Système Vampire 5ed",
+      "url": "https://github.com/WoD5E-Developers/wod5e/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-systeme-legends-of-the-five-rings",
+      "name": "Système Legends of the Five Rings",
+      "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-systeme-shadowrun-6",
+      "name": "Système Shadowrun 6",
+      "url": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-systeme-penombre",
+      "name": "Système Pénombre",
+      "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-module-campaign-codex",
+      "name": "Module Campaign Codex",
+      "url": "https://github.com/xthesaintx/cc13/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-module-sra2-enhancements",
+      "name": "Module SRA2 Enhancements",
+      "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-systeme-shadowrun-anarchy-ii",
+      "name": "Système Shadowrun Anarchy II",
+      "url": "https://github.com/VincentVk9373/sra2/releases.atom",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
+    },
+    {
+      "id": "fvt-carter",
+      "name": "Carter",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
+      "collectionIds": [
+        "foundry"
+      ],
+      "intervalMinutes": 15,
+      "enabled": true,
+      "firstSync": "future"
     }
   ],
   "destinations": [
