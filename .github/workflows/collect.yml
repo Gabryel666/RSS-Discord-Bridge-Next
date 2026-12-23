@@ -36,8 +36,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git worktree add --detach "$STATE_DIR" HEAD
           if git ls-remote --exit-code --heads origin runtime >/dev/null; then
-            git fetch origin runtime
-            git -C "$STATE_DIR" checkout -B runtime FETCH_HEAD
+            git fetch origin refs/heads/runtime:refs/remotes/origin/runtime
+            git -C "$STATE_DIR" checkout -B runtime refs/remotes/origin/runtime
           else
             git -C "$STATE_DIR" switch --orphan runtime
           fi
