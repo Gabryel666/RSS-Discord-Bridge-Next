@@ -1,20 +1,27 @@
 'use strict';
-const $=s=>document.querySelector(s), storageKey='rdb-next-demo-v1';
+const $=s=>document.querySelector(s), desktop=Boolean(window.__TAURI__?.core?.invoke), invoke=(name,args)=>window.__TAURI__.core.invoke(name,args), storageKey=desktop?'rdb-next-desktop-v1':'rdb-next-demo-v1';
+if(desktop)document.body.classList.add('desktop');
 const safeStorage={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}},remove(k){try{localStorage.removeItem(k)}catch{}}};
 let cfg=structuredClone(window.DEMO), localChanges=Boolean(safeStorage.get(storageKey)),advanced=safeStorage.get(storageKey+'-advanced')==='true';
 try{if(localChanges){const data=JSON.parse(safeStorage.get(storageKey));if(data?.schemaVersion===1&&['sources','collections','destinations','rules'].every(k=>Array.isArray(data[k])))cfg=data;else localChanges=false}}catch{localChanges=false}
 document.body.classList.toggle('dark',safeStorage.get(storageKey+'-theme')==='dark');
 let current='overview',settingsPage='general',query='',runtime=null,runtimeMessage='Lecture du journal GitHub…',token='',remoteSha='',dirty=false,remoteBusy=false,secretNames=null,secretMessage='',editorAction=null;
 const pageMatch=location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i),pathRepo=location.pathname.split('/').filter(Boolean)[0];
-const repo=pageMatch&&/^[a-z0-9_.-]+$/i.test(pathRepo||'')?pageMatch[1]+'/'+pathRepo:'Gabryel666/RSS-Discord-Bridge-Next';
-const api='https://api.github.com/repos/'+repo,raw='https://raw.githubusercontent.com/'+repo;
+let repo=pageMatch&&/^[a-z0-9_.-]+$/i.test(pathRepo||'')?pageMatch[1]+'/'+pathRepo:'Gabryel666/RSS-Discord-Bridge-Next';
+const repoValid=s=>/^[a-z0-9_.-]+\/[a-z0-9_.-]+$/i.test(s)&&s.split('/').every(p=>p!=='.'&&p!=='..');
+if(desktop&&repoValid(safeStorage.get(storageKey+'-repo')||''))repo=safeStorage.get(storageKey+'-repo');
+const api=()=> 'https://api.github.com/repos/'+repo,raw=()=> 'https://raw.githubusercontent.com/'+repo;
+let revision=0,saveTimer=null;
+const authState=()=>token?'connected':'guest';
+async function nativeResponse(name,args){try{const r=await invoke(name,args);return {ok:r.status>=200&&r.status<300,status:r.status,json:async()=>JSON.parse(r.body)}}catch(e){throw Error(String(e))}}
 const dateFormat=v=>v&&!Number.isNaN(Date.parse(v))?new Date(v).toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short'}):'—';
 const defaults={format:'embed',color:'#41634f',prefix:'',showSource:true,showDescription:true,showDate:true,showImage:true};
 const styleOf=c=>({...defaults,...c?.style});
 const nav=[['overview','◫','Vue d’ensemble'],['sources','◉','Sources'],['publications','▤','Publications'],['settings','⚙','Paramètres']];
+let sourceCollection='',sourceHealth='',publicationCollection='',publicationQuery='',publicationMode='cards';
 function el(tag,props={},...children){const n=document.createElement(tag);for(const [k,v] of Object.entries(props)){if(v===null||v===undefined)continue;if(k==='class')n.className=v;else if(k.startsWith('on'))n.addEventListener(k.slice(2),v);else n.setAttribute(k,v)}for(const child of children.flat(Infinity))n.append(child instanceof Node?child:document.createTextNode(String(child??'')));return n}
 function notify(text){const t=$('#toast');t.textContent=text;t.hidden=false;clearTimeout(notify.timer);notify.timer=setTimeout(()=>t.hidden=true,4500)}
-function markChanged(){if(token){dirty=true;updateHeader();return}localChanges=true;safeStorage.set(storageKey,JSON.stringify(cfg));}
+function markChanged(){if(token){dirty=true;revision++;updateHeader();if(desktop)scheduleSave();return}localChanges=true;safeStorage.set(storageKey,JSON.stringify(cfg));}
 function pill(text,off=false){return el('span',{class:'pill'+(off?' off':'')},text)}
 function button(text,onclick,cls='secondary small',disabled=false){return el('button',{class:cls,onclick,type:'button',disabled:disabled?'':null},text)}
 function heading(title,subtitle,action){return el('div',{class:'heading'},el('div',{},el('h1',{},title),el('p',{class:'sub'},subtitle)),action||'')}
@@ -39,20 +46,21 @@ function directRouting(){
  cfg.rules=rules;
 }
 function updateHeader(){
- $('#sync').hidden=!token;$('#sync').disabled=!dirty||remoteBusy;
- $('#notice').textContent=token?'Connecté à '+repo+' · '+(dirty?'modifications à enregistrer':'configuration synchronisée')+' · Publications automatiques désactivées.':'Lecture seule GitHub · Publications automatiques désactivées. Les changements de configuration restent locaux sans connexion.';
+ $('#sync').hidden=!token||desktop&&!dirty;$('#sync').disabled=!dirty||remoteBusy;$('#sync').textContent=desktop?'Réessayer l’enregistrement':'Enregistrer sur GitHub';
+ $('#connection-status').textContent=token?(remoteBusy?'Synchronisation…':dirty?'Modifications en attente':'GitHub connecté'):'Non connecté';$('#connection-status').classList.toggle('online',!!token);
+ $('#notice').textContent=token?'Connecté à '+repo+' · '+(remoteBusy?'enregistrement en cours':dirty?'modifications à enregistrer':'configuration synchronisée')+' · Publications automatiques désactivées.':'Lecture seule GitHub · Publications automatiques désactivées. Les changements de configuration restent locaux sans connexion.';
  $('#mode').textContent=advanced?'Mode simple':'Mode avancé';
 }
 async function loadRuntime(){
- if(!token&&!localChanges)try{const r=await fetch(raw+'/main/config/live.json',{cache:'no-store'});if(r.ok){const d=await r.json();if(validConfig(d)&&!token&&!localChanges)cfg=d}}catch{}
- try{const r=await fetch(raw+'/runtime/status.json',{cache:'no-store'});if(!r.ok)throw Error();const d=await r.json();if(d.schemaVersion!==1||!Array.isArray(d.articles)||!d.sources)throw Error();runtime=d;runtimeMessage='Dernière collecte : '+dateFormat(d.updatedAt)}catch{runtimeMessage='Journal momentanément indisponible.'}
+ if(!token&&!localChanges)try{const r=desktop?await nativeResponse('github_request',{repo,path:'/contents/config/live.json?ref=main',method:'GET',authenticated:false}):await fetch(raw()+'/main/config/live.json',{cache:'no-store'});if(r.ok){const p=await r.json(),d=desktop?JSON.parse(decode64(p.content)):p;if(validConfig(d)&&!token&&!localChanges)cfg=d}}catch{}
+ try{const r=desktop?await nativeResponse('github_request',{repo,path:'/contents/status.json?ref=runtime',method:'GET',authenticated:!!token}):await fetch(raw()+'/runtime/status.json',{cache:'no-store'});if(!r.ok)throw Error();const d=await r.json();if(d.schemaVersion!==1||!Array.isArray(d.articles)||!d.sources)throw Error();runtime=d;runtimeMessage='Dernière collecte : '+dateFormat(d.updatedAt)}catch{runtimeMessage='Journal momentanément indisponible.'}
  if(!$('#editor').open)draw()
 }
 const authHeaders=(secret=token)=>({'Authorization':'Bearer '+secret,'Accept':'application/vnd.github+json','Content-Type':'application/json','X-GitHub-Api-Version':'2022-11-28'});
 const decode64=s=>new TextDecoder().decode(Uint8Array.from(atob(s),x=>x.charCodeAt(0)));
 function encode64(s){let binary='';for(const b of new TextEncoder().encode(s))binary+=String.fromCharCode(b);return btoa(binary)}
 async function github(path,opts={}){
- const response=await fetch(api+path,{...opts,headers:authHeaders(),cache:'no-store'});
+ const response=desktop?await nativeResponse('github_request',{repo,path,method:opts.method||'GET',body:opts.body||null,authenticated:!!token}):await fetch(api()+path,{...opts,headers:authHeaders(),cache:'no-store'});
  if(!response.ok)throw Error('GitHub : HTTP '+response.status+'. Vérifiez les autorisations du jeton.');
  return response;
 }
@@ -60,28 +68,49 @@ async function refreshSecrets(){
  if(!token)return;
  try{const all=new Set();for(let page=1;page<=10;page++){const res=await github('/actions/secrets?per_page=100&page='+page);const d=await res.json();for(const secret of d.secrets||[])all.add(secret.name);if((d.secrets||[]).length<100)break;}secretNames=all;secretMessage=''}catch{secretNames=null;secretMessage='Statut des secrets indisponible. Autorisation Secrets requise.'}
 }
+async function acceptConnection(response){
+ if(!response.ok)throw Error('Connexion impossible (HTTP '+response.status+').');
+ const p=await response.json(),d=JSON.parse(decode64(p.content));if(!validConfig(d))throw Error('Configuration incompatible.');
+ remoteSha=p.sha;cfg=d;dirty=false;localChanges=false;safeStorage.remove(storageKey);await refreshSecrets();
+}
 function connectDialog(){
  openEditor('Connexion GitHub',[
- el('p',{class:'sub'},'Créez un jeton fine-grained limité à ce dépôt : Contents (lecture/écriture), Secrets (lecture/écriture), Actions (lecture/écriture pour le message de test). Il reste uniquement en mémoire.'),
+ desktop?field('repo','Dépôt GitHub (propriétaire/nom)','text',repo,{required:''}):'',
+ el('p',{class:'sub'},'Créez un jeton fine-grained limité à ce dépôt : Contents, Secrets et Actions (lecture/écriture). '+(desktop?'Il sera conservé dans le gestionnaire d’identifiants Windows et ne sera pas retourné à l’interface.':'Il reste uniquement en mémoire.')),
  el('a',{href:'https://github.com/settings/personal-access-tokens/new',target:'_blank',rel:'noopener noreferrer'},'Créer un jeton GitHub ↗'),
  field('token','Jeton GitHub','password','',{required:'',autocomplete:'off'})
  ],async f=>{
-  const secret=String(f.get('token')).trim();const response=await fetch(api+'/contents/config/live.json?ref=main',{headers:authHeaders(secret),cache:'no-store'});
+  const secret=String(f.get('token')).trim(),newRepo=desktop?String(f.get('repo')).trim():repo;
+  if(!repoValid(newRepo))throw Error('Dépôt invalide : propriétaire/nom.');
+  const response=desktop?await nativeResponse('github_connect',{repo:newRepo,token:secret}):await fetch(api()+'/contents/config/live.json?ref=main',{headers:authHeaders(secret),cache:'no-store'});
   if(!response.ok)throw Error('Connexion impossible (HTTP '+response.status+').');
-  const p=await response.json(),d=JSON.parse(decode64(p.content));if(!validConfig(d))throw Error('Configuration incompatible.');
-  token=secret;remoteSha=p.sha;cfg=d;dirty=false;$('#editor-fields input[name=token]').value='';await refreshSecrets();notify('Configuration GitHub chargée.');
+  repo=newRepo;token=desktop?'native':secret;
+  try{await acceptConnection(response)}catch(e){token='';throw e}
+  if(desktop)safeStorage.set(storageKey+'-repo',repo);
+  $('#editor-fields input[name=token]').value='';notify('Configuration GitHub chargée.');await loadRuntime();
  },'Connecter');
 }
+async function restoreConnection(){
+ if(!desktop)return;
+ try{if(await invoke('github_has_token',{repo})){token='native';await acceptConnection(await github('/contents/config/live.json?ref=main'));notify('Connexion GitHub restaurée.')}}catch(e){token='';notify('Connexion à vérifier : '+e.message)}finally{draw()}
+}
+async function disconnect(){
+ if(remoteBusy){notify('Attendez la fin de la synchronisation.');return}
+ if(dirty&&!confirm('Abandonner les modifications non enregistrées ?'))return;
+ if(desktop)try{await invoke('github_disconnect',{repo})}catch(e){notify(String(e));return}
+ clearTimeout(saveTimer);token='';remoteSha='';dirty=false;secretNames=null;cfg=structuredClone(window.DEMO);try{const s=safeStorage.get(storageKey);if(s)cfg=JSON.parse(s)}catch{}draw();loadRuntime();
+}
+function scheduleSave(){clearTimeout(saveTimer);saveTimer=setTimeout(()=>saveRemote(),250)}
 async function saveRemote(){
  if(!token||!dirty||remoteBusy)return;
- if(!confirm('Enregistrer la configuration dans le dépôt public '+repo+' ? Les URL de flux et les noms seront publics.'))return;
- remoteBusy=true;updateHeader();
+ if(!desktop&&!confirm('Enregistrer la configuration dans le dépôt '+repo+' ? Les URL de flux et les noms peuvent être publics.'))return;
+ const savingRevision=revision;let saved=false;remoteBusy=true;updateHeader();
  try{
   const response=await github('/contents/config/live.json',{method:'PUT',body:JSON.stringify({message:'Update feed configuration from dashboard',content:encode64(JSON.stringify(cfg,null,2)+'\n'),sha:remoteSha,branch:'main'})});
-  const data=await response.json();remoteSha=data.content.sha;dirty=false;notify('Configuration enregistrée. Collecte déclenchée par GitHub.')
- }catch(e){notify(e.message+' En cas de conflit, reconnectez-vous.')}finally{remoteBusy=false;updateHeader();draw()}
+  const data=await response.json();remoteSha=data.content.sha;dirty=revision!==savingRevision;saved=true;notify('Configuration enregistrée. Collecte déclenchée par GitHub.');
+ }catch(e){notify(e.message+' Les changements restent en attente. En cas de conflit, reconnectez-vous après avoir exporté votre configuration.')}finally{remoteBusy=false;updateHeader();if(!$('#editor').open)draw();if(saved&&dirty&&desktop)scheduleSave()}
 }
-function localOrRemote(){return token?'Modification préparée · pensez à enregistrer sur GitHub.':'Modifications enregistrées dans ce navigateur.'}
+function localOrRemote(){return token?(desktop?'Enregistrement automatique sur GitHub…':'Modification préparée · pensez à enregistrer sur GitHub.'):'Modifications enregistrées dans ce navigateur.'}
 function destinationNames(s){return [...new Set(routingFor(s).map(r=>cfg.destinations.find(d=>d.id===r.destinationId)?.name).filter(Boolean))]}
 function lastArticle(s){
  const value=runtime?.sources?.[s.id]?.lastArticleAt;
@@ -174,7 +203,7 @@ function setupSettings(v){
  const tabs=[['general','Général'],['collections','Collections et design'],['destinations','Destinations Discord']];
  v.append(heading('Paramètres','Configuration des collections, salons et accès GitHub.'),el('div',{class:'settings-tabs'},...tabs.map(([id,label])=>button(label,()=>{settingsPage=id;draw()},settingsPage===id?'tab active':'tab'))));
  if(settingsPage==='general'){
-  v.append(el('section',{class:'card form-section'},el('h2',{},'Connexion GitHub'),el('p',{class:'sub'},token?'Configuration de '+repo:'Connectez votre dépôt pour synchroniser vos sources et gérer les secrets.'),el('div',{class:'actions'},token?button('Déconnecter',()=>{if(dirty&&!confirm('Abandonner les modifications non enregistrées ?'))return;token='';remoteSha='';dirty=false;secretNames=null;cfg=structuredClone(window.DEMO);try{const s=safeStorage.get(storageKey);if(s)cfg=JSON.parse(s)}catch{}draw();loadRuntime()}):button('Connecter GitHub',connectDialog,'primary')),el('p',{class:'sub'},'Les flux et les noms sont publics. Seuls les webhooks chiffrés sont stockés dans GitHub Secrets.')),
+  v.append(el('section',{class:'card form-section'},el('h2',{},'Connexion GitHub'),el('p',{class:'sub'},token?'Configuration de '+repo:'Connectez votre dépôt pour synchroniser vos sources et gérer les secrets.'),el('div',{class:'actions'},token?button('Déconnecter',disconnect):button('Connecter GitHub',connectDialog,'primary')),el('p',{class:'sub'},desktop?'Connexion restaurée automatiquement sur ce profil Windows. La configuration est enregistrée directement sur GitHub.':'Les flux et les noms sont publics. Seuls les webhooks chiffrés sont stockés dans GitHub Secrets.')),
   el('section',{class:'card form-section'},el('h2',{},'Sauvegarde'),el('p',{class:'sub'},'Exportez vos collections, sources et destinations, sans aucun secret.'),el('div',{class:'actions'},button('Exporter JSON',()=>{const a=el('a',{download:'rdb-next-config.json',href:URL.createObjectURL(new Blob([JSON.stringify(cfg,null,2)],{type:'application/json'}))});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}),button('Réinitialiser la démo',()=>{if(token){notify('Déconnectez GitHub avant de réinitialiser.');return}if(confirm('Effacer les changements locaux ?')){cfg=structuredClone(window.DEMO);localChanges=false;safeStorage.remove(storageKey);draw();loadRuntime()}}))))
  }else if(settingsPage==='collections'){
   v.append(el('div',{class:'section-head'},el('h2',{},'Collections'),button('Nouvelle collection',()=>editCollection(),'primary')),el('div',{class:'grid collection-grid'},...cfg.collections.map(c=>{
@@ -190,18 +219,18 @@ function setupSettings(v){
  }
 }
 function sourceTable(v){
- const search=el('input',{placeholder:'Rechercher une source…','aria-label':'Rechercher une source'});search.value=query;const tbody=el('tbody');
- function renderRows(){tbody.replaceChildren(...cfg.sources.filter(s=>(s.name+' '+s.url).toLowerCase().includes(query.toLowerCase())).map(s=>{
+ const search=el('input',{placeholder:'Rechercher une source…','aria-label':'Rechercher une source'});search.value=query;const tbody=el('tbody'),collectionFilter=select('sourceCollection',[['','Toutes les collections'],...cfg.collections.map(c=>[c.id,c.name])],sourceCollection),healthFilter=select('sourceHealth',[['','Tous les états'],['ok','Opérationnelles'],['error','En erreur'],['paused','En pause']],sourceHealth);collectionFilter.setAttribute('aria-label','Filtrer les collections');healthFilter.setAttribute('aria-label','Filtrer les états');
+ function renderRows(){tbody.replaceChildren(...cfg.sources.filter(s=>(s.name+' '+s.url).toLowerCase().includes(query.toLowerCase())&&(!sourceCollection||s.collectionIds.includes(sourceCollection))&&(!sourceHealth||(sourceHealth==='paused'?!s.enabled:s.enabled&&runtime?.sources?.[s.id]?.status===sourceHealth))).map(s=>{
  const health=runtime?.sources?.[s.id],status=health?.status==='ok'?'Collecté '+dateFormat(health.lastCheck):health?.error||'En attente';
- return el('tr',{},el('td',{},el('div',{class:'source-name'},s.name),el('div',{class:'source-url',title:s.url},s.url)),el('td',{},s.collectionIds.map(id=>cfg.collections.find(c=>c.id===id)?.name).filter(Boolean).join(', ')||'—'),el('td',{},destinationNames(s).map(n=>pill(n)),destinationNames(s).length?'':'—'),el('td',{},dateFormat(lastArticle(s))),el('td',{},s.intervalMinutes+' min'),el('td',{},pill(s.enabled?'Active':'Pause',!s.enabled),el('div',{class:'source-url'},status)),el('td',{},button('Actions',()=>openSource(s))))
+ return el('tr',{},el('td',{},el('div',{class:'source-name'},s.name),el('div',{class:'source-url',title:s.url},s.url)),el('td',{},s.collectionIds.map(id=>cfg.collections.find(c=>c.id===id)?.name).filter(Boolean).join(', ')||'—'),el('td',{},destinationNames(s).map(n=>pill(n)),destinationNames(s).length?'':'—'),el('td',{},dateFormat(lastArticle(s))),el('td',{},s.intervalMinutes+' min'),el('td',{},pill(s.enabled?(health?.status==='error'?'Erreur':'Active'):'Pause',!s.enabled||health?.status==='error'),el('div',{class:'source-url'},status)),el('td',{},button('Actions',()=>openSource(s))))
  }));if(!tbody.children.length)tbody.append(el('tr',{},el('td',{colspan:'7',class:'empty'},'Aucune source trouvée.')))}
- search.addEventListener('input',()=>{query=search.value;renderRows()});renderRows();
- v.append(heading('Sources','Vos flux et leurs destinations Discord.',button('Ajouter une source',()=>openSource(),'primary')),panel(el('div',{class:'panel-head'},search,el('span',{class:'muted'},cfg.sources.length+' sources')),el('div',{class:'table-wrap'},el('table',{},el('thead',{},el('tr',{},...['Source','Collection','Destinations','Dernier article','Fréquence','État',''].map(x=>el('th',{},x)))),tbody))))
+ search.addEventListener('input',()=>{query=search.value;renderRows()});collectionFilter.onchange=()=>{sourceCollection=collectionFilter.value;renderRows()};healthFilter.onchange=()=>{sourceHealth=healthFilter.value;renderRows()};renderRows();
+ v.append(heading('Sources','Vos flux et leurs destinations Discord.',button('Ajouter une source',()=>openSource(),'primary')),panel(el('div',{class:'panel-head filter-bar'},search,collectionFilter,healthFilter,el('span',{class:'muted'},cfg.sources.length+' sources')),el('div',{class:'table-wrap'},el('table',{},el('thead',{},el('tr',{},...['Source','Collection','Destinations','Dernier article','Fréquence','État',''].map(x=>el('th',{},x)))),tbody))))
 }
 function displayPublications(v){
- const entries=runtime?.articles||[],search=el('input',{placeholder:'Rechercher un article…','aria-label':'Rechercher un article'}),results=el('div',{});
+ const entries=runtime?.articles||[],search=el('input',{placeholder:'Rechercher un article…','aria-label':'Rechercher un article'}),results=el('div',{class:'publications '+publicationMode}),collectionFilter=select('publicationCollection',[['','Toutes les collections'],...cfg.collections.map(c=>[c.id,c.name])],publicationCollection),count=el('span',{class:'muted'});search.value=publicationQuery;collectionFilter.setAttribute('aria-label','Filtrer les publications par collection');
  function render(){
-  const q=search.value.toLowerCase(),found=entries.filter(a=>(a.title+' '+a.sourceName+' '+a.description).toLowerCase().includes(q));
+  const q=search.value.toLowerCase(),found=entries.filter(a=>(a.title+' '+a.sourceName+' '+a.description).toLowerCase().includes(q)&&(!publicationCollection||cfg.sources.find(s=>s.id===a.sourceId)?.collectionIds.includes(publicationCollection)));count.textContent=found.length+' article(s) · '+runtimeMessage;results.className='publications '+publicationMode;
   results.replaceChildren(...found.map(a=>{
    const s=cfg.sources.find(s=>s.id===a.sourceId),c=cfg.collections.find(c=>s?.collectionIds.includes(c.id));let href;try{const u=new URL(a.link);if(['http:','https:'].includes(u.protocol))href=u.href}catch{}
    const card=el('article',{class:'entry article'},el('div',{class:'article-copy'},el('div',{class:'article-meta'},el('span',{},a.sourceName+' · '+dateFormat(a.publishedAt||a.observedAt)),c?pill(c.name):'',pill(a.baseline?'Historique initial':'Détecté')),href?el('a',{href,target:'_blank',rel:'noopener noreferrer',class:'article-title'},a.title):el('strong',{},a.title),el('p',{},a.description||''),el('div',{class:'actions'},...(a.routes||[]).map(r=>pill((cfg.destinations.find(d=>d.id===r.destinationId)?.name||r.destinationId)+' · '+(r.status==='filtered'?'Filtré':'Simulation'),r.status==='filtered')))));
@@ -213,18 +242,21 @@ function displayPublications(v){
   }));
   if(!found.length)results.append(el('div',{class:'empty'},entries.length?'Aucun article correspondant.':runtime?'Aucun article collecté pour le moment.':runtimeMessage))
  }
- search.addEventListener('input',render);render();v.append(heading('Publications','Articles collectés dans vos flux publics.',button('Actualiser',loadRuntime)),panel(el('div',{class:'panel-head'},search,el('span',{class:'muted'},entries.length+' articles · '+runtimeMessage)),results))
+ search.addEventListener('input',()=>{publicationQuery=search.value;render()});collectionFilter.onchange=()=>{publicationCollection=collectionFilter.value;render()};render();v.append(heading('Publications','Le journal de votre veille, article par article.',button('Actualiser',loadRuntime)),panel(el('div',{class:'panel-head filter-bar'},search,collectionFilter,button(publicationMode==='cards'?'Vue liste':'Vue cartes',()=>{publicationMode=publicationMode==='cards'?'list':'cards';draw()}),count),results))
 }
 function draw(){
- updateHeader();$('#nav').replaceChildren(...nav.map(([id,icon,label])=>button(icon+'  '+label,()=>{current=id;query='';draw()},id===current?'active':'')));
+ updateHeader();$('.mode-label').textContent=nav.find(x=>x[0]===current)?.[2]||'Espace de veille';$('#nav').replaceChildren(...nav.map(([id,icon,label])=>el('button',{class:id===current?'active':'',type:'button',onclick:()=>{current=id;query='';draw()},'aria-current':id===current?'page':null},el('span',{class:'nav-icon','aria-hidden':'true'},icon),label)));
  const v=$('#view');v.replaceChildren();
  if(current==='sources')sourceTable(v);
  else if(current==='settings')setupSettings(v);
  else if(current==='publications')displayPublications(v);
  else{
-  v.append(heading('Vue d’ensemble','Votre veille, de la source au salon Discord.',button('Ajouter une source',()=>openSource(),'primary')),el('div',{class:'stats'},...[['Sources actives',runtime?.summary?.active??cfg.sources.filter(s=>s.enabled).length],['Articles collectés',runtime?.summary?.stored??'—'],['Sources en erreur',runtime?.summary?.errors??'—']].map(([label,num])=>el('div',{class:'card stat'},el('span',{class:'muted'},label),el('strong',{},num)))),panel(el('div',{class:'panel-head'},el('h2',{},'Sources de veille'),button('Actualiser le journal',loadRuntime)),...cfg.sources.slice(0,5).map(s=>el('div',{class:'entry'},el('strong',{},s.name),' ',pill(s.enabled?'Active':'Suspendue',!s.enabled),el('p',{},'Dernier article : '+dateFormat(lastArticle(s))+' · '+(runtime?.sources?.[s.id]?.status==='ok'?'Collecte réussie':runtime?.sources?.[s.id]?.error||'En attente'))))),el('p',{class:'sub'},runtimeMessage))
+  v.append(heading('Vue d’ensemble','Votre veille, de la source au salon Discord.',button('Ajouter une source',()=>openSource(),'primary')),el('div',{class:'stats'},...[['Sources actives',runtime?.summary?.active??cfg.sources.filter(s=>s.enabled).length],['Articles collectés',runtime?.summary?.stored??'—'],['Sources en erreur',runtime?.summary?.errors??'—']].map(([label,num])=>el('div',{class:'card stat'},el('span',{class:'muted'},label),el('strong',{},num)))),panel(el('div',{class:'panel-head'},el('h2',{},'Sources de veille'),button('Actualiser le journal',loadRuntime)),...cfg.sources.filter(s=>runtime?.sources?.[s.id]?.status==='error').concat(cfg.sources.filter(s=>runtime?.sources?.[s.id]?.status!=='error')).slice(0,6).map(s=>el('div',{class:'entry'},el('strong',{},s.name),' ',pill(s.enabled?'Active':'Suspendue',!s.enabled),el('p',{},'Dernier article : '+dateFormat(lastArticle(s))+' · '+(runtime?.sources?.[s.id]?.status==='ok'?'Collecte réussie':runtime?.sources?.[s.id]?.error||'En attente'))))),el('p',{class:'sub'},runtimeMessage))
  }
 }
 $('#mode').onclick=()=>{advanced=!advanced;safeStorage.set(storageKey+'-advanced',advanced);draw()};
 $('#theme').onclick=()=>{const dark=document.body.classList.toggle('dark');safeStorage.set(storageKey+'-theme',dark?'dark':'light')};
-$('#sync').onclick=saveRemote;draw();loadRuntime();
+$('#sync').onclick=saveRemote;$('#connection-status').onclick=()=>{current='settings';settingsPage='general';draw()};
+if(desktop)document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(a&&/^https?:/.test(a.href)){e.preventDefault();invoke('open_link',{url:a.href}).catch(x=>notify(String(x)))}});
+if(desktop)window.addEventListener('beforeunload',e=>{if(dirty||remoteBusy){e.preventDefault();e.returnValue=''}});
+draw();(async()=>{await restoreConnection();await loadRuntime()})();

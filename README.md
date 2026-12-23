@@ -4,13 +4,15 @@
 
 ### Your sources. Your channels. Your rules.
 
-*La veille RSS vers Discord, sans serveur ni IA.*
+*Votre veille, votre bureau. La collecte tourne sur GitHub, même PC éteint.*
 
-[![Ouvrir l’application](https://img.shields.io/badge/OUVRIR_L%E2%80%99APPLICATION-41634f?style=for-the-badge&logo=rss&logoColor=white)](https://gabryel666.github.io/RSS-Discord-Bridge-Next/)
+[![Windows Desktop](https://img.shields.io/badge/WINDOWS_DESKTOP-41634f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/desktop.yml)
 
-[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.3.0--alpha.1-41634f)
+[![Aperçu web](https://img.shields.io/badge/APER%C3%87U_WEB-24352b?style=flat-square&logo=rss)](https://gabryel666.github.io/RSS-Discord-Bridge-Next/)
 
-[**Accéder directement à l’application**](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) · [Documentation et code](https://github.com/Gabryel666/RSS-Discord-Bridge-Next) · [English ↓](#english)
+[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.4.0--alpha.1-41634f)
+
+[**Consulter l’aperçu web**](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) · [Documentation et code](https://github.com/Gabryel666/RSS-Discord-Bridge-Next) · [English ↓](#english)
 
 </div>
 
@@ -28,10 +30,20 @@
 - Sources actives, date du dernier article et diagnostic de collecte.
 - Habillage Discord par collection : couleur, présentation compacte ou enrichie, source, miniature et date.
 - Mode simple et mode avancé pour les filtres par destination.
-- Aucune installation locale nécessaire pour utiliser le tableau de bord.
-- Aucune IA et aucun serveur à maintenir.
+- Application Windows portable Tauri ; aperçu web disponible séparément.
+- Aucune IA, aucun serveur à maintenir pour la collecte.
 
-## Démarrer
+## Windows Desktop (alpha)
+
+1. Ouvrez [Windows Desktop sur GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/desktop.yml), choisissez la dernière compilation réussie et téléchargez l’artefact **RSS-Discord-Bridge-Next-Windows-x64**. Une session GitHub est nécessaire pour télécharger un artefact Actions.
+2. Décompressez l’archive et lancez `rss-discord-bridge-next.exe`. Windows 10/11 et WebView2 sont requis. L’alpha n'est pas signée ; vérifiez l'origine du fichier avant de l'exécuter.
+3. Dans Paramètres, connectez le dépôt (public ou privé) et fournissez une fois un jeton fine-grained limité à ce dépôt : Contents, Actions, Secrets en lecture/écriture. Le gestionnaire d’identifiants Windows conserve le jeton ; aucun fichier de configuration ni stockage navigateur ne reçoit le jeton. L'application n'utilise pas Windows Hello.
+4. Après connexion, chaque modification de configuration est enregistrée automatiquement. Un échec est signalé et peut être relancé. En cas de conflit, exportez vos réglages puis reconnectez-vous pour récupérer la dernière configuration.
+5. Fermez l'application : GitHub Actions continue de collecter avec les derniers réglages synchronisés. **La publication automatique des articles est encore désactivée.**
+
+La compilation Windows est automatisée ; la première distribution et la validation sur un PC Windows restent les étapes de cette alpha. Les mises à jour se téléchargent depuis GitHub, pas encore directement depuis l’application.
+
+## Aperçu web et configuration initiale
 
 1. [Ouvrez l’application](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) pour explorer le tableau de bord public.
 2. Pour votre propre instance, créez un fork public du dépôt, activez Actions puis GitHub Pages depuis la branche `main`, dossier `/docs`.
@@ -49,16 +61,18 @@
 flowchart LR
     A["RSS / Atom / YouTube"] --> B["GitHub Actions"]
     B --> C["Journal runtime"]
-    C --> D["GitHub Pages"]
+    C --> D["Desktop Tauri / aperçu web"]
     D --> E["Configuration main"]
     E --> B
     D --> F["GitHub Secrets"]
     F --> G["Test Discord"]
 ```
 
-Le moteur Node.js 24 vérifie les sources arrivées à échéance selon un planificateur à 15 minutes. GitHub Pages affiche le journal public de la branche `runtime`. L'application utilise une bibliothèque LibSodium intégrée localement : aucun script CDN pour le chiffrement.
+L’application Tauri utilise directement l’API GitHub, avec des opérations réseau limitées au dépôt et aux routes requises. L’aperçu web reste facultatif. Le moteur Node.js 24 vérifie les sources arrivées à échéance selon un planificateur à 15 minutes. GitHub Pages affiche le journal public de la branche `runtime`. L'application utilise une bibliothèque LibSodium intégrée localement : aucun script CDN pour le chiffrement.
 
 ## Développement
+
+Pour compiler Desktop sur Windows avec Rust, Node.js et les prérequis Tauri installés : `npx --yes @tauri-apps/cli@2 build --no-bundle`.
 
 ```sh
 npm ci --ignore-scripts

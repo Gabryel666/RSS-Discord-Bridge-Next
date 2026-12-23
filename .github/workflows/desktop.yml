@@ -1,0 +1,26 @@
+name: Windows Desktop
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src-tauri/**', 'docs/**', '.github/workflows/desktop.yml']
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Test native command restrictions
+        run: cargo test --manifest-path src-tauri/Cargo.toml
+      - name: Build Windows portable executable
+        run: npx --yes @tauri-apps/cli@2 build --no-bundle
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RSS-Discord-Bridge-Next-Windows-x64
+          path: src-tauri/target/release/rss-discord-bridge-next.exe
+          if-no-files-found: error
