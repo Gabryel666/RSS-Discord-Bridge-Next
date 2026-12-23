@@ -1,0 +1,29 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {parseFeed,publicAddress,checkUrl} from '../engine/fetch-feed.mjs';
+import {collect,emptyState} from '../engine/collector.mjs';
+const config=JSON.parse(await readFile(new URL('../config/live.json',import.meta.url)));
+test('RSS parser handles links, markup and date',async()=>{
+ const f=await parseFeed('<rss version="2.0"><channel><title>Test</title><link>https://example.org</link><description>Feed</description><item><title>A &amp; B</title><link>/a</link><description><![CDATA[<b>hello</b> world]]></description><pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>','https://example.org/feed');
+ assert.equal(f.items[0].title,'A & B');assert.equal(f.items[0].link,'https://example.org/a');assert.equal(f.items[0].description,'hello world');assert.equal(f.items[0].publishedAt,'2026-12-23T10:00:00.000Z')
+});
+test('Atom parser handles entries and proper ids',async()=>{
+ const a=await parseFeed('<feed xmlns="http://www.w3.org/2005/Atom"><title>Atom test</title><entry><id>urn:item:1</id><title>Video</title><link href="https://example.org/video"/><updated>2026-12-23T08:00:00Z</updated></entry></feed>','https://example.org/feed');
+ assert.equal(a.items.length,1);assert.equal(a.items[0].guid,'urn:item:1');assert.equal(a.items[0].link,'https://example.org/video')
+});
+test('private IPs and unsafe protocols blocked',()=>{for(const ip of ['127.0.0.1','10.0.0.1','169.254.169.254','192.168.1.1','::1','::ffff:127.0.0.1','fc00::1','fe80::1'])assert.equal(publicAddress(ip),false,ip);assert.equal(publicAddress('8.8.8.8'),true);for(const uri of ['file:///etc/passwd','http://user:password@example.org','http://example.org:8080'])assert.throws(()=>checkUrl(uri))});
+test('DTD and HTML rejected',async()=>{await assert.rejects(parseFeed('<!DOCTYPE rss SYSTEM "x"><rss/>','https://example.org'));await assert.rejects(parseFeed('<html>test</html>','https://example.org'))});
+test('collector records source status, baseline, conditional requests and duplicates',async()=>{
+ const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');const now=new Date('2026-12-23T10:00Z');let requests=0;
+ const a={title:'New',link:'https://example.org/article',description:'Test',publishedAt:null};
+ const f=async(_url,conditional)=>{requests++;if(requests===2)assert.equal(conditional.etag,'"abc"');return {items:[a],etag:'"abc"'}};
+ const first=await collect(single,emptyState(),{now,fetcher:f});assert.equal(first.summary.newArticles,1);assert.equal(first.articles[0].baseline,true);assert.equal(first.sources.fix.status,'ok');
+ const early=await collect(single,first,{now:new Date(+now+1000),fetcher:f});assert.equal(early.summary.checked,0);
+ const next=await collect(single,first,{now:new Date(+now+3600000),fetcher:f});assert.equal(next.summary.newArticles,0);assert.equal(next.articles.length,1);
+});
+test('failure leaves prior articles and does not expose raw exception',async()=>{
+ const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');
+ const state=await collect(single,emptyState(),{fetcher:async()=>{throw Error('sensitive raw data')}});
+ assert.equal(state.sources.fix.status,'error');assert.equal(state.summary.errors,1);assert.equal(state.sources.fix.error,'Flux indisponible ou XML invalide')
+});

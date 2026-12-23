@@ -1,0 +1,74 @@
+import http from 'node:http';
+import https from 'node:https';
+import {lookup} from 'node:dns/promises';
+import {isIP} from 'node:net';
+import ipaddr from 'ipaddr.js';
+import Parser from 'rss-parser';
+
+const MAX_BYTES = 3 * 1024 * 1024;
+const parser = new Parser({
+  customFields: {item: [['media:thumbnail','thumbnail'],['media:content','media'],['itunes:image','itunesImage']]},
+});
+export function publicAddress(address) {
+  try { return ipaddr.process(address).range() === 'unicast'; } catch { return false; }
+}
+export function checkUrl(raw) {
+  const u = new URL(raw);
+  if (!['http:','https:'].includes(u.protocol) || u.username || u.password ||
+      (u.port && u.port !== (u.protocol==='https:'?'443':'80')))
+    throw new Error('URL non autorisée : HTTP/HTTPS public uniquement, sans identifiants.');
+  return u;
+}
+async function resolvePublic(u) {
+  const hostname=u.hostname.replace(/^\[|\]$/g,'');
+  const results=isIP(hostname)?[{address:hostname,family:isIP(hostname)}]:await lookup(hostname,{all:true,verbatim:true});
+  if (!results.length || results.some(x=>!publicAddress(x.address))) throw new Error('Adresse réseau privée ou réservée interdite.');
+  return results[0];
+}
+function request(u,ip,headers){
+  return new Promise((resolve,reject)=>{
+    const lib=u.protocol==='https:'?https:http;
+    const req=lib.get(u,{headers:{'User-Agent':'RSS-Discord-Bridge-Next/0.2 (+https://github.com/Gabryel666/RSS-Discord-Bridge-Next)','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, */*;q=0.1','Accept-Encoding':'identity',...headers},autoSelectFamily:false,lookup:(_host,options,cb)=>options.all?cb(null,[ip]):cb(null,ip.address,ip.family)},res=>{
+      const status=res.statusCode||0;
+      if ([301,302,303,307,308].includes(status)||status===304||status!==200){res.destroy();resolve({status,headers:res.headers});return}
+      if (res.headers['content-encoding'] && res.headers['content-encoding']!=='identity'){res.destroy();reject(new Error('Encodage de réponse non pris en charge.'));return;}
+      let size=0; const chunks=[];
+      res.on('data',chunk=>{size+=chunk.length;if(size>MAX_BYTES){req.destroy(new Error('Flux trop volumineux (3 Mio maximum).'));return;}chunks.push(chunk)});
+      res.on('error',reject);res.on('end',()=>resolve({status,headers:res.headers,body:Buffer.concat(chunks).toString('utf8')}));
+    });
+    const timer=setTimeout(()=>req.destroy(new Error('Délai de téléchargement dépassé.')),12000);
+    req.on('error',reject); req.on('close',()=>clearTimeout(timer));
+  });
+}
+export async function fetchFeed(raw,conditional={}){
+  let u=checkUrl(raw);let headers={};
+  if(conditional.etag)headers['If-None-Match']=conditional.etag;
+  if(conditional.lastModified)headers['If-Modified-Since']=conditional.lastModified;
+  for(let n=0;n<5;n++){
+    const ip=await resolvePublic(u);
+    const r=await request(u,ip,headers);
+    if([301,302,303,307,308].includes(r.status)){
+      if(!r.headers.location)throw Error('Redirection sans destination.');
+      const next=checkUrl(new URL(r.headers.location,u).href);
+      if(next.origin!==u.origin)headers={};
+      u=next;continue;
+    }
+    if(r.status===304)return {notModified:true,etag:r.headers.etag||conditional.etag,lastModified:r.headers['last-modified']||conditional.lastModified};
+    if(r.status!==200)throw Error('HTTP '+r.status);
+    const feed=await parseFeed(r.body,u.href);
+    return {...feed,etag:r.headers.etag,lastModified:r.headers['last-modified']};
+  }
+  throw Error('Trop de redirections.');
+}
+function clean(s,max){return String(s??'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim().slice(0,max)}
+function link(s,base){try{const u=new URL(s,base);return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password?u.href:''}catch{return ''}}
+export async function parseFeed(xml,base){
+  if(/<!DOCTYPE|<!ENTITY/i.test(xml))throw Error('Déclaration XML DTD ou ENTITY interdite.');
+  if(!/<(?:[\w-]+:)?(?:rss|feed|RDF)(?:\s|>)/i.test(xml))throw Error('Le document ne ressemble pas à un flux RSS ou Atom.');
+  const result=await parser.parseString(xml);
+  const items=(result.items||[]).slice(0,200).map(x=>{
+    const d=x.isoDate||x.pubDate;const time=d?Date.parse(d):NaN;
+    return {title:clean(x.title,400)||'Sans titre',link:x.link?link(x.link,base):'',guid:clean(x.guid||x.id,1000),description:clean(x.contentSnippet||x.summary||x.content,1200),publishedAt:Number.isFinite(time)?new Date(time).toISOString():null,categories:(x.categories||[]).filter(s=>typeof s==='string').slice(0,20).map(s=>clean(s,100))};
+  });
+  return {title:clean(result.title,200),items};
+}

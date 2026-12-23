@@ -1,0 +1,51 @@
+name: Collect feeds (read-only preview)
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'config/live.json'
+      - 'engine/**'
+      - '.github/workflows/collect.yml'
+      - 'package-lock.json'
+permissions:
+  contents: write
+concurrency:
+  group: feed-collector
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - name: Collect and store public preview
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          STATE_DIR="$RUNNER_TEMP/rdb-runtime"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git worktree add --detach "$STATE_DIR" HEAD
+          if git ls-remote --exit-code --heads origin runtime >/dev/null; then
+            git fetch origin runtime
+            git -C "$STATE_DIR" checkout -B runtime FETCH_HEAD
+          else
+            git -C "$STATE_DIR" switch --orphan runtime
+          fi
+          args=()
+          if [ "$EVENT" != "schedule" ]; then args+=(--force); fi
+          node engine/collect.mjs config/live.json "$STATE_DIR/status.json" "${args[@]}"
+          git -C "$STATE_DIR" add status.json
+          if ! git -C "$STATE_DIR" diff --cached --quiet; then
+            git -C "$STATE_DIR" commit -m "Update public collection preview"
+            git -C "$STATE_DIR" push origin HEAD:runtime
+          fi

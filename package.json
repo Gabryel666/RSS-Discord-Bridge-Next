@@ -1,8 +1,19 @@
 {
   "name": "rss-discord-bridge-next",
-  "version": "0.1.0-alpha.1",
+  "version": "0.2.0-alpha.1",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=24" },
-  "scripts": { "test": "node --test", "migrate": "node engine/migrate.mjs", "preview": "node engine/preview.mjs" }
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "migrate": "node engine/migrate.mjs",
+    "preview": "node engine/preview.mjs",
+    "collect": "node engine/collect.mjs"
+  },
+  "dependencies": {
+    "ipaddr.js": "2.2.0",
+    "rss-parser": "3.13.0"
+  }
 }
