@@ -1,0 +1,3577 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23T15:36:50.881Z",
+  "sources": {
+    "fix": {
+      "name": "Le Fix",
+      "url": "https://lefix.di6dent.fr/feed",
+      "lastCheck": "2026-12-23T15:36:50.881Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-23T15:36:50.881Z",
+      "error": null,
+      "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
+      "lastModified": null,
+      "feedTitle": "Le Fix",
+      "itemCount": 10
+    },
+    "grog": {
+      "name": "Le Grog",
+      "url": "https://www.legrog.org/informations/syndication/accueil",
+      "lastCheck": "2026-12-23T15:36:50.881Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-23T15:36:50.881Z",
+      "error": null,
+      "etag": null,
+      "lastModified": null,
+      "feedTitle": "Guide du Rôliste Galactique : les dernières news du jeu de rôles",
+      "itemCount": 40
+    },
+    "cellule": {
+      "name": "La Cellule",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
+      "lastCheck": "2026-12-23T15:36:50.881Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-23T15:36:50.881Z",
+      "error": null,
+      "etag": null,
+      "lastModified": null,
+      "feedTitle": "Romaric Briand",
+      "itemCount": 15
+    },
+    "csb": {
+      "name": "Custom System Builder",
+      "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
+      "lastCheck": "2026-12-23T15:36:50.881Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-23T15:36:50.881Z",
+      "error": null,
+      "etag": "W/\"f43b473b7cfe544f0461514bac6fb515\"",
+      "lastModified": null,
+      "feedTitle": "Custom System Builder releases",
+      "itemCount": 100
+    }
+  },
+  "articles": [
+    {
+      "title": "Muter sans rester mute; l’interview de Lynkus.",
+      "link": "https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
+      "guid": "https://lefix.di6dent.fr/?p=32510",
+      "description": "Après s’être fait connaître comme meneur de jeu dans de nombreux actual plays, parmi lesquels TableQuest, OneQuest ou encore L’Agence, L’article Muter sans rester mute; l’interview de Lynkus. est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-21T06:38:45.000Z",
+      "categories": [
+        "Actu",
+        "Crowdfunding",
+        "Les autres",
+        "lynkus"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Hebdo du 21 décembre 2026",
+      "link": "https://www.legrog.org/grog/hebdo/21-12-2026",
+      "guid": "https://www.legrog.org/grog/hebdo/21-12-2026",
+      "description": "Alors que les jours sont au plus court, la nature tente tant bien que mal de s’endormir pour l’Hiver à venir. En tout cas, c’est ce qui est préconisé dans tout Atlas de Natural Fantasy. Mais la douceur des températures et le bruit des parades motorisées et lumineuses des humains à l’approche des fêtes n’invite guère au sommeil réparateur. À leur décharge, les humains sont rendus frénétiques que Trois Kobolds dans un Trenchcoat ont rapporté la nouvelle de la chute de la Comète de la Discorde. Tous rêvent déjà des trésors qu’ils pourraient trouver sous les sapins séculaires de Praedor. Ils vont jusqu’à tailler des plans sur la comète à partir des Armes & Armures et autres Anneaux & Objets Merveilleux qu’ils possèderont, peut-être, dans une semaine. Mais ces fous se leurrent tout seuls. Ils oublient que ces forêts sont le territoire des Beaver Kin et que ces derniers n’aiment pas que l’on touche à celles-ci, et encore moins à leurs savantes constructions. Les derniers qui ont tenté de faire une chasse au trésor dans cette vallée ont eu leur lot de Sueur Froide à Sueur-Sève. Pour ceux que les lumières de la lointaine comète n’aveuglent pas, ce phénomène est davantage un avertissement d",
+      "publishedAt": "2026-12-20T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/grog/hebdo/21-12-2026",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Atlas de Natural Fantasy",
+      "link": "https://www.legrog.org/jeux/fabula-ultima/atlas-de-natural-fantasy-fr",
+      "guid": "https://www.legrog.org/jeux/fabula-ultima/atlas-de-natural-fantasy-fr",
+      "description": "Don't Panic Games - Fabula Ultima. Interprétez des Gourmets, des Marchandes, des Floralistes, ou encore des Focalisatrices autour d'un feu de camp !",
+      "publishedAt": "2026-12-20T20:31:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/fabula-ultima/atlas-de-natural-fantasy-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Beaver Kin",
+      "link": "https://www.legrog.org/jeux/legend-in-the-mist/beaver-kin-en",
+      "guid": "https://www.legrog.org/jeux/legend-in-the-mist/beaver-kin-en",
+      "description": "Son of Oak - Legend in the Mist. Des hommes-castors pour en faire des aventuriers, des alliés ou des ennemis.",
+      "publishedAt": "2026-12-20T20:29:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/legend-in-the-mist/beaver-kin-en",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "André Meister",
+      "link": "https://www.legrog.org/biographies/andre-meister",
+      "guid": "https://www.legrog.org/biographies/andre-meister",
+      "description": "Ado, il a joué à GURPS, D&D, Shadowrun, Paranoïa et d'autres, notamment les jeux White Wolf. Il a travaillé sur de nombreux jeux comme Conan, OSD, The Expanse, Achtung ! Cthulhu...",
+      "publishedAt": "2026-12-19T16:33:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/andre-meister",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Andrea Tarzia",
+      "link": "https://www.legrog.org/biographies/andrea-uccio-tarzia",
+      "guid": "https://www.legrog.org/biographies/andrea-uccio-tarzia",
+      "description": "Il a découvert le JdR avec D&D3.5 avec famille et amis. Plus tard, il a travaillé pour Cubicle 7 et Games Workshop sur divers suppléments Warhammer ou Wrath & Glory.",
+      "publishedAt": "2026-12-19T15:20:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/andrea-uccio-tarzia",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Participafix du samedi 19 décembre 2026",
+      "link": "https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
+      "guid": "https://lefix.di6dent.fr/?p=32494",
+      "description": "Bonjour à toutes et à tous, La fin d’année approche, les financements se font de plus en plus rares et L’article Participafix du samedi 19 décembre 2026 est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-19T06:27:51.000Z",
+      "categories": [
+        "Actu",
+        "Crowdfunding",
+        "participafix"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "La Guerre du Jeu [chronique Würm Aventures]",
+      "link": "https://lefix.di6dent.fr/archives/la-guerre-du-jeu-chronique-wurm-aventures/",
+      "guid": "https://lefix.di6dent.fr/?p=32381",
+      "description": "Avertissement : je connais bien Manu Roudier. Pour tout dire, je suis même l’auteur d’un des scénarios de l’autre supplément L’article La Guerre du Jeu [chronique Würm Aventures] est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-18T07:02:43.000Z",
+      "categories": [
+        "Actu",
+        "Critiques",
+        "emmanuel roudier",
+        "ludospherik",
+        "Würm"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/la-guerre-du-jeu-chronique-wurm-aventures/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Fondu au Noir vous escorte en Al-Namrod",
+      "link": "https://lefix.di6dent.fr/archives/fondu-au-noir-vous-escorte/",
+      "guid": "https://lefix.di6dent.fr/?p=32385",
+      "description": "En fait, L’escorte, c’est le nom du nouveau projet JdR porté par l’association Fondu au Noir. Cette dernière, désormais bien L’article Fondu au Noir vous escorte en Al-Namrod est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-17T13:00:44.000Z",
+      "categories": [
+        "Actu",
+        "5E",
+        "fondu au noir"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/fondu-au-noir-vous-escorte/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Podcast One Shot N°128 : Donjons et Chatons, la Boite de Découverte",
+      "link": "https://www.youtube.com/watch?v=flyqd9ycXtI",
+      "guid": "yt:video:flyqd9ycXtI",
+      "description": "",
+      "publishedAt": "2026-12-17T12:35:47.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=flyqd9ycXtI",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Antre Monde poursuit son Trek",
+      "link": "https://lefix.di6dent.fr/archives/antre-monde-poursuit-son-trek/",
+      "guid": "https://lefix.di6dent.fr/?p=32360",
+      "description": "Cela fait un peu drôle à écrire mais, oui, incroyab’, il semble donc y avoir un public francophone pour le L’article Antre Monde poursuit son Trek est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-17T06:56:07.000Z",
+      "categories": [
+        "Actu",
+        "antre monde",
+        "star trek"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/antre-monde-poursuit-son-trek/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Giovanni Calore",
+      "link": "https://www.legrog.org/biographies/giovanni-calore",
+      "guid": "https://www.legrog.org/biographies/giovanni-calore",
+      "description": "Amateur de JdR, de pizza et de guitare classique, il travaille sur des jeux de société, de cartes et de rôle. Entre autres choses, il a illustré plusieurs suppléments de Lex Arcana.",
+      "publishedAt": "2026-12-16T17:32:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/giovanni-calore",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Edgar Sánchez Hidalgo",
+      "link": "https://www.legrog.org/biographies/edgar-sanchez-hidalgo",
+      "guid": "https://www.legrog.org/biographies/edgar-sanchez-hidalgo",
+      "description": "Il a toujours aimé le dessin et la fantasy. Cet illustrateur espagnol travaille pour les jeux vidéo, jeux de cartes et jeux de rôle, comme par exemple dans World of Warcraft pour D&D5.",
+      "publishedAt": "2026-12-16T16:32:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/edgar-sanchez-hidalgo",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Le jeu de rôle a (littéralement) fait vibrer le Trianon",
+      "link": "https://lefix.di6dent.fr/archives/le-jeu-de-role-a-litteralement-fait-vibrer-le-trianon/",
+      "guid": "https://lefix.di6dent.fr/?p=32409",
+      "description": "Il y a des parties de jeu de rôle qui se jouent autour d’une table, entre amis, et d’autres qui L’article Le jeu de rôle a (littéralement) fait vibrer le Trianon est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-16T07:05:52.000Z",
+      "categories": [
+        "Actu",
+        "actual play",
+        "role n' play"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/le-jeu-de-role-a-litteralement-fait-vibrer-le-trianon/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Manger les Reich",
+      "link": "https://lefix.di6dent.fr/archives/manger-les-reich/",
+      "guid": "https://lefix.di6dent.fr/?p=32364",
+      "description": "En 1943, Paris sera peut-être bientôt libéré du joug Nazi. Mais avant ça, il va falloir trouver de quoi vous L’article Manger les Reich est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-15T06:27:41.000Z",
+      "categories": [
+        "Actu",
+        "Crowdfunding",
+        "akileos"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/manger-les-reich/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "C’est Lundi, c’est… gratuit !",
+      "link": "https://lefix.di6dent.fr/archives/cest-lundi-cest-gratuit-334/",
+      "guid": "https://lefix.di6dent.fr/?p=32371",
+      "description": "Et ouais : toujours. Quinze ans après sa création (pu… 15 ?!) le Fix continue chaque lundi à valoriser ces innombrables L’article C’est Lundi, c’est… gratuit ! est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-14T06:49:22.000Z",
+      "categories": [
+        "Actu",
+        "Lundi/gratuit",
+        "gratuit",
+        "indé",
+        "lundi",
+        "millevaux",
+        "Mork Borg"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/cest-lundi-cest-gratuit-334/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Hebdo du 14 décembre 2026",
+      "link": "https://www.legrog.org/grog/hebdo/14-12-2026",
+      "guid": "https://www.legrog.org/grog/hebdo/14-12-2026",
+      "description": "Alors que dans tous les foyers l’on se prépare à échanger des présents en famille, certains prennent déjà de l’avance et partagent les germes de leurs proches avec enthousiasme. Et au sein du GRoG, nous aussi on aime partager. Alors même quand l’actualité est brûlante (genre 38°), nous sommes tousse plus qu’heureux de partager avec vous nos découvertes de la semaine. C’est ainsi deux nouveaux jeux que nous avons déposés sous le sapin : Warehouse Wizards et Typomancie. Et puis aussi Fated Flight of the Recluse pour D&D5 ; et Crew Companion pour The Expanse ; ainsi que les toutes nouvelles boîtes Nobi Nobi : Steampunk et Cyberpunk. Prenez bien soin de vous ! Et bons jeux ! (1867 jeux, 19916 ouvrages, 52 systèmes, 18246 critiques, 574 jeux amateurs, 1484 éditeurs, 2954 bios, 6666 utilisateurs)",
+      "publishedAt": "2026-12-13T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/grog/hebdo/14-12-2026",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Crew Companion",
+      "link": "https://www.legrog.org/jeux/expanse/crew-companion-en",
+      "guid": "https://www.legrog.org/jeux/expanse/crew-companion-en",
+      "description": "Green Ronin Publishing - Expanse (The). Changez de carrière et lancez vous dans l'exploration, les medias ou la criminalité",
+      "publishedAt": "2026-12-12T21:52:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/expanse/crew-companion-en",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Typomancie",
+      "link": "https://www.legrog.org/jeux/typomancie/typomancie-fr",
+      "guid": "https://www.legrog.org/jeux/typomancie/typomancie-fr",
+      "description": "Auto-édition - Typomancie. La magie s'est répandue partout, malgré les efforts des relecteurs pour la supprimer.",
+      "publishedAt": "2026-12-12T21:43:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/typomancie/typomancie-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Warehouse Wizards",
+      "link": "https://www.legrog.org/jeux/warehouse-wizards/warehouse-fr",
+      "guid": "https://www.legrog.org/jeux/warehouse-wizards/warehouse-fr",
+      "description": "La Hutte - Warehouse Wizards. Apprenez à pousser des palettes dans ce serious game !",
+      "publishedAt": "2026-12-12T21:42:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/warehouse-wizards/warehouse-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Steampunk",
+      "link": "https://www.legrog.org/jeux/nobi-nobi/steampunk-fr",
+      "guid": "https://www.legrog.org/jeux/nobi-nobi/steampunk-fr",
+      "description": "Don't Panic Games - Nobi Nobi TRPG. Des aventures victoriennes qui vont à toute vapeur !",
+      "publishedAt": "2026-12-12T21:41:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/nobi-nobi/steampunk-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Cyberpunk",
+      "link": "https://www.legrog.org/jeux/nobi-nobi/cyberpunk-fr",
+      "guid": "https://www.legrog.org/jeux/nobi-nobi/cyberpunk-fr",
+      "description": "Don't Panic Games - Nobi Nobi TRPG. Punk is not dead !",
+      "publishedAt": "2026-12-12T21:40:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/nobi-nobi/cyberpunk-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Gauthier Redon",
+      "link": "https://www.legrog.org/biographies/gauthier-gred-redon",
+      "guid": "https://www.legrog.org/biographies/gauthier-gred-redon",
+      "description": "Il a découvert le JdR grâce à son grand frère, mais ne se voit pas comme un vrai joueur de JdR. Attiré par la fantasy et les univers grimdark, il a participé aux Ombres d'Esteren et rêve de Vampire...",
+      "publishedAt": "2026-12-11T15:30:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/gauthier-gred-redon",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Arkéos est-il le jeu qui va vous repulper ? (chronique – 2ème épisode)",
+      "link": "https://lefix.di6dent.fr/archives/__trashed-2/",
+      "guid": "https://lefix.di6dent.fr/?p=32270",
+      "description": "[fondu au noir] Dans l’épisode précédent, nous avions laissé note Héros-chroniqueur accroché aux branches de façon précaire : allait-il se L’article Arkéos est-il le jeu qui va vous repulper ? (chronique – 2ème épisode) est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-11T08:52:06.000Z",
+      "categories": [
+        "Actu",
+        "Critiques",
+        "arkéos",
+        "pulp",
+        "rafiot fringant"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/__trashed-2/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Blade Runner, la loi de la série",
+      "link": "https://lefix.di6dent.fr/archives/blade-runner-la-loi-de-la-serie/",
+      "guid": "https://lefix.di6dent.fr/?p=32339",
+      "description": "Si vous êtes branché séries TV, vous n’êtes sans doute pas passé à côté de l’événement : depuis quelques jours, L’article Blade Runner, la loi de la série est apparu en premier sur Le Fix.",
+      "publishedAt": "2026-12-11T06:43:31.000Z",
+      "categories": [
+        "Actu",
+        "Arkhane Asylum Publishing",
+        "blade runner"
+      ],
+      "key": "url:https://lefix.di6dent.fr/archives/blade-runner-la-loi-de-la-serie/",
+      "sourceId": "fix",
+      "sourceName": "Le Fix",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "LiveTwitch n°36 : Sérial Râlistes, épisode 3",
+      "link": "https://www.youtube.com/watch?v=P5xptfoaiao",
+      "guid": "yt:video:P5xptfoaiao",
+      "description": "",
+      "publishedAt": "2026-12-10T07:26:42.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=P5xptfoaiao",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Tyler Clark",
+      "link": "https://www.legrog.org/biographies/tyler-clark",
+      "guid": "https://www.legrog.org/biographies/tyler-clark",
+      "description": "Il a grandi avec les jeux vidéo et les jeux de rôle. Il a voulu faire du dessin pour les jeux, mais il n'a pas pu en vivre. Néanmoins il a beaucoup dessiné pour Shadowrun, Cthulhu, Torg et d'autres.",
+      "publishedAt": "2026-12-09T16:18:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/tyler-clark",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Podcast ADN N°35 : L'Ecoterroriste, Andreas Malm ou la question de la violence (Partie 3)",
+      "link": "https://www.youtube.com/watch?v=r47PytsI_S0",
+      "guid": "yt:video:r47PytsI_S0",
+      "description": "",
+      "publishedAt": "2026-12-09T15:17:05.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=r47PytsI_S0",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Marielle Sarran",
+      "link": "https://www.legrog.org/biographies/marielle-sarran",
+      "guid": "https://www.legrog.org/biographies/marielle-sarran",
+      "description": "Nourrie de fantasy et de jeux vidéo, elle est tombé dans le JdR avec une partie de Trône de Fer. MJ puis démonstratrice pour Book in Game, elle a fini par y être employée et participer à divers JdR.",
+      "publishedAt": "2026-12-08T21:34:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/marielle-sarran",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Podcast ADN N°35 : L'Ecoterroriste, Andreas Malm ou la question de la violence (Partie 2)",
+      "link": "https://www.youtube.com/watch?v=7l3nst8ZHaw",
+      "guid": "yt:video:7l3nst8ZHaw",
+      "description": "",
+      "publishedAt": "2026-12-08T06:37:55.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=7l3nst8ZHaw",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Podcast ADN N°35 : L'Ecoterroriste, Andreas Malm ou la question de la violence (Partie 1)",
+      "link": "https://www.youtube.com/watch?v=7f-78SqebqM",
+      "guid": "yt:video:7f-78SqebqM",
+      "description": "",
+      "publishedAt": "2026-12-07T15:17:02.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=7f-78SqebqM",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Hebdo du 7 décembre 2026",
+      "link": "https://www.legrog.org/grog/hebdo/07-12-2026",
+      "guid": "https://www.legrog.org/grog/hebdo/07-12-2026",
+      "description": "En entrant dans les entrailles d’Une Charogne, ce titan d’argile, les trois Inachevés espéraient en libérer ceux qui y étaient enfermés, collés à sa chair de glaise jusqu’à se fondre en lui. C’était prendre le risque de se perdre eux-mêmes, aussi bien physiquement sous les assauts des myrmidons qui fourmillaient dans sa glaise qu’en se perdant dans les interminables galeries qu’ils avaient creusées dans ce corps. Gemini, Danseur, et Lamente auraient d’ailleurs pu considérer que ces myrmidons n’étaient que des anonymes à dominer s’ils se dressaient sur leur chemin. Mais c’était oublier qu’auparavant chacun d’entre eux avait un nom, et une Union avant de sacrifier leur argile à Une Charogne. Quelle plus belle œuvre pouvaient-ils accomplir que de réveiller en chacun le potentiel qui sommeille en eux. C’était le cas de l’Union de Susanoo, avec Le Dit des Cieux, Chronique des Faits Héroïques, et Écran ; celle de N’est Pas Mort Ce Qui À Jamais Dort avec son binôme éponyme que sont Ce Qui À Jamais Dort et N'est Pas Mort..., ainsi que leurs proches, Journal de Z., Aides de Jeu, Livrets Additionnels et Écran de Jeu ; ou celle de l’Union de Notre-Dame de Paris, avec Les Enfants de la Fange e",
+      "publishedAt": "2026-12-06T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/grog/hebdo/07-12-2026",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Chronique des Faits Héroïques",
+      "link": "https://www.legrog.org/jeux/susanoo/chronique-des-faits-heroiques-fr",
+      "guid": "https://www.legrog.org/jeux/susanoo/chronique-des-faits-heroiques-fr",
+      "description": "Collectif Cherche-Rêves - Susanoo. Parce que parfois, les héros s'aventurent seuls dans la Terre des Cieux...",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/susanoo/chronique-des-faits-heroiques-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Héritage du Seigneur Démon",
+      "link": "https://www.legrog.org/jeux/ombre-du-seigneur-demon/heritage-du-seigneur-demon-fr",
+      "guid": "https://www.legrog.org/jeux/ombre-du-seigneur-demon/heritage-du-seigneur-demon-fr",
+      "description": "Black Book Editions - Shadow of the Demon Lord. Découvrez de nouveaux antagonistes pour vos parties de l'Ombre du Seigneur Démon.",
+      "publishedAt": "2026-12-05T10:54:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/ombre-du-seigneur-demon/heritage-du-seigneur-demon-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Dit des Cieux (Le)",
+      "link": "https://www.legrog.org/jeux/susanoo/dit-des-cieux-fr",
+      "guid": "https://www.legrog.org/jeux/susanoo/dit-des-cieux-fr",
+      "description": "Collectif Cherche-Rêves - Susanoo. De grandes aventures à vivre dans la Terre des Cieux jusqu'à la capitale de l'Impératrice des Moussons.",
+      "publishedAt": "2026-12-04T23:30:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/susanoo/dit-des-cieux-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Susanoo",
+      "link": "https://www.legrog.org/jeux/susanoo/susanoo-fr",
+      "guid": "https://www.legrog.org/jeux/susanoo/susanoo-fr",
+      "description": "Collectif Cherche-Rêves - Susanoo. Les Héros et Héroïnes de la Terre des Cieux sont prêts à démêler les secrets de ces territoires marqués par les saisons.",
+      "publishedAt": "2026-12-04T21:53:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/susanoo/susanoo-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Feuillets d’Initiation",
+      "link": "https://www.legrog.org/jeux/heritiers/feuillets-d-initiation-fr",
+      "guid": "https://www.legrog.org/jeux/heritiers/feuillets-d-initiation-fr",
+      "description": "Metaplot - Héritiers (Les). Redécouvrez votre nature féerique.",
+      "publishedAt": "2026-12-04T16:28:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/heritiers/feuillets-d-initiation-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Les Enfants de la Fange",
+      "link": "https://www.legrog.org/jeux/notre-dame-de-paris/enfants-de-la-fange-fr",
+      "guid": "https://www.legrog.org/jeux/notre-dame-de-paris/enfants-de-la-fange-fr",
+      "description": "Éditions Spectrum - Notre-Dame de Paris. Les choses ne sont pas toujours de tout repos dans les Cours...",
+      "publishedAt": "2026-12-03T15:25:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/notre-dame-de-paris/enfants-de-la-fange-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "LiveTwitch n°35 : La Foi dans mes Jeux de Rôle ? Est-ce vraiment de la Foi ?",
+      "link": "https://www.youtube.com/watch?v=f04Lb1qtqJ4",
+      "guid": "yt:video:f04Lb1qtqJ4",
+      "description": "",
+      "publishedAt": "2026-12-02T13:46:54.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=f04Lb1qtqJ4",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "猫 !",
+      "link": "https://www.legrog.org/jeux/cats/2e-edition/-2eme-ed-de-zh",
+      "guid": "https://www.legrog.org/jeux/cats/2e-edition/-2eme-ed-de-zh",
+      "description": "MapleWhisper - Cats !. Aujourd’hui, la Chine. Demain, le monde !",
+      "publishedAt": "2026-12-01T22:44:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/cats/2e-edition/-2eme-ed-de-zh",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "L’Escorte",
+      "link": "https://www.legrog.org/informations/actualites/01-12-2026-l-escorte",
+      "guid": "https://www.legrog.org/informations/actualites/01-12-2026-l-escorte",
+      "description": "Fondu au Noiri nous avait déjà gratifié de 4 scénarios liés par le thème des quatre saisons. L’éditeur nous revient avec un nouveau cycle dont L’Escorte sera le premier scénario, ouvraint ainsi le monde d’Al-Namrod créé pour l’occasion. Ce scénario, sera, comme les précédents, conçu pour les jeux de rôle médiévaux ou Renaissance fantastiques, et adapté aux règles 5e compatible, ainsi qu'aux aspects du système Fate. La campagne de financement doit permettre la publication de : L’Escorte, livre à couverture souple en noir et blanc, et au format A4. Des aides de jeu (carrosse, lettre, bougie du temps qui passe). Un tiré à part de la carte des Deux Duchés, en couleurs, et au format A4. Un tiré à part de l’illustration de la poupée, au format A5. La campagne court du 01 décembre 2026 au 7 janvier 2027, pour une livraison estimée à février 2027. L’objectif financier est de 2000€. Les différentes contreparties sont : 10€ : L’Escorte au format PDF ; 20€ : L’Escorte aux formats papier et PDF ; 30€ : L’Escorte aux formats papier et PDF + nom dans les remerciements ; 40€ : L’Escorte aux formats papier et PDF + nom dans les remerciements + aides de jeu + tiré à part de la carte ; 50€ : L’Escor",
+      "publishedAt": "2026-12-01T16:05:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/informations/actualites/01-12-2026-l-escorte",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Hebdo du 30 novembre 2026",
+      "link": "https://www.legrog.org/grog/hebdo/30-11-2026",
+      "guid": "https://www.legrog.org/grog/hebdo/30-11-2026",
+      "description": "Les derniers réglages sur le poste de tir de Z-39 et son allume-cigare ont porté leurs fruits. L’officier a pu s’installer confortablement à son poste, plus fringuant que jamais. Quant aux matelots, leurs nouvelles rames virevoltent comme jamais au rythme d’une techno des années 90. Alors il est temps de lancer les moteurs à plein régime pour apporter les nouvelles fiches du GRoG à bon port. On y trouve des traductions comme La Guerre de la Géhenne pour Vampire, l’Interface Red - Volume 3 pour Cyberpunk, ou l’Enfer Déferle sur Hallt pour Warhammer ; mais aussi de la nouveauté en VO comme la combo World of Warcraft et D&D5, ou un oubli d’il y a quelques années avec The Night of Dissolution pour Ptolus. D’un autre côté, l’on complète une gamme de création française comme Legacy of the Crown avec son Livre de Règles, Créatures, Rencontres et Sombres Secrets, et son Grand Royaume ; ou même les derniers coffrets de Zombiology. Enfin, les premières adaptations indépendantes publiées pour Daggerheart arrivent sur la passerelle avec Cœur d’Airain et sa suite Sick of Body and Mind. Et sur la passerelle, le Capitaine se réjouit de la musique que produit tout l’équipage alors que le vaisseau ",
+      "publishedAt": "2026-11-29T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/grog/hebdo/30-11-2026",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Rachel Quinlan",
+      "link": "https://www.legrog.org/biographies/rachel-quinlan",
+      "guid": "https://www.legrog.org/biographies/rachel-quinlan",
+      "description": "Elle a découvert D&D en famille, et elle joue chaque semaine à des jeux de société dans un groupe local. Elle vit en partie du JdR, ayant notamment fait des illustrations pour Old School Essentials.",
+      "publishedAt": "2026-11-28T21:05:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/rachel-quinlan",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Le Grand Royaume",
+      "link": "https://www.legrog.org/jeux/legacy-of-the-crown/grand-royaume-fr",
+      "guid": "https://www.legrog.org/jeux/legacy-of-the-crown/grand-royaume-fr",
+      "description": "KPM Studio - Legacy of the Crown. Petit royaume deviendra grand !",
+      "publishedAt": "2026-11-28T13:03:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/legacy-of-the-crown/grand-royaume-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Créatures, Rencontres et Sombres Secrets",
+      "link": "https://www.legrog.org/jeux/legacy-of-the-crown/creatures-rencontres-et-sombres-secrets-fr",
+      "guid": "https://www.legrog.org/jeux/legacy-of-the-crown/creatures-rencontres-et-sombres-secrets-fr",
+      "description": "KPM Studio - Legacy of the Crown. Où et comment rencontrer de belles créatures dans le Grand Royaume ?",
+      "publishedAt": "2026-11-27T13:35:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/legacy-of-the-crown/creatures-rencontres-et-sombres-secrets-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Legacy of the Crown",
+      "link": "https://www.legrog.org/jeux/legacy-of-the-crown/livre-de-regles-fr",
+      "guid": "https://www.legrog.org/jeux/legacy-of-the-crown/livre-de-regles-fr",
+      "description": "KPM Studio - Legacy of the Crown. Quand Victoria hérita de la Couronne, elle n’avait pas tant de sagesse.",
+      "publishedAt": "2026-11-27T13:28:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/legacy-of-the-crown/livre-de-regles-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Interface Red - Volume 3",
+      "link": "https://www.legrog.org/jeux/cyberpunk/red/interface-red-volume-3-fr",
+      "guid": "https://www.legrog.org/jeux/cyberpunk/red/interface-red-volume-3-fr",
+      "description": "Arkhane Asylum Publishing - Cyberpunk RED - Hey, choom, c'est Black Friday, ta dose de matos est arrivée 🧷💥🧨🎁",
+      "publishedAt": "2026-11-26T19:52:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/cyberpunk/red/interface-red-volume-3-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Pumpkin Spice",
+      "link": "https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice",
+      "guid": "https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice",
+      "description": "Affronter les Dragons, traverser les Enfers, ou contrer les velléités de l’Empire, c’est bien beau tout ça. Mais s’offrir un petit café, se poser, et protéger la magie du monde en racontant une histoire, ça l’est encore plus ! Studio Agate nous propose la traduction du jeu de Cosy fantasy de chez Acheron Games : Pumpkin Spice. Le jeu s’inspire d’œuvres telles que Kiki la petite sorciére, Légendes & lattes, Coffee Talk, et des genres des majokko et magical girls. L’on y incarne une sororité de sorcières chargées de protéger et développer une Fontaine de magie. Le tout est soutenu par l’univers graphique de SimzArt. Il s’agit d’un jeu sans MJ, même si l’une des sorcière tiendra le rôle de Guide. Ensemble, les sorcières protègeront leur Fontaine de magie, quitte à piocher dans la réserve commune de points de magie de cette fontaine. La mécanique de jeu utilise une poignée de d6, les dés d’Essence, représentant les éléments narratifs, sphère d’influeunce, et compétences. Chaque face correspond ainsi à 1 Essence. Pour qu’un test ait une issue favorable, il faut obtenir la combinaison d’Essences requises sur les dés jetés. La campagne de financement doit permettre la parution de : Pumpki",
+      "publishedAt": "2026-11-26T09:08:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Cyroul",
+      "link": "https://www.legrog.org/biographies/cyril-cyroul-rimbaud",
+      "guid": "https://www.legrog.org/biographies/cyril-cyroul-rimbaud",
+      "description": "Dès qu'il a découvert le JdR il a créé ses scénarios. Bernard & Jean a été son premier jeu publié, puis il a participé à Marcel Super Blaireaux, et d'autres, et ce n'est pas fini...",
+      "publishedAt": "2026-11-25T23:05:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/cyril-cyroul-rimbaud",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Nephilim - Syllabaire d’Alcyone",
+      "link": "https://www.legrog.org/informations/actualites/24-11-2026-nephilim-syllabaire-d-alcyone",
+      "guid": "https://www.legrog.org/informations/actualites/24-11-2026-nephilim-syllabaire-d-alcyone",
+      "description": "Mödul, le label ludique des Éditions Mnémos, lance une souscription pour une nouvelle campagne pour Nephilim - Légende. Après Les Poursuivants de l’Atalante fugitive, et la Toison d’Or, c’est au tour de la quête de l’Exode sidéral d’avoir une campagne majeure lui étant consacrée avec ce Syllabaire d’Alcyone. La campagne ne sera pas commercialisée en boutique, elle n’est donc disponible que via cette souscription. La campagne en elle-même sera écrite par Fabrice Carrega, Benoît Hesse et Emmanuel Touzeau, et illustrée par Nicolas Camiade. La campagne de financement doit permettre la parution de : Le Syllabaire d’Alcyone, livre à couverture dure de 200 pages en couleurs au format 28,5 x 21,5 cm. La campagne court du 24 novembre au 10 décembre 2026, pour une livraison estimée en septembre 2027. L’objectif est de 200 exemplaires précommandés. Les différentes contreparties sont : 50 € : Le Syllabaire d’Alcyone en versions papier et PDF ; 80 € : Le Syllabaire d’Alcyone en versions papier dédicacé par l’illustrateur Nicolas Camiade, et PDF ; 80 € : Le Syllabaire d’Alcyone en versions papier et PDF + tirage d’art de l’illustration de couverture de Franck Achard ; 200 € : Le Syllabaire d’Alc",
+      "publishedAt": "2026-11-23T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/informations/actualites/24-11-2026-nephilim-syllabaire-d-alcyone",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Ioannis Fiore",
+      "link": "https://www.legrog.org/biographies/ioannis-fiore",
+      "guid": "https://www.legrog.org/biographies/ioannis-fiore",
+      "description": "Petit, il est tombé amoureux des dessins de manuels de jeu, notamment de D&D. Plus tard il est devenu illustrateur, et il travaille notamment pour Wizards of the Coast sur des dessins de Magic et D&D5.",
+      "publishedAt": "2026-11-23T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/biographies/ioannis-fiore",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Conventions semaine 48",
+      "link": "https://www.legrog.org/informations/actualites/24-11-2026-conventions-semaine-48",
+      "guid": "https://www.legrog.org/informations/actualites/24-11-2026-conventions-semaine-48",
+      "description": "L’Auvergne ou l’Occitanie ? Rôle & Dôme (Clermont-Ferrand - 63) Terra Irridis (Montpellier - 34) Deux associations historiques vous invitent à venir partager leur passion pour le jeu de rôle ! Mais est-ce bien tout ? En effet, tout le monde ne pense pas forcément au GRoG pour la publicité de sa manifestation. Donc, si jamais vous avez connaissance d'événements qui ne sont pas (encore) décrits dans le calendrier, ou si vous êtes organisateur, merci de venir les inscrire, même au tout dernier moment. Pour cela, il faut un compte personnel pour accéder à la page d'inscription d'une manifestation, comme expliqué sur l'article tournant à ce sujet. N'oubliez pas non plus de détailler le programme de JdR et de renseigner les nombreux détails pratiques comme les horaires, l'adresse, les transports ou le chemin le cas échéant.",
+      "publishedAt": "2026-11-23T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/informations/actualites/24-11-2026-conventions-semaine-48",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Hebdo du 23 novembre 2026",
+      "link": "https://www.legrog.org/grog/hebdo/23-11-2026",
+      "guid": "https://www.legrog.org/grog/hebdo/23-11-2026",
+      "description": "Quelle semaine ! À peine le nouveau vaisseau était-il lancé qu’il a fallu former les officiers à l’usage des nouveaux pistolets sigillo-lasers. Pendant ces exercices (qui n’ont blessé aucun matelot, d’après la police), l’appareil prenait le cap du système GoR pour un rendez-vous important censé présenter l’œuvre du GRoG à une grande bande d’aventuriers de tous bords. Heureusement, le Capitaine était bien entouré avec ses deux timoniers de choc, même si le voyage était forcément trop court pour recruter l’ensemble de ces têtes brûlées. D’autant que le GRoG n’attend pas, il faut directement repartir à l’assaut des étoiles pour recueillir la moindre parcelle de jeu de rôle qui erre dans l’univers. Et pour ça, rien de tel que des fringants matelots, avec de nouveaux bancs de nage molletonnés, un éclairage électrique remplaçant les bougies, des rames en titane qu’il a fallu leur réapprendre à utiliser, et des chaînes en adamantium couvert d’un délicat revêtement de velours pour le confort, et une musique entraînante à la place du tambour. Forcément, une telle semaine n’a pas pu être aussi productive que d’autres. Mais c’est pour mieux roder les moteurs. Et quoi de mieux que des fiches d",
+      "publishedAt": "2026-11-22T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/grog/hebdo/23-11-2026",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Qu’est-ce qu’on fiche sur le GRoG ? du JdR ?",
+      "link": "https://www.legrog.org/grog/le-saviez-vous/qu-est-ce-qu-on-fiche-sur-le-grog-du-jdr",
+      "guid": "https://www.legrog.org/grog/le-saviez-vous/qu-est-ce-qu-on-fiche-sur-le-grog-du-jdr",
+      "description": "On aimerait tout ficher, mais ce n’est humainement pas possible. Tout comme il est impossible de définir une frontière précise à la définition du jeu de rôle tant la frontière est poreuse avec d’autres types de jeu. Aussi, même si nous n’avons pas l’ambition de définir ce qu’est le jeu de rôle, nous nous sommes donnés des critères de fichabilité pour limiter notre champ d’action. Ces critères sont : Le premier critère est le plus évident : il faut jouer un rôle. Ça peut paraître idiot vu que c’est dans le nom, mais c’est bon de le rappeler. Et accessoirement, il doit s’agir d’un vrai rôle. Il faut une diversité des personnages, et pas seulement des stéréotypes posés sur des pions génériques (on joue un villageois aux Loups-Garous de Thiercelieux, mais rien ne différencie un villageois d'un autre). Notre principal regret avec cette règle, c’est qu’elle exclut des jeux comme Microscope. Le second critère est davantage un choix autour de l’aspect social du loisir : il faut être plusieurs pour faire une partie de JdR. Pas forcément plusieurs au même endroit, mais il faut des relations – visuelles, vocales, électroniques, voire épistolaires ou autres – entre au moins deux personnes. Ce ",
+      "publishedAt": "2026-11-21T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/grog/le-saviez-vous/qu-est-ce-qu-on-fiche-sur-le-grog-du-jdr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Simulacres",
+      "link": "https://www.legrog.org/jeux/simulacres/simulacres-fr",
+      "guid": "https://www.legrog.org/jeux/simulacres/simulacres-fr",
+      "description": "Auto-édition - Simulacres. L'édition princeps du jeu emblématique de feu Pierre Rosenthal",
+      "publishedAt": "2026-11-21T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/simulacres/simulacres-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Lore & Legacy : La Voie des morts attend encore que la voix des plus forts n’en ajoute à leur sort.",
+      "link": "https://www.legrog.org/jeux/lore-legacy",
+      "guid": "https://www.legrog.org/jeux/lore-legacy",
+      "description": "Il n’aura échappé à personne que les matelots ont une certaine affinité avec les créations de Julien Pirou. Si, en 2021, Lore & Legacy avait déjà été jeu du mois, c’est son autre jeu, Sans Cœur (utilisant la même base de système), qui remporta le GRoG d’Or en 2025. Mais rarement jeu de rôle n’aura aussi bien porté son nom que Lore & Legacy, tant il joue sur la culture commune des rôliste et sur l'héritage de grands anciens. À l’approche du terme de cette première grande gamme, l’équipage a eu envie de la remettre en lumière. Il faut dire que Julien a réussi à maintenir une production remarquable pour Lore & Legacy, tout en menant ses autres projets de front. De 2022 à 2026, la gamme s'est enrichie de l’imposant Planète Caravane, supplément d’atlas et campagne ; Nexus, une aventure solo ; et surtout les Échos Étheriques. Car ce sont pas moins de 33 suppléments mensuels en prix libre qu’il nous a concoctés jusqu’en 2023, ainsi que 6 (et bientôt 7) autres en 2026, formant pour ces derniers la campagne de la Voie des Morts, en introduction à l’ultime supplément de la gamme, Necropolis prévu pour début 2027. Ce qui rend Lore & Legacy particulièrement captivant, c'est que son univers n'e",
+      "publishedAt": "2026-11-18T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/lore-legacy",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "r1",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Podcast ADN N°34 : Le rôle du raid leader dans World of Warcraft, avec Antoine Morgenthaler",
+      "link": "https://www.youtube.com/watch?v=2x4rJAJjwE8",
+      "guid": "yt:video:2x4rJAJjwE8",
+      "description": "",
+      "publishedAt": "2026-11-12T07:11:21.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=2x4rJAJjwE8",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "LiveTwitch Sérial Râlistes n°02 : Dix ans de Mêmes sur le Jeu de Rôle !",
+      "link": "https://www.youtube.com/watch?v=gg6YSIrQzSE",
+      "guid": "yt:video:gg6YSIrQzSE",
+      "description": "",
+      "publishedAt": "2026-11-10T16:00:33.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=gg6YSIrQzSE",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "LiveTwitch n°33 : Le système est-il plus important que le Maitre du Jeu d'une partie de jeu de rôle?",
+      "link": "https://www.youtube.com/watch?v=tjcmrlKpRHM",
+      "guid": "yt:video:tjcmrlKpRHM",
+      "description": "",
+      "publishedAt": "2026-11-04T12:27:09.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=tjcmrlKpRHM",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "LiveTwitch Sérial Râlistes n°01 : Dix ans de Mêmes sur le Jeu de Rôle !",
+      "link": "https://www.youtube.com/watch?v=rBJBWK5AMa8",
+      "guid": "yt:video:rBJBWK5AMa8",
+      "description": "",
+      "publishedAt": "2026-10-21T08:04:01.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=rBJBWK5AMa8",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "6.1.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.2",
+      "description": "Fixes Fixed an issue when computing non-string Formulas",
+      "publishedAt": "2026-10-20T13:56:52.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "6.1.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.1",
+      "description": "Fixes Fixed an issue when computing a Formula consisting only of white spaces Fixed an issue on Item Displayers hidden columns computationnot getting computed fields from item",
+      "publishedAt": "2026-10-20T12:39:57.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "6.1.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.0",
+      "description": "Features [#541 (closed)] [#544 (closed)] [#534 (closed)] Rework computation system to compute each property only once, and fix all computation order issues. Added the option to set a specific initiative formula in every template [#289 (closed)] Added fetchInitiative and setInitiative functions to edit initiative with Formulas Added the list-detailed format in the print-effects function Fixes [#554 (closed)] [#523] Fixed Active Effects not multiplying when using status effect counters [#555 (closed)] Fixed property initialization for Formulas across the system",
+      "publishedAt": "2026-10-18T14:50:17.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Podcast \"Bonus\" N°29 : A quels jeux de société a-t-on joué cet été ?",
+      "link": "https://www.youtube.com/watch?v=meZNrcX7hyQ",
+      "guid": "yt:video:meZNrcX7hyQ",
+      "description": "",
+      "publishedAt": "2026-10-15T12:12:31.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=meZNrcX7hyQ",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "LiveTwitch n°31 : Entretien avec Benjamin Martin, ludo-pédagogie et OrigaEMI, des Cocottes au CLEMI",
+      "link": "https://www.youtube.com/watch?v=qts5V4jjDZE",
+      "guid": "yt:video:qts5V4jjDZE",
+      "description": "",
+      "publishedAt": "2026-10-07T06:32:28.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=qts5V4jjDZE",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Podcast \"Bonus\" N°28 : Discussion IA, avec Darky, partie 2",
+      "link": "https://www.youtube.com/watch?v=bVZWEyQTb-E",
+      "guid": "yt:video:bVZWEyQTb-E",
+      "description": "",
+      "publishedAt": "2026-10-01T07:49:04.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=bVZWEyQTb-E",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Podcast \"Bonus\" N°28 : Discussion IA, avec Darky, partie 1",
+      "link": "https://www.youtube.com/watch?v=BYaYuVH32lQ",
+      "guid": "yt:video:BYaYuVH32lQ",
+      "description": "",
+      "publishedAt": "2026-09-28T12:39:58.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=BYaYuVH32lQ",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "Podcast Playtest N°37 : La Pacte des Heros, d'Antoine Morgenthaler",
+      "link": "https://www.youtube.com/watch?v=p52Lda2R8x8",
+      "guid": "yt:video:p52Lda2R8x8",
+      "description": "",
+      "publishedAt": "2026-09-17T09:03:50.000Z",
+      "categories": [],
+      "key": "url:https://www.youtube.com/watch?v=p52Lda2R8x8",
+      "sourceId": "cellule",
+      "sourceName": "La Cellule",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "audio",
+          "ruleId": "r3",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "6.0.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.2",
+      "description": "Fixes [#540 (closed)] Fixed undo and redo buttons not working [#539 (closed)] Fixed Rich Text Area display in Label configuration [#536 (closed)] Fixed Rich Text Area alignment Fixed issue causing errors when a Component Type was not recognized Fixed warning in Active Effect definition",
+      "publishedAt": "2026-07-22T20:39:05.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "6.0.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.1",
+      "description": "Fixes Fixed an issue with Active Effects changes on Hidden Attributes",
+      "publishedAt": "2026-07-02T11:58:17.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "6.0.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.0",
+      "description": "Features BREAKING - V14 compatibility - System is no longer compatible with v13 BREAKING - Removed Item Modifiers and Status Effect Modifiers - You should now use Active Effects Fixes Fixed issue where the contextg menu on Dynamic Table Add Rows button would stay indefinitely open [#532 (closed)] Fixed item creation dialog to allow creation ofitems with another template than the default",
+      "publishedAt": "2026-07-01T06:55:11.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "5.2.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.2.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.2.1",
+      "description": "Fixes Added missing translations Fixed wiki generation Fixed CSS rule which caused horizontal panels to be unbalanced",
+      "publishedAt": "2026-03-18T20:31:32.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.2.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "5.2.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.2.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.2.0",
+      "description": "Features Added the printEffects function Added the ability to select an alternative template when creating an Item from an Item displayer [#181 (closed)] Added Mirror Components Fixes [#522 (closed)] Fixed Template Active Effects duplication on Template refresh [#442 (closed)] Fixed direct dice display showing roll when rolling privately",
+      "publishedAt": "2026-02-11T20:33:27.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.2.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "5.1.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.1.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.1.0",
+      "description": "Features Changed Component Config Styling to match with UI-changes from Foundry Added option to adjust the editable-state of a Component by a Formula Added a vertical align option on Panels [#384 (closed)] Added an Item Creation button on Item Containers Fixes Suppressed computation errors on the first pass of computation of entities Fixed display of progress bar when reloading multiple sheets from a template Fixed readonly predefined rows in Dynamic Tables, where the first row was editable [#512 (closed)] Fixed custom size not displaying the custom size field right away in some components [#515 (closed)] Fixed Tokenizer compatibility [#513 (closed)] Fixed Title and Subtitle labels not red when clickable",
+      "publishedAt": "2026-01-06T10:35:13.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.1.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "5.0.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.2",
+      "description": "Fixes [#503 (closed)] Fixed CSS classes not applied on the right level on templates [#504 (closed)] Fixed Active Effect creation process to not update multiple times (and not trigger multiple computations) Fixed Active Effect application process during computation [#498 (closed)] Added an option in components to display HTML as text in the template view Fixed Item Displayer saving when only one template exists in the world",
+      "publishedAt": "2025-11-07T19:51:57.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.8.5",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.5",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.5",
+      "description": "Fixes [#507 (closed)] Fixed an error when trying to access token config from various places like the default token config",
+      "publishedAt": "2025-11-05T10:25:01.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.5",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "5.0.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.1",
+      "description": "Fixes Added a pop-up to disable the compute intensive 4.5.1 migration check Fixed Item filtering in case the filter formula ends in error Fixed buttons hover color to not be transparent Fixed sheet size changing when updating a field",
+      "publishedAt": "2025-10-26T21:01:04.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "5.0.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.0",
+      "description": "Features BREAKING - V13 compatibility - System is no longer compatible with v12 BREAKING - Template ID and Document Type CSS classes are now at the root of the Application for AppV2 BREAKING - [#433 (closed)] The argument entity in Formula scripts is now referring directly to the Actor or Item triggering the script. A passthrough property has been added to maintain some compatibility with the entity.entity call, but is deprecated and will be removed in CSB 7.0.0 - Foundry v15. Added default images for templates Added icon preview in Label configuration Added a Label to display when an Active Effect Container of a Dynamic Table is empty Changed meter default maximum to 100 Added default picture Added the possibility to pass a single string to the array function which will be splitted by commas Added a shortcut (CTRL + Enter) in the Component Settings Editor which saves the component Added throwUncomputableError as a directly callable function in scripts and deprecated the existing entity.templateSystem.throwUncomputableError call Fixes Fixed issue with Dropdown not showing keys when labels are empty Fixed Extensible Table automatic sorting Added a default image to status effects Fix",
+      "publishedAt": "2025-10-21T20:08:23.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.8.4",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.4",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.4",
+      "description": "Fixes Fixed isTemplate getter for Items, which causes issues with Item Piles",
+      "publishedAt": "2025-09-14T13:13:36.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.4",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.8.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.3",
+      "description": "Fixes Fix for a rendering bug triggering a warning notification on any sheet update for players who have no permissions over the sheet [#496 (closed)] Fixed Tiny sized inputs size",
+      "publishedAt": "2025-09-13T19:35:41.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.8.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.2",
+      "description": "Fixes Fixed Number field controls display",
+      "publishedAt": "2025-09-06T19:20:53.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.8.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.1",
+      "description": "Fixes Fixed radio button incorrectly storing its uncomputed value Fixed component editor keeping old forms hidden instead of deleting them, causing collisions [#452 (closed)] Fixed column visibility handling for Dynamic Tables and Item Displayers",
+      "publishedAt": "2025-09-03T19:18:53.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.8.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.0",
+      "description": "Features [#320 (closed)] Added Picture Component [#212 (closed)] Added Edition minimum role [#434 (closed)] Added Readonly mode for predefined lines in Dynamic Tables [#162 (closed)] Added option to span a component on multiple rows or columns [#452 (closed)] Added Hidden Columns for Dynamic Tables and Item Displayers Added Template ID as CSS class to User Input Templates windows Added Custom Increments settings in Number Fields (Thanks to adorablecoin) Fixes [#487 (closed)] Fixed Rich Text Area dialog editor save when HTML editor is opened Fixed handlebars templates not including the template ID as a CSS class [#490 (closed)] Fixed id handling for checkboxes and radio buttons + removed unecessary field refocus for sheet v2 [#491 (closed)] Closing a user input no longer triggers the rest of the process and instead cancel the message",
+      "publishedAt": "2025-08-24T19:35:44.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.7.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.3",
+      "description": "Fixes [#489 (closed)] Fixed attribute bars not being selectable in the token config",
+      "publishedAt": "2025-08-19T19:12:07.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.7.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.2",
+      "description": "Fixes [#484 (closed)] Fixed unlinked token initialization [#485 (closed)] Fixed Panels always collapsible [#486 (closed)] Fixed component movement causing components to disappear Fixed undo / redo buttons",
+      "publishedAt": "2025-08-09T19:19:32.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.7.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.1",
+      "description": "Fixes [#483 (closed)] Fixed Active Effect Container initialization & display",
+      "publishedAt": "2025-08-09T15:09:58.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.7.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.0",
+      "description": "Features Switched Typescript to v12 types Added AppV2 sheets for Actors & Items [#282] Added a Label to display when an Item Container is empty (Thanks to adorablecoin) Switched all dialogs to Appv2 (except deprecated modifier dialog) Allowed Rich Text Areas in User Input Templates [#473 (closed)] Active effects suggested in Active Effect Containers are now filtered by the tag filter of the Container",
+      "publishedAt": "2025-08-09T09:58:17.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.6.7",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.7",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.7",
+      "description": "Fixes [#476 (closed)] Fixed issue with Active Effect not applying when the final result is 0",
+      "publishedAt": "2025-07-18T09:39:25.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.7",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.6.6",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.6",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.6",
+      "description": "Fixes [#469 (closed)] Fix sheetroll sending Label Roll message to chat even if checkbox is unchecked in Label configuration [#471 (closed)] Fix Active Effect Displayer not displaying any effect if no tag is set in the filter",
+      "publishedAt": "2025-06-30T18:52:17.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.6",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.6.5",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.5",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.5",
+      "description": "Fixes Fixed active effect values using reference Fixed Active Effect Displayer losing tags field when an error occured on saving [#465 (closed)] Fixed Active Effect computation when a property is not yet computed in the effect [#461 (closed)] Replaced text inputs by textareas to allow resizing in Active Effect Config [#464 (closed)] Improved Active Effect Displayer Description column 1 sentence mode by keeping only the first bullet in case the description is a list [#467 (closed)] Fixed template active effect reloading - Now deleting active effects from the old template",
+      "publishedAt": "2025-06-27T12:39:32.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.5",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.6.4",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.4",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.4",
+      "description": "Fixes [#459 (closed)] Fixed Active Effect upgrade & downgrade modes handling [#460 (closed)] Fixed Convenient Effects Nested & Sub Effects handling with status effects",
+      "publishedAt": "2025-06-24T18:55:58.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.4",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.6.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.3",
+      "description": "Fixes [#457 (closed)] Fixed Active Effect side-effect when coming from an Item Optimized computation by not computing disabled Active Effect keys unless needed Fixed Active Effect application when using a key not present in props",
+      "publishedAt": "2025-06-21T22:20:38.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.6.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.2",
+      "description": "Fixes Fixed active effect creation not setting the correct flags",
+      "publishedAt": "2025-06-19T20:09:28.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.6.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.1",
+      "description": "Fixes Added missing russian translations",
+      "publishedAt": "2025-06-19T19:53:51.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.6.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.0",
+      "description": "Features Added filter system for Active Effect Displayers, based on tags set on Active Effects Added special status effects configuration Added documentation on the tagging system and special status effects configuration Added readonly option to the count column of Active Effect Displayers Fixes Made Convenient Effects passive by default Fixed modifier conversion to include tags by default and disable active effects according to active modifier groups Fixed global template reloading to not crash when token references a deleted actor Fixed active effect toggling in User Input Template [#455 (closed)] Fixed active effect handling for other modules Fixed an issue with ActiveEffect creation triggering an error message on other players screens Fixed an issue with transferred ActiveEffect trying to be computed wrongly",
+      "publishedAt": "2025-06-19T18:46:24.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.5.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.5.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.5.1",
+      "description": "Fixes Fixed Active Effect computation order Fixed Active Effect application when key formula targets multiple fields (using lookupRef or array function) Fixed Active Effect key computation not using the right trigger entity Added Modifiers to Active Effects conversion Added missing RU translations",
+      "publishedAt": "2025-06-15T20:49:54.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.5.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.5.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.5.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.5.0",
+      "description": "Features Added possibility to use formulas in the classes-field of every Component (conditional formatting) Added img, uuid and id to the standard-properties of every entity Added variable this for self-references Added russian translation (thanks to Друманин Дрин (Drumanin Drin)) [#446 (closed)] Added indentation and removed Template History for Template Exports Added progress bar for Template reloads Added more Template reload options (e.g. Tokens in Scenes) Added a checkbox to activate / deactivate Active Effects from a Character Sheet Added Custom Active Effects feature : Added buttons on active effects to manage a predefined list of Active Effects Added a Dropdown in the Active Effect Container to optionally select a predefined Active Effect to add Added full integration of now-recommended module DFreds Convenient Effects Added full integration of now-recommended module Status Counter Items can now be modified by an Active Effect [DEPRECATION] Deprecated Item modifiers and Status Effect modifiers, to be removed in CSB 6.0.0 - Foundry 14 Added Active, Origin and Description columns to Active Effect Container Added Status Effect Customization Added button to open Documentation i",
+      "publishedAt": "2025-06-14T10:09:42.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.5.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.4.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.2",
+      "description": "Fixes [#430 (closed)] Fixed an issue with the preCreateChatMessage hook Fixed add multiple rows dialog to autofocus the row count field and validate on enter key Fixed field refocus on update to focus item correctly and not refocus parent actor [#431 (closed)] Fixed roll parsing for dice pools display [#404 (closed)] Reworked delay entity saving to make it manual",
+      "publishedAt": "2025-02-25T17:57:53.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.4.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.1",
+      "description": "Fixes Fixed system.json referencing an obsolete script",
+      "publishedAt": "2025-02-23T11:39:10.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.4.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.0",
+      "description": "Features Added possibility to add multiple rows at once in a Dynamic Table [#138 (closed)] Added possibility to set a custom width for input fields [#207 (closed)] Added an option to directly display all rolled dice from a roll in the chat message card Fixes Fixed an issue when dragging an item from a sheet to the items directory [#427 (closed)] Fixed an issue on Mac preventing component duplication on drag & drop [#429 (closed)] Fixed an issue preventing players to add items to their items",
+      "publishedAt": "2025-02-23T11:33:21.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.3.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.2",
+      "description": "Fixes [#424] Fixed issue with item duplication",
+      "publishedAt": "2025-02-06T15:52:38.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.3.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.1",
+      "description": "Fixes Fixed issue preventing creation of an item inside an item in an actor",
+      "publishedAt": "2025-02-03T18:16:58.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.3.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.0",
+      "description": "Features Added ability to add items to other items Added function fetchFromParent(), which will replace fetchFromActor('attached', ...) Added new functions alookup(), lookupRange(), fallback(), fetchFromUuid(), setValues(), array() Reworked the function concat() Added the possibility to have multiple keys inside 1 modifier (separated by comma) Adjusted lookupRef() to return an Array instead of a single value due to the change above Adjusted parameter propertyName in setPropertyInEntity() to also accept an Array due to the change above Switched all Rich Text Editors to ProseMirror Fixes consoleLog() and consoleTable() now actually let values pass through as they should instead of returning undefined Fixed an issue, where user-defined properties could collide with Token-properties [#409 (closed)] Fixed a bug, where Template IDs wouldn't be exported Fixed a bug, where local variables in Label Roll Messages wouldn't be considered when calling user input dialogs [#379 (closed)] Fixed a bug causing undefined values in Item Displayers to be populated with the values of previous items [#418 (closed)] Fixed Dynamic Tables & Item Container sorting system [#397 (closed)] Fixed Dynamic Tables ",
+      "publishedAt": "2025-02-02T21:47:05.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.2.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.2.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.2.0",
+      "description": "Features Added new Component ActiveEffectContainer Added function find(), which does the same as first(lookup(...)) Added more Icons in component config for easier indication (e.g. if a field allows formulas) Added Effect Change Data-handling of Active Effects Fixes Fixed a bug, where 'See hidden attributes' was missing in Items Fixed deprecation warnings Fixed Label message style to In Character Fixed Item Displayer computation system to compute name and id even if no other column is present Fixed performance issue in function importation",
+      "publishedAt": "2024-11-22T20:45:54.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.2.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.1.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.1.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.1.1",
+      "description": "Fixes Fixed package builder",
+      "publishedAt": "2024-10-18T08:02:51.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.1.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.1.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.1.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.1.0",
+      "description": "Technical Features Added mandatory getTechnicalName method for Component classes. This will output a warning in the console until Foundry v13 compatibility version. Allowed Component Registration to only take one argument : the Component Class Features Added the ability to drag and drop rolls to the Macro Hotbar Added translation support Added french translation Added german translation Fixes Fixed Dynamic Tables allowing any type of component as a column Fixed Tabbed Panels not accepting dropped component Fixed Macro rolls from ItemContainer",
+      "publishedAt": "2024-10-17T08:55:22.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.1.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.0.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.0.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.0.1",
+      "description": "Fixes Fixed Dice so Nice! integration Fixed setPropertyInEntity() for unlinked Actors",
+      "publishedAt": "2024-10-05T19:17:35.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.0.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "4.0.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.0.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.0.0",
+      "description": "Technical Features Refactored CSB-specific functions in Formula.js to FormulaFunctionImporter.ts Features BREAKING - V12 compatibility - System is no longer compatible with v11 BREAKING - V12 compatibility - Grid settings have been removed in favor of core Foundry's settings BREAKING - Removed deprecated fetchFromDynamicTable and getRefFromDynamicTable functions Added TemplateSystem#throwUncomputableError() to force recomputation when encountering undefined properties in the current computation cycle",
+      "publishedAt": "2024-10-02T09:20:05.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.0.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.2.5",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.5",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.5",
+      "description": "Fixes Fixed issue with 3.2.4 migration on old Dynamic Tables",
+      "publishedAt": "2024-07-12T06:42:28.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.5",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.2.4",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.4",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.4",
+      "description": "Fixes Fixed an issue where Item Container were not referencable anymore Fixed dynamic table's internal properties adressing Fixed issue with lookup erroring when no data was found Fixed issue with Label prefix & suffix causing sheet to not render when Formula errors",
+      "publishedAt": "2024-07-10T13:47:16.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.4",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.2.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.3",
+      "description": "Fixes Fixed an issue with Dynamic Tables when deleting rows Fixed issues with 3.2.2 migration not being complete",
+      "publishedAt": "2024-07-09T15:35:53.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.2.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.2",
+      "description": "Fixes [#370] Fixed an issue causing lookup to return an empty array when values should be found in keyed Labels Fixed an issue causing Item Containers to retain values of deleted Items Fixed a performance issue with sheet computations Fixed an issue with updates when using fetchFromActor function after setPropertyInEntity Fixed API-links in Readme Fixed Active Effect config Removed 'customProps' from ComputablePhraseOptions",
+      "publishedAt": "2024-07-08T20:03:15.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.2.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.1",
+      "description": "Fixes Fixed issue preventing template modifiers edition",
+      "publishedAt": "2024-06-28T18:55:25.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.2.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.0",
+      "description": "Features Added button to open the assigned template sheet on a character or item Added display of template modifiers in item modifier dialog Added display of hidden attributes and attribute bars in actors Reworked Meter rendering to allow for value display Fixes Fixed an issue with Label chat functions Fixed an issue with components nested too deep into sheets [#361 (closed)] Fixed issue with rich text editors closing on error in component dialogs Fixed an issue with number Field which would not save the value 0 when empty",
+      "publishedAt": "2024-06-28T11:18:48.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.1.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.3",
+      "description": "Fixes [#364 (closed)] Fixed error with lookup function when Table key does not have values Fixed error with ConditionalModifierList computing on Templates Fixed error on component edition falsely believing being in an extensible table Fixed issue with Modifier keys computing in User Input Templates + Local vars editing objects [#366 (closed)] Fixed issue with Predefined Lines sorting & Undo / Redo handling [#288 (closed)] Fixed reference displaying in in-sheet rich text editors",
+      "publishedAt": "2024-06-22T12:24:51.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.1.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.2",
+      "description": "Fixes Added item filter migration Fixed item container display when bold head and empty column name [336] Fixed arguments for calls to getConfigForm Fixed issue with Dropdowns in templates",
+      "publishedAt": "2024-06-20T20:53:21.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.1.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.1",
+      "description": "Fixes [363] [356] Fixed issue with duplicated keys in templates causing actors not to open Fixed issue with lookup computation Fixed issue with Dynamic Tables and Item Containers autosorting",
+      "publishedAt": "2024-06-19T18:45:54.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.1.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.0",
+      "description": "Technical Features Switched codebase to TypeScript Switched formula computation to component's code Switched chat message generation to component's code Features [#280 (closed)] Labels executing formulas without chat message [#228 (closed)] Added Filtering & Sorting for Item Containers & Dynamic Tables Added sameRowIndex() Added localVars & options to Script-Expressions Added lookup and lookupRef functions replacing fetchFromDynamicTable and getRefFromDynamicTable [#180 (closed)] Made Item Containers referençable by the lookup and lookupRef functions, and the sameRow and sameRowRef inside Item Containers columns Added autocompletion in Text Fields Added range option to Number Field display [#232 (closed)] Added Collapsible Panels [#300 (closed)] Added Meter element Added option in Settings to set minimum Role for Item Modifier Config Added option in Settings to set minimum Role for Reloading a Sheet Added version switch helper Added ability to drag an item from a sheet using all the item button Added escapeQuotes function Fixes Fixed a bug where tooltip-formulas would not work when using references (Item / Dynamic Table) Fixed a bug where visibility-formulas would not work when usi",
+      "publishedAt": "2024-06-17T19:14:17.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "3.0.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.0.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.0.0",
+      "description": "Features BREAKING - V11 compatibility - System is no longer compatible with v10 BREAKING - Deprecated formula syntax has been removed Added function 'notify()' Added formula-support for tooltips Added option to use formulas as options in dropdown-lists [#211 (closed)] allow usage of [dice tags] in roll formula [#313 (closed)] Added comparison with match in fetchFromDynamicTable [#314 (closed)] Added option to hide empty ItemContainer Added an option to display Item status in Item Containers for GM Added the option to disable template filtering in Item Containers Added customSystemBuilderInit hook fired after initialization of CSB Fixes Fixed formula computing when using conditional modifier list in user input template Fixed issue with undeletable predefined lines trasnferring their status to other lines on line movement [#319 (closed)] Fixed issue with modifiers when final computed value should be 0",
+      "publishedAt": "2023-09-13T13:07:23.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.0.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.4.4",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.4",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.4",
+      "description": "Fixes Fixed slow world loading times",
+      "publishedAt": "2023-09-03T13:45:39.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.4",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.4.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.3",
+      "description": "Fixes Fixed issue with delayed saving functionality on items",
+      "publishedAt": "2023-09-02T18:48:51.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.4.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.2",
+      "description": "Fixes Fixed formula computation inside other formulas [#306 (closed)] Fixed active effect computation Fixed issue in Formulas after using fetchFromActor [#308 (closed)] Fixed issue causing button labels to be triggered when typing Enter Fixed issue with large sheet saving lags on bulk edition Fixed issue adding non assignable templates in item template choices",
+      "publishedAt": "2023-09-02T12:20:44.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.4.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.1",
+      "description": "Fixes Fixed speaker on Label rolls Fixed Dynamic Table roll issue on deletion Added 'linkedEntity' to script-execution as context [#302 (closed)] Fixed some dialogs width",
+      "publishedAt": "2023-08-21T20:31:13.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.4.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.0",
+      "description": "Features Added checked by default option to checkboxes Added control style option to number fields [#155 (closed)] Added Conditional Modifiers Added 'entity' to script-execution as context Added Dynamic Table functions to User Input Templates triggered from a Dynamic Table Added Formulas to field default values Added Formulas to radio buttons values Added ability to prevent players from adding rows in Dynamic Tables Added ability to prevent players from deleting predefined rows in Dynamic Tables Fixes Fix NumberField hidden on uneditable, non-template actors [#292 (closed)] Fixed an issue with keyed-labels in user input templates Fixed an issue preventing the creation of a component with the same key as a Dynamic Table column or Item Container label [#274 (closed)] Fixed Item image display",
+      "publishedAt": "2023-08-17T18:42:54.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.3.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.3.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.3.1",
+      "description": "Fixes Fixed issue with active effects not computing correctly Fixed issue with dice so nice integration and chat messages display [#275 (closed)] Fixed issue with legacy templates not displaying correctly in new actors & items Fixed issue when using Numbers inside setPropertyInEntity function",
+      "publishedAt": "2023-07-28T19:07:14.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.3.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.3.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.3.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.3.0",
+      "description": "Features Added consoleLog and consoleTable functions Added undo / redo buttons Added new function: switchCase() Added 'fetchFromActor()' ('getPropertyDataFromActor()' is now deprecated) Added option to use formulas for keys in item modifiers [#200 (closed)] Added item template modifiers [#126 (closed)] Added ability to edit properties from Formulas [#153 (closed)] Added ability to apply modifiers to Dynamic Table Fields [#166 (closed)] Added predefined lines to Dynamic Tables Updated chat commands library verified version [#215 (closed)] Added delete warning on component deletion [#205 (closed)] Added possibility to retrieve the name of Actors and Items with the key 'name' [#233 (closed)], [#242 (closed)], [#251 (closed)] Added possibility to include custom JavaScript [#271 (closed)] Added ability to reference actor's dynamic table in an item's dropdown list [#170 (closed)] Added more options to user inputs Added item image display in item containers in place of the briefcase icon [#262 (closed)] Added Radio Button components Added button style for Labels Added save on close for Rich Text Dialogs [#246 (closed)] Added User Input Templates Added v11 compatibility Fixes [#245 (closed",
+      "publishedAt": "2023-07-26T18:09:09.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.3.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.2.7",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.7",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.7",
+      "description": "Fixes Fixed issues with item sub-template edition",
+      "publishedAt": "2023-05-26T21:29:28.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.7",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.2.6",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.6",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.6",
+      "description": "Fixes Fixed issues with item edition",
+      "publishedAt": "2023-05-18T08:57:05.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.6",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.2.5",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.5",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.5",
+      "description": "Fixes Fixed issues with drag & drop on tabs Fixed issue which prevented reloading template if template was closed Fixed issue which prevented tab edition Fixed minor HTML generation issues Added basic automated tests",
+      "publishedAt": "2023-05-17T21:39:30.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.5",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.2.4",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.4",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.4",
+      "description": "Fixes Fixed issue which prevented saving components with no key",
+      "publishedAt": "2023-02-24T10:07:21.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.4",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.2.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.3",
+      "description": "Fixes Fixed issue which prevented saving components in Dynamic Tables & Item Containers Fixed issue which modified keys on drag&drop Fixed issue which would close component edition window without saving and without any displayed error",
+      "publishedAt": "2023-02-23T22:15:42.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.2.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.2",
+      "description": "Fixes Fixed issue which prevented saving components efficiently",
+      "publishedAt": "2023-02-23T20:43:00.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.2.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.1",
+      "description": "Fixes [#229 (closed)] Fixed drag & drop issues [#223 (closed)] Fixed tab window edit title Fixed tab deletion issue",
+      "publishedAt": "2023-02-21T18:55:46.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.2.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.0",
+      "description": "Features [#82 (closed)] Added Drag&Drop on components to allow movement everywhere [#118 (closed)] Added possibility to get values of other actors in formulas [#152 (closed)] Hide elements & tabs with a formula condition Added optional parameter 'comparisonOperator' in 'fetchFromDynamicTable()' Fixes [#182 (closed)] Fixed README links with a repo path change [#184 (closed)] Fixed issue with dialog based Rich Text Area saving in dynamic tables [#186 (closed)] Fixed issue with rolls inside RTA when posted to chat Fixed issue with macros called from Roll Message after upgrading Advanced Macros to 1.17+ Fixed issue preventing import of external actors used as decoration",
+      "publishedAt": "2023-02-10T21:43:32.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.1.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.1.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.1.0",
+      "description": "Features Rework attribute bars for full support of Core and Bar Brawl bars Added support for text values for ItemModifier 'set' Added option for ItemModifier 'set' to not set a value if formula result is '' Added new functions: 'replace()', 'replaceAll()' and 'recalculate()' Fixes [#168 (closed)] Fixed issue with map distance measuring [#164 (closed)] Fixed issue causing error message to be displayed on actor and item creation [#169 (closed)] Fixed error in console on item reference click [#161 (closed)] Fixed error on item formula computing [#171 (closed)] Fixed error with @{|} in chat messages [#177 (closed)] Fixed error log on chat messages containing only numbers [#173 (closed)] Fixed issue with '$' value in formulas",
+      "publishedAt": "2022-10-05T08:50:17.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.1.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.0.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.0.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.0.1",
+      "description": "Fixes Fixed issue with unique items being able to be added to an actor multiple times Fixed issue with items lacking some properties Added mathjs blacklist to check field keys",
+      "publishedAt": "2022-09-11T09:49:52.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.0.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "2.0.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.0.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.0.0",
+      "description": "Merge branch 'release/2.0.0'",
+      "publishedAt": "2022-09-06T20:19:58.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.0.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.7.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.3",
+      "description": "Fixes Fixed Formula referencing issues with other Computed Labels referencing Fixed token data recovering",
+      "publishedAt": "2022-09-05T20:48:54.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.7.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.2",
+      "description": "Fixes Fixed user input computation when no default value is entered",
+      "publishedAt": "2022-08-29T08:18:54.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.7.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.1",
+      "description": "Fixes Fixed fetchFromDynamicTable to be used with an empty filter Fixed Formula handling to allow macro calling from roll Fixed Panel display when adding grid panels inside other grid panels",
+      "publishedAt": "2022-08-28T16:21:42.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.7.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.0",
+      "description": "Features Reworked formula syntax to use functions, which are more flexible than previous syntax Added possibility to use custom formula in Roll Table draws Fixed permission level to edit Item Modifiers Added option to prevent sheet resizing Fixes Fixed unnecessary HTML encoding",
+      "publishedAt": "2022-08-25T20:54:17.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.6.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.2",
+      "description": "Fixes Fixed 's' present at the bottom of Number Field edit dialog Fixed Label display for rollMessage to respect Label style Fixed Table alignment display for Labels",
+      "publishedAt": "2022-07-31T19:27:48.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.6.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.1",
+      "description": "Fixes Fixed Label icon display (again) Fixed Label display in Dynamic Tables when label value is empty Fixed issue with Tables being unable to receive any new component",
+      "publishedAt": "2022-07-27T19:39:37.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.6.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.0",
+      "description": "Features Added permission system at component level Added unique item option Added capability to use a dynamic table to populate dropdown list choices Added tooltips to components Added prefixes and suffixes to labels : text added before or after the label but not kept in props computation Add custom label for item container 'Name' column Fixes Fixed Custom CSS setting hint Fixed Label display Removed useless 'Grid of 1 column' option from Panel layouts Fixed Table error when other container is changed to Table Added a check to prevent addition of multiple fields with the same key to a template Fixed context menu to only appear for labels with keys Fixed issue with Item Containers not working in items",
+      "publishedAt": "2022-07-26T19:40:44.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.5.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.3",
+      "description": "Fixes Fixed Label display (yet again) Fixed props handling when prop is deleted and recreated Fixed Item Container roll properties",
+      "publishedAt": "2022-06-15T21:08:04.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.5.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.2",
+      "description": "Fixes Fixed labels display Fixed bug with Item container in compact mode when delete button should be shown and no additional column exists Added item name to its properties Fixed roll explanations for items",
+      "publishedAt": "2022-06-14T15:02:03.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.5.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.1",
+      "description": "Fixes Fixed issue with Rich Text Area display",
+      "publishedAt": "2022-06-11T15:53:21.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.5.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.0",
+      "description": "Features Added item support ! Added equippable items which can be added to actor sheets with property modifiers Added sub templates items which can be used to define reusable template parts Added item container element Added option to avoid accidental row removal in dynamic tables Added alternative roll option with + SHIFT Key Changed custom CSS selector to be a FilePicker Added full support of documents on Rich text editors Reworked export popup to sort templates by folders Fixes Fixed missing key and additional css classes in Tabbed Panels Fixed profile picture aspect ratio display Fixed issue when tabbed panels contained another tabbed panel Fixed issue creating ghost attribute bars in attribute bar editor Fixed lost focus on field update issue Fixed issue on Numeric field's minus button trigger on enter press Fixed issue with inputs without labels on firefox Fixed issue with Rich Text Area display on firefox",
+      "publishedAt": "2022-06-11T13:38:34.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.4.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.4.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.4.0",
+      "description": "Features Select first input from start on user input on rolls Reset template display size on template reloading Added attribute bar edition on token Added Tabbed Panel component, allowing users to create their own tabbed panels in the sheet This induced a rework of the basic sheet layout, which is now a simple Panel in which users can add a Tabbed Panel as a root element if they want a standard sheet layout. This removed the display option to display Header below the profile picture. This display can now be obtained by adding components before a Tabbed Panel in the body. Existing sheets will be automatically migrated to this new layout, creating a Tabbed Panel and copying existing tabs to the sheet. Added diagonal movement configuration Fixes Fixed minimum Number Field size for inner display of + and - buttons Fixed actor data formula computation Fixed attribute bar dialog display Fixed chat message formatting in case result is used as parameter in a macro Fixed issue in dynamic table referencing with non ASCII characters Fixed numeric field buttons to allow for multiple clicks before sheet reloading Other Added a sheet library to the Gitlab repository, for people to share their te",
+      "publishedAt": "2022-05-08T10:46:12.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.4.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.3.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.3.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.3.0",
+      "description": "Features Added RollTable support Added foundry permission system support Added button to reload all characters linked to a template Added more size options for fields Added + and - controls on Number Fields Fixes Fixed issues with template reloading Fixed issues with Number Fields missing values Fixed issue with Complex attributes bar deleting Fixed issue with Rich Text Area display",
+      "publishedAt": "2022-03-17T21:05:46.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.3.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.2.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.2.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.2.0",
+      "description": "Features Added attributes bar handling Added formula handling on Number fields min & max Fixes Fixed display of some core components Fixed issue with Table edition Fixed chat commands dependency lib version",
+      "publishedAt": "2022-03-13T22:03:01.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.2.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.1.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.2",
+      "description": "Fixes Fixed component creation in tables",
+      "publishedAt": "2022-03-11T17:39:01.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.1.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.1",
+      "description": "Fixes Fixed roll icon display Fixed dialog minimization / maximization issue Fixed bug in rolls when no token is on the scene Fixed bug in header components edition Fixed character creation error Removed 0.0.9 Breaking change warning",
+      "publishedAt": "2022-03-11T16:49:46.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.1.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.0",
+      "description": "Features Added roll from macro & chat message Added property referencing from chat message Added default value handling in user inputs Added sheet display settings on templates Added number fields Technical Added component extension capabilities Refactored component rendering to ES6 classes Migrated number-formatted text fields to Number fields",
+      "publishedAt": "2022-03-11T09:04:07.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.0.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.0.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.0.1",
+      "description": "Fixed table alignment display Fixed roll icons display Fixed component bugs by enforcing use of keys on data-saving components Fixed component editor field display bugs Fixed component editor bugs by disallowing multiple component editor windows to be opened",
+      "publishedAt": "2022-02-18T12:01:58.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.0.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "1.0.0",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.0.0",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.0.0",
+      "description": "Changed system name to Custom System Builder !",
+      "publishedAt": "2022-02-16T15:41:37.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.0.0",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "0.0.9",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.9",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.9",
+      "description": "BREAKING - Added ability to reference the value of a field in formula outside dynamic tables This feature changed dynamic table referencing system, it now uses a $ instead of the @ Added more formula explanations on chat messages Added context-menu action to reload sheet template Disabled sheet reloading for non GM players Fixed tab edition bug when tab key was an integer",
+      "publishedAt": "2022-02-15T10:45:20.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.9",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "0.0.8",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.8",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.8",
+      "description": "Fixed an issue with empty string handling in formulas Fixed an issue with chat messages without rolls",
+      "publishedAt": "2022-02-11T21:25:52.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.8",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "0.0.7",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.7",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.7",
+      "description": "Added compatibility with the Dice so Nice module Fixed issue with actor data calculation leading to errors in sheet display Fixed issue with formula calculations and string handling in formulas",
+      "publishedAt": "2022-02-10T21:15:31.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.7",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "0.0.6",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.6",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.6",
+      "description": "Added initiative formula setting Added basic text-field formats Added user inputs for formulas Added field sizing on sheets Fixed core version compatibility Fixed label HTML display Fixed dynamic tables aggregation functions handling Fixed minor error with math.js library",
+      "publishedAt": "2022-02-07T19:03:53.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.6",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "0.0.5",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.5",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.5",
+      "description": "Fixed bug on hidden properties calculation Fixed rendering of rich text elements in chat messages Added possibility to add an icon in front of labels Added aggregation capabilities on dynamic table values",
+      "publishedAt": "2022-01-22T19:15:34.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.5",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "0.0.4",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.4",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.4",
+      "description": "0.0.4 Added hidden properties, used for intermediate calculations only Added better explanation of rolls & formulas Added option to display icon next to rollable labels Added CSS class customization on components Added edit button float on dialog editors RTF Added option to set first line of array 'head' Code cleanup - Separate character and _template sheet codes Fixed missing CSS",
+      "publishedAt": "2022-01-13T19:10:55.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.4",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "0.0.3",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.3",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.3",
+      "description": "Fixed naming errors",
+      "publishedAt": "2021-12-29T21:44:03.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.3",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "0.0.2",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.2",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.2",
+      "description": "Corrected typo in repo name Updated README.md & TODO.md",
+      "publishedAt": "2021-12-29T20:12:05.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.2",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    },
+    {
+      "title": "0.0.1",
+      "link": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.1",
+      "guid": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.1",
+      "description": "System init",
+      "publishedAt": "2021-12-29T19:20:47.000Z",
+      "categories": [],
+      "key": "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.1",
+      "sourceId": "csb",
+      "sourceName": "Custom System Builder",
+      "observedAt": "2026-12-23T15:36:50.881Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "r2",
+          "status": "preview",
+          "mode": "simulation"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "checked": 4,
+    "newArticles": 165,
+    "stored": 165,
+    "active": 4,
+    "errors": 0
+  }
+}
