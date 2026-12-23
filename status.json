@@ -1,54 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T15:36:50.881Z",
+  "updatedAt": "2026-12-23T15:52:52.914Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-23T15:36:50.881Z",
+      "lastCheck": "2026-12-23T15:52:52.914Z",
       "status": "ok",
-      "lastSuccess": "2026-12-23T15:36:50.881Z",
+      "lastSuccess": "2026-12-23T15:52:52.914Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
       "feedTitle": "Le Fix",
-      "itemCount": 10
+      "itemCount": 10,
+      "parserVersion": 2,
+      "lastArticleAt": "2026-12-21T06:38:45.000Z"
     },
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-23T15:36:50.881Z",
+      "lastCheck": "2026-12-23T15:52:52.914Z",
       "status": "ok",
-      "lastSuccess": "2026-12-23T15:36:50.881Z",
+      "lastSuccess": "2026-12-23T15:52:52.914Z",
       "error": null,
       "etag": null,
       "lastModified": null,
       "feedTitle": "Guide du Rôliste Galactique : les dernières news du jeu de rôles",
-      "itemCount": 40
+      "itemCount": 40,
+      "parserVersion": 2,
+      "lastArticleAt": "2026-12-20T23:00:00.000Z"
     },
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-23T15:36:50.881Z",
+      "lastCheck": "2026-12-23T15:52:52.914Z",
       "status": "ok",
-      "lastSuccess": "2026-12-23T15:36:50.881Z",
+      "lastSuccess": "2026-12-23T15:52:52.914Z",
       "error": null,
       "etag": null,
       "lastModified": null,
       "feedTitle": "Romaric Briand",
-      "itemCount": 15
+      "itemCount": 15,
+      "parserVersion": 2,
+      "lastArticleAt": "2026-12-17T12:35:47.000Z"
     },
     "csb": {
       "name": "Custom System Builder",
       "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
-      "lastCheck": "2026-12-23T15:36:50.881Z",
+      "lastCheck": "2026-12-23T15:52:52.914Z",
       "status": "ok",
-      "lastSuccess": "2026-12-23T15:36:50.881Z",
+      "lastSuccess": "2026-12-23T15:52:52.914Z",
       "error": null,
       "etag": "W/\"f43b473b7cfe544f0461514bac6fb515\"",
       "lastModified": null,
       "feedTitle": "Custom System Builder releases",
-      "itemCount": 100
+      "itemCount": 100,
+      "parserVersion": 2,
+      "lastArticleAt": "2026-10-20T13:56:52.000Z"
     }
   },
   "articles": [
@@ -76,7 +84,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/LesAutres_couv.webp"
     },
     {
       "title": "Hebdo du 21 décembre 2026",
@@ -97,7 +106,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg"
     },
     {
       "title": "Atlas de Natural Fantasy",
@@ -118,7 +128,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11563.jpg"
     },
     {
       "title": "Beaver Kin",
@@ -139,7 +150,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11569.jpg"
     },
     {
       "title": "André Meister",
@@ -160,7 +172,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11572.jpg"
     },
     {
       "title": "Andrea Tarzia",
@@ -181,7 +194,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11571.jpg"
     },
     {
       "title": "Participafix du samedi 19 décembre 2026",
@@ -206,7 +220,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/Participafix_ReplicantRebellion.webp"
     },
     {
       "title": "La Guerre du Jeu [chronique Würm Aventures]",
@@ -233,7 +248,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/IMG_20261130_105339.jpg"
     },
     {
       "title": "Fondu au Noir vous escorte en Al-Namrod",
@@ -258,7 +274,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://media.ulule.com/presales/8/8/8/3/2/2/223888/l-escorte-version-finale-internet.2bfwYc2v9u.jpg"
     },
     {
       "title": "Podcast One Shot N°128 : Donjons et Chatons, la Boite de Découverte",
@@ -279,7 +296,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i3.ytimg.com/vi/flyqd9ycXtI/hqdefault.jpg"
     },
     {
       "title": "Antre Monde poursuit son Trek",
@@ -304,7 +322,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/star-trek-especes.jpg"
     },
     {
       "title": "Giovanni Calore",
@@ -325,7 +344,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11566.jpg"
     },
     {
       "title": "Edgar Sánchez Hidalgo",
@@ -346,7 +366,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11565.jpg"
     },
     {
       "title": "Le jeu de rôle a (littéralement) fait vibrer le Trianon",
@@ -371,7 +392,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/roleNplay_trianon_83.webp"
     },
     {
       "title": "Manger les Reich",
@@ -396,7 +418,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/01/EatTheReich_couv.webp"
     },
     {
       "title": "C’est Lundi, c’est… gratuit !",
@@ -425,7 +448,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/jee-mork-borg.jpg"
     },
     {
       "title": "Hebdo du 14 décembre 2026",
@@ -446,7 +470,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg"
     },
     {
       "title": "Crew Companion",
@@ -467,7 +492,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11558.jpg"
     },
     {
       "title": "Typomancie",
@@ -488,7 +514,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11536.jpg"
     },
     {
       "title": "Warehouse Wizards",
@@ -509,7 +536,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11555.jpg"
     },
     {
       "title": "Steampunk",
@@ -530,7 +558,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11554.jpg"
     },
     {
       "title": "Cyberpunk",
@@ -551,7 +580,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11553.jpg"
     },
     {
       "title": "Gauthier Redon",
@@ -572,7 +602,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11560.jpg"
     },
     {
       "title": "Arkéos est-il le jeu qui va vous repulper ? (chronique – 2ème épisode)",
@@ -599,7 +630,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/IMG_20261130_105202.jpg"
     },
     {
       "title": "Blade Runner, la loi de la série",
@@ -624,7 +656,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/blade-runner-2099-1024x768.jpg"
     },
     {
       "title": "LiveTwitch n°36 : Sérial Râlistes, épisode 3",
@@ -645,7 +678,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i1.ytimg.com/vi/P5xptfoaiao/hqdefault.jpg"
     },
     {
       "title": "Tyler Clark",
@@ -666,7 +700,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11557.jpg"
     },
     {
       "title": "Podcast ADN N°35 : L'Ecoterroriste, Andreas Malm ou la question de la violence (Partie 3)",
@@ -687,7 +722,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i3.ytimg.com/vi/r47PytsI_S0/hqdefault.jpg"
     },
     {
       "title": "Marielle Sarran",
@@ -708,7 +744,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11556.jpg"
     },
     {
       "title": "Podcast ADN N°35 : L'Ecoterroriste, Andreas Malm ou la question de la violence (Partie 2)",
@@ -729,7 +766,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i4.ytimg.com/vi/7l3nst8ZHaw/hqdefault.jpg"
     },
     {
       "title": "Podcast ADN N°35 : L'Ecoterroriste, Andreas Malm ou la question de la violence (Partie 1)",
@@ -750,7 +788,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i4.ytimg.com/vi/7f-78SqebqM/hqdefault.jpg"
     },
     {
       "title": "Hebdo du 7 décembre 2026",
@@ -771,7 +810,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg"
     },
     {
       "title": "Chronique des Faits Héroïques",
@@ -792,7 +832,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11540.jpg"
     },
     {
       "title": "Héritage du Seigneur Démon",
@@ -813,7 +854,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11550.jpg"
     },
     {
       "title": "Dit des Cieux (Le)",
@@ -834,7 +876,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11528.jpg"
     },
     {
       "title": "Susanoo",
@@ -855,7 +898,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11552.jpg"
     },
     {
       "title": "Feuillets d’Initiation",
@@ -876,7 +920,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11551.jpg"
     },
     {
       "title": "Les Enfants de la Fange",
@@ -897,7 +942,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11544.jpg"
     },
     {
       "title": "LiveTwitch n°35 : La Foi dans mes Jeux de Rôle ? Est-ce vraiment de la Foi ?",
@@ -918,7 +964,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i3.ytimg.com/vi/f04Lb1qtqJ4/hqdefault.jpg"
     },
     {
       "title": "猫 !",
@@ -939,7 +986,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11547.jpg"
     },
     {
       "title": "L’Escorte",
@@ -960,7 +1008,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11545.jpg"
     },
     {
       "title": "Hebdo du 30 novembre 2026",
@@ -981,7 +1030,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg"
     },
     {
       "title": "Rachel Quinlan",
@@ -1002,7 +1052,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11526.jpg"
     },
     {
       "title": "Le Grand Royaume",
@@ -1023,7 +1074,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11525.jpg"
     },
     {
       "title": "Créatures, Rencontres et Sombres Secrets",
@@ -1044,7 +1096,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11524.jpg"
     },
     {
       "title": "Legacy of the Crown",
@@ -1065,7 +1118,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11523.jpg"
     },
     {
       "title": "Interface Red - Volume 3",
@@ -1086,7 +1140,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11521.jpg"
     },
     {
       "title": "Pumpkin Spice",
@@ -1107,7 +1162,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11520.jpg"
     },
     {
       "title": "Cyroul",
@@ -1128,7 +1184,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11519.jpg"
     },
     {
       "title": "Nephilim - Syllabaire d’Alcyone",
@@ -1149,7 +1206,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11514.jpg"
     },
     {
       "title": "Ioannis Fiore",
@@ -1170,7 +1228,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11512.jpg"
     },
     {
       "title": "Conventions semaine 48",
@@ -1191,7 +1250,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11515.jpg"
     },
     {
       "title": "Hebdo du 23 novembre 2026",
@@ -1212,7 +1272,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg"
     },
     {
       "title": "Qu’est-ce qu’on fiche sur le GRoG ? du JdR ?",
@@ -1233,7 +1294,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11505.jpg"
     },
     {
       "title": "Simulacres",
@@ -1254,7 +1316,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11496.jpg"
     },
     {
       "title": "Lore & Legacy : La Voie des morts attend encore que la voix des plus forts n’en ajoute à leur sort.",
@@ -1275,7 +1338,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11499.jpg"
     },
     {
       "title": "Podcast ADN N°34 : Le rôle du raid leader dans World of Warcraft, avec Antoine Morgenthaler",
@@ -1296,7 +1360,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i3.ytimg.com/vi/2x4rJAJjwE8/hqdefault.jpg"
     },
     {
       "title": "LiveTwitch Sérial Râlistes n°02 : Dix ans de Mêmes sur le Jeu de Rôle !",
@@ -1317,7 +1382,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i4.ytimg.com/vi/gg6YSIrQzSE/hqdefault.jpg"
     },
     {
       "title": "LiveTwitch n°33 : Le système est-il plus important que le Maitre du Jeu d'une partie de jeu de rôle?",
@@ -1338,7 +1404,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i1.ytimg.com/vi/tjcmrlKpRHM/hqdefault.jpg"
     },
     {
       "title": "LiveTwitch Sérial Râlistes n°01 : Dix ans de Mêmes sur le Jeu de Rôle !",
@@ -1359,7 +1426,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i3.ytimg.com/vi/rBJBWK5AMa8/hqdefault.jpg"
     },
     {
       "title": "6.1.2",
@@ -1443,7 +1511,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i2.ytimg.com/vi/meZNrcX7hyQ/hqdefault.jpg"
     },
     {
       "title": "LiveTwitch n°31 : Entretien avec Benjamin Martin, ludo-pédagogie et OrigaEMI, des Cocottes au CLEMI",
@@ -1464,7 +1533,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i2.ytimg.com/vi/qts5V4jjDZE/hqdefault.jpg"
     },
     {
       "title": "Podcast \"Bonus\" N°28 : Discussion IA, avec Darky, partie 2",
@@ -1485,7 +1555,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i3.ytimg.com/vi/bVZWEyQTb-E/hqdefault.jpg"
     },
     {
       "title": "Podcast \"Bonus\" N°28 : Discussion IA, avec Darky, partie 1",
@@ -1506,7 +1577,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i3.ytimg.com/vi/BYaYuVH32lQ/hqdefault.jpg"
     },
     {
       "title": "Podcast Playtest N°37 : La Pacte des Heros, d'Antoine Morgenthaler",
@@ -1527,7 +1599,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageUrl": "https://i1.ytimg.com/vi/p52Lda2R8x8/hqdefault.jpg"
     },
     {
       "title": "6.0.2",
@@ -3569,7 +3642,7 @@
   ],
   "summary": {
     "checked": 4,
-    "newArticles": 165,
+    "newArticles": 0,
     "stored": 165,
     "active": 4,
     "errors": 0
