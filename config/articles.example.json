@@ -1,0 +1,6 @@
+{
+ "fix":[{"title":"Une nouvelle campagne indépendante","link":"https://example.org/campagne","description":"Une présentation fictive."}],
+ "grog":[{"title":"Nouvelles parutions de décembre","link":"https://example.org/parutions"}],
+ "csb":[{"title":"Version stable 2.4","link":"https://example.org/release/2.4"},{"title":"Version beta 2.5","link":"https://example.org/release/2.5-beta"}],
+ "cellule":[{"title":"Les coulisses de la création","link":"https://example.org/podcast"}]
+}
