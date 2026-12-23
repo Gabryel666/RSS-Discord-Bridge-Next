@@ -10,7 +10,7 @@ function safeError(e){
   if(e?.code==='ENOTFOUND'||e?.code==='EAI_AGAIN')return 'Résolution DNS impossible';
   return 'Flux indisponible ou XML invalide';
 }
-export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false}={}){
+export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false,onArticle=()=>{}}={}){
   const errors=validate(config);if(errors.length)throw Error(errors.join('; '));
   if(!previous||previous.schemaVersion!==1||!Array.isArray(previous.articles)||!previous.sources)throw Error('État incompatible.');
   const state=structuredClone(previous), date=now.toISOString(), bySource=new Map(config.sources.map(s=>[s.id,s]));
@@ -43,7 +43,7 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
       const identity=JSON.stringify([s.id,key]);if(keys.has(identity)){const previous=keys.get(identity);if(a.imageUrl)previous.imageUrl=a.imageUrl;if(a.publishedAt)previous.publishedAt=a.publishedAt;continue;}
       added++;
       const routes=plan(config,{[s.id]:[a]}).map(r=>({destinationId:r.destinationId,ruleId:r.ruleId,status:r.status,mode:r.mode}));
-      const entry={...a,key,sourceId:s.id,sourceName:s.name,observedAt:date,baseline:first&&s.firstSync==='future',routes};state.articles.push(entry);keys.set(identity,entry);
+      const entry={...a,key,sourceId:s.id,sourceName:s.name,observedAt:date,baseline:first&&s.firstSync==='future',routes};state.articles.push(entry);keys.set(identity,entry);if(!first)onArticle(entry);
     }
   }
   state.articles.sort((a,b)=>String(b.observedAt).localeCompare(String(a.observedAt))||String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')));
