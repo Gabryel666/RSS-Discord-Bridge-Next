@@ -1,4 +1,4 @@
-name: Collect feeds (read-only preview)
+name: Collect feeds and deliver to Discord
 on:
   schedule:
     - cron: '7,22,37,52 * * * *'
@@ -19,6 +19,9 @@ jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    outputs:
+      destinations: ${{ steps.collect.outputs.destinations }}
+      has_destinations: ${{ steps.collect.outputs.has_destinations }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -26,7 +29,8 @@ jobs:
           node-version: '24'
       - run: npm ci --ignore-scripts
       - run: npm test
-      - name: Collect and store public preview
+      - name: Collect and store journal
+        id: collect
         env:
           EVENT: ${{ github.event_name }}
         run: |
@@ -43,9 +47,40 @@ jobs:
           fi
           args=()
           if [ "$EVENT" != "schedule" ]; then args+=(--force); fi
-          node engine/collect.mjs config/live.json "$STATE_DIR/status.json" "${args[@]}"
-          git -C "$STATE_DIR" add status.json
+          node engine/collect.mjs config/live.json "$STATE_DIR/status.json" --delivery "${args[@]}"
+          git -C "$STATE_DIR" add status.json delivery.json
           if ! git -C "$STATE_DIR" diff --cached --quiet; then
-            git -C "$STATE_DIR" commit -m "Update public collection preview"
+            git -C "$STATE_DIR" commit -m "Update collection and delivery queue"
             git -C "$STATE_DIR" push origin HEAD:runtime
           fi
+
+  publish:
+    needs: collect
+    if: needs.collect.outputs.has_destinations == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        destination: ${{ fromJSON(needs.collect.outputs.destinations) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Restore persisted queue
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin refs/heads/runtime:refs/remotes/origin/runtime
+          git worktree add --detach "$RUNNER_TEMP/rdb-runtime" origin/runtime
+      - name: Deliver queued articles to one configured Discord destination
+        env:
+          DEST_ID: ${{ matrix.destination.id }}
+          SECRET_NAME: ${{ matrix.destination.secret }}
+          WEBHOOK_URL: ${{ secrets[matrix.destination.secret] }}
+        run: node engine/publish.mjs "$RUNNER_TEMP/rdb-runtime"

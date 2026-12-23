@@ -33,3 +33,13 @@ test('media feed extracts real thumbnail and last article date',async()=>{
  const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');
  const state=await collect(single,emptyState(),{fetcher:async()=>f});assert.equal(state.sources.fix.lastArticleAt,'2026-12-23T09:00:00.000Z');assert.equal(state.articles[0].imageUrl,'https://example.org/photo.jpg')
 });
+test('delivery callback only sees newly collected non-baseline items, not initial sync or repeated articles',async()=>{
+ const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');
+ const now=new Date('2026-12-23T10:00Z'),a={title:'Old',link:'https://example.org/old'},b={title:'New',link:'https://example.org/new'};
+ const seen=[];const first=await collect(single,emptyState(),{now,fetcher:async()=>({items:[a]}),onArticle:x=>seen.push(x)});
+ assert.equal(seen.length,0);
+ const second=await collect(single,first,{now:new Date(+now+3600000),fetcher:async()=>({items:[a,b]}),onArticle:x=>seen.push(x)});
+ assert.equal(seen.length,1);assert.equal(seen[0].title,'New');
+ await collect(single,second,{now:new Date(+now+7200000),fetcher:async()=>({items:[a,b]}),onArticle:x=>seen.push(x)});
+ assert.equal(seen.length,1);
+});
