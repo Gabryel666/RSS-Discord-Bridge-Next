@@ -27,3 +27,9 @@ test('failure leaves prior articles and does not expose raw exception',async()=>
  const state=await collect(single,emptyState(),{fetcher:async()=>{throw Error('sensitive raw data')}});
  assert.equal(state.sources.fix.status,'error');assert.equal(state.summary.errors,1);assert.equal(state.sources.fix.error,'Flux indisponible ou XML invalide')
 });
+test('media feed extracts real thumbnail and last article date',async()=>{
+ const f=await parseFeed('<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><title>Video</title><entry><id>one</id><title>Test</title><link href="https://example.org/video"/><updated>2026-12-23T09:00:00Z</updated><media:group><media:thumbnail url="https://example.org/photo.jpg"/></media:group></entry></feed>','https://example.org/feed');
+ assert.equal(f.items[0].imageUrl,'https://example.org/photo.jpg');
+ const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');
+ const state=await collect(single,emptyState(),{fetcher:async()=>f});assert.equal(state.sources.fix.lastArticleAt,'2026-12-23T09:00:00.000Z');assert.equal(state.articles[0].imageUrl,'https://example.org/photo.jpg')
+});

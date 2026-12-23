@@ -1,0 +1,1 @@
+Vendored npm distribution: libsodium 0.7.16 and libsodium-wrappers 0.7.15. Unmodified distribution files, licenses included. Used exclusively for encryption of GitHub Actions repository secrets in the browser; no external script CDN.

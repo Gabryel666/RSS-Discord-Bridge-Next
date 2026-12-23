@@ -7,7 +7,7 @@ import Parser from 'rss-parser';
 
 const MAX_BYTES = 3 * 1024 * 1024;
 const parser = new Parser({
-  customFields: {item: [['media:thumbnail','thumbnail'],['media:content','media'],['itunes:image','itunesImage']]},
+  customFields: {item: [['media:thumbnail','thumbnail'],['media:content','media'],['media:group','mediaGroup'],['itunes:image','itunesImage'],['content:encoded','encoded']]},
 });
 export function publicAddress(address) {
   try { return ipaddr.process(address).range() === 'unicast'; } catch { return false; }
@@ -62,13 +62,38 @@ export async function fetchFeed(raw,conditional={}){
 }
 function clean(s,max){return String(s??'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim().slice(0,max)}
 function link(s,base){try{const u=new URL(s,base);return ['http:','https:'].includes(u.protocol)&&!u.username&&!u.password?u.href:''}catch{return ''}}
+export function imageUrl(item,base){
+  const values=[];
+  function gather(value,depth=0){
+    if(depth>4||!value)return;
+    if(Array.isArray(value)){for(const v of value)gather(v,depth+1);return}
+    if(typeof value==='object'){
+      if(value.$)gather(value.$,depth+1);
+      const u=value.url||value.href;
+      if(typeof u==='string'&&(!value.type||String(value.type).startsWith('image/'))&&(!value.medium||value.medium==='image'))values.push(u);
+      for(const field of ['media:thumbnail','media:content','thumbnail'])if(value[field])gather(value[field],depth+1);
+    }
+  }
+  for(const v of [item.thumbnail,item.mediaGroup,item.media,item.itunesImage])gather(v);
+  if(item.enclosure?.type?.startsWith('image/'))gather(item.enclosure);
+  const html=String(item.encoded||item.content||item.summary||'');
+  const match=html.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i);if(match)values.push(match[1].replace(/&amp;/g,'&'));
+  for(const value of values){
+    try{
+      const u=new URL(value,base), host=u.hostname.replace(/^\[|\]$/g,'').toLowerCase();
+      if(u.protocol!=='https:'||u.username||u.password||u.port||host==='localhost'||/\.(?:localhost|local|internal|test)$/.test(host)||!host.includes('.')||isIP(host)&&!publicAddress(host))continue;
+      if(u.href.length<=2048)return u.href;
+    }catch{}
+  }
+  return null;
+}
 export async function parseFeed(xml,base){
   if(/<!DOCTYPE|<!ENTITY/i.test(xml))throw Error('Déclaration XML DTD ou ENTITY interdite.');
   if(!/<(?:[\w-]+:)?(?:rss|feed|RDF)(?:\s|>)/i.test(xml))throw Error('Le document ne ressemble pas à un flux RSS ou Atom.');
   const result=await parser.parseString(xml);
   const items=(result.items||[]).slice(0,200).map(x=>{
     const d=x.isoDate||x.pubDate;const time=d?Date.parse(d):NaN;
-    return {title:clean(x.title,400)||'Sans titre',link:x.link?link(x.link,base):'',guid:clean(x.guid||x.id,1000),description:clean(x.contentSnippet||x.summary||x.content,1200),publishedAt:Number.isFinite(time)?new Date(time).toISOString():null,categories:(x.categories||[]).filter(s=>typeof s==='string').slice(0,20).map(s=>clean(s,100))};
+    return {title:clean(x.title,400)||'Sans titre',link:x.link?link(x.link,base):'',guid:clean(x.guid||x.id,1000),imageUrl:imageUrl(x,base),description:clean(x.contentSnippet||x.summary||x.content,1200),publishedAt:Number.isFinite(time)?new Date(time).toISOString():null,categories:(x.categories||[]).filter(s=>typeof s==='string').slice(0,20).map(s=>clean(s,100))};
   });
   return {title:clean(result.title,200),items};
 }

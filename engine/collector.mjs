@@ -23,23 +23,27 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
     const same=old.url===s.url;
     const next={...(same?old:{}),name:s.name,url:s.url,lastCheck:date};
     try {
-      const feed=await fetcher(s.url,same?{etag:old.etag,lastModified:old.lastModified}:{});
+      const feed=await fetcher(s.url,same&&old.parserVersion===2?{etag:old.etag,lastModified:old.lastModified}:{});
       if(!feed.notModified&&!Array.isArray(feed.items))throw Error('Flux invalide');
-      Object.assign(next,{status:'ok',lastSuccess:date,error:null,etag:feed.etag||null,lastModified:feed.lastModified||null,feedTitle:feed.title||next.feedTitle||s.name});
-      if(!feed.notModified)next.itemCount=feed.items.length;
+      Object.assign(next,{status:'ok',parserVersion:2,lastSuccess:date,error:null,etag:feed.etag||null,lastModified:feed.lastModified||null,feedTitle:feed.title||next.feedTitle||s.name});
+      if(!feed.notModified){
+        next.itemCount=feed.items.length;
+        const dates=feed.items.map(a=>a.publishedAt).filter(Boolean).sort();
+        next.lastArticleAt=dates.at(-1)||next.lastArticleAt||null;
+      }
       return {s,next,items:feed.notModified?[]:feed.items,first:!same||!old.lastSuccess};
     } catch(e){Object.assign(next,{status:'error',error:safeError(e)});return {s,next,items:[],first:false}}
   })));
-  const keys=new Set(state.articles.map(a=>JSON.stringify([a.sourceId,a.key])));
+  const keys=new Map(state.articles.map(a=>[JSON.stringify([a.sourceId,a.key]),a]));
   let added=0;
   for(const {s,next,items,first} of results){
     state.sources[s.id]=next;
     for(const a of items){
       const key=articleKey(s.id,a);if(!key)continue;
-      const identity=JSON.stringify([s.id,key]);if(keys.has(identity))continue;
-      keys.add(identity);added++;
+      const identity=JSON.stringify([s.id,key]);if(keys.has(identity)){const previous=keys.get(identity);if(a.imageUrl)previous.imageUrl=a.imageUrl;if(a.publishedAt)previous.publishedAt=a.publishedAt;continue;}
+      added++;
       const routes=plan(config,{[s.id]:[a]}).map(r=>({destinationId:r.destinationId,ruleId:r.ruleId,status:r.status,mode:r.mode}));
-      state.articles.push({...a,key,sourceId:s.id,sourceName:s.name,observedAt:date,baseline:first&&s.firstSync==='future',routes});
+      const entry={...a,key,sourceId:s.id,sourceName:s.name,observedAt:date,baseline:first&&s.firstSync==='future',routes};state.articles.push(entry);keys.set(identity,entry);
     }
   }
   state.articles.sort((a,b)=>String(b.observedAt).localeCompare(String(a.observedAt))||String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')));
