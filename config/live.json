@@ -88,7 +88,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -99,7 +99,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -110,7 +110,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -121,7 +121,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -132,7 +132,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -143,7 +143,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -154,7 +154,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -165,7 +165,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -176,7 +176,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -187,7 +187,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -198,7 +198,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     },
@@ -209,7 +209,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 15,
+      "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
     }
