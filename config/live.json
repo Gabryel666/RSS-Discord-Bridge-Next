@@ -181,17 +181,6 @@
       "firstSync": "future"
     },
     {
-      "id": "fvt-module-campaign-codex",
-      "name": "Module Campaign Codex",
-      "url": "https://github.com/xthesaintx/cc13/releases.atom",
-      "collectionIds": [
-        "foundry"
-      ],
-      "intervalMinutes": 15,
-      "enabled": true,
-      "firstSync": "future"
-    },
-    {
       "id": "fvt-module-sra2-enhancements",
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
@@ -247,12 +236,12 @@
   ],
   "rules": [
     {
-      "id": "r1",
+      "id": "e307512a-cfbb-41ed-a216-42b3cda7fdce",
       "name": "Actualités JDR",
-      "collectionIds": [
-        "jdr"
+      "collectionIds": [],
+      "sourceIds": [
+        "fix"
       ],
-      "sourceIds": [],
       "destinationId": "news",
       "mode": "auto",
       "enabled": true,
@@ -261,12 +250,40 @@
       "publishSince": "2026-12-24T10:55:42.125Z"
     },
     {
-      "id": "r2",
-      "name": "Versions stables",
-      "collectionIds": [
-        "foundry"
+      "id": "47dee5ff-bece-4149-b903-e251121c4256",
+      "name": "Actualités JDR",
+      "collectionIds": [],
+      "sourceIds": [
+        "grog"
       ],
-      "sourceIds": [],
+      "destinationId": "news",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "0080fefb-3ad1-4b84-b7a2-3c5ebbad6cd5",
+      "name": "Podcasts",
+      "collectionIds": [],
+      "sourceIds": [
+        "cellule"
+      ],
+      "destinationId": "audio",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "d3cb61ca-37a8-4693-ba16-a131e95b0a0f",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "csb"
+      ],
       "destinationId": "fvt",
       "mode": "auto",
       "enabled": true,
@@ -279,17 +296,201 @@
       "publishSince": "2026-12-24T10:55:42.125Z"
     },
     {
-      "id": "r3",
-      "name": "Podcasts",
-      "collectionIds": [
-        "podcasts"
+      "id": "1fe6fc20-d9af-4e5b-bc1d-2ee4784ac629",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-systeme-agone"
       ],
-      "sourceIds": [],
-      "destinationId": "audio",
+      "destinationId": "fvt",
       "mode": "auto",
       "enabled": true,
       "include": [],
-      "exclude": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "8eea97d0-9841-4dde-b32f-e01fe498d27f",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-systeme-wallow-wide"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "41284f9f-f48d-4ca4-8b52-21e10a282de7",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-module-expanse-ui"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "271d728a-ca91-4310-b265-8491d05d2def",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-systeme-dune-2d20-dellatosa"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "faa51f76-d570-459e-83ba-332fc1de4a43",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-systeme-vampire-5ed"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "6fa04696-7a39-49da-b8fb-244030f0f412",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-systeme-legends-of-the-five-rings"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "c29c7623-17ca-47d0-8695-330e928e4f6a",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-systeme-shadowrun-6"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "98fb9b1f-52fc-4cb2-b690-ffab8c53358b",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-systeme-penombre"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "ee30aa79-2baa-4c27-9504-8e73173eeecb",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-module-sra2-enhancements"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "df91ba0f-e408-4364-800e-da0c7c84518b",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-systeme-shadowrun-anarchy-ii"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "e6dad4d8-dce1-40f7-b28f-844e8f48d684",
+      "name": "Versions stables",
+      "collectionIds": [],
+      "sourceIds": [
+        "fvt-carter"
+      ],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
       "publishSince": "2026-12-24T10:55:42.125Z"
     }
   ]
