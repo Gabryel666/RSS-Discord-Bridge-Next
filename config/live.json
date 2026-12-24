@@ -4,7 +4,7 @@
     "language": "fr",
     "defaultIntervalMinutes": 30,
     "publishEnabled": true,
-    "publishSince": "2026-12-24T10:35:05.402Z"
+    "publishSince": "2026-12-24T10:55:42.125Z"
   },
   "collections": [
     {
@@ -254,10 +254,11 @@
       ],
       "sourceIds": [],
       "destinationId": "news",
-      "mode": "simulation",
+      "mode": "auto",
       "enabled": true,
       "include": [],
-      "exclude": []
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z"
     },
     {
       "id": "r2",
@@ -267,14 +268,15 @@
       ],
       "sourceIds": [],
       "destinationId": "fvt",
-      "mode": "simulation",
+      "mode": "auto",
       "enabled": true,
       "include": [],
       "exclude": [
         "beta",
         "alpha",
         "nightly"
-      ]
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z"
     },
     {
       "id": "r3",
@@ -284,10 +286,11 @@
       ],
       "sourceIds": [],
       "destinationId": "audio",
-      "mode": "simulation",
+      "mode": "auto",
       "enabled": true,
       "include": [],
-      "exclude": []
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z"
     }
   ]
 }
