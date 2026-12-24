@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {parseFeed,publicAddress,checkUrl} from '../engine/fetch-feed.mjs';
 import {collect,emptyState} from '../engine/collector.mjs';
-const config=JSON.parse(await readFile(new URL('../config/live.json',import.meta.url)));
+const config=JSON.parse(await readFile(new URL('../config/example.json',import.meta.url)));
 test('RSS parser handles links, markup and date',async()=>{
  const f=await parseFeed('<rss version="2.0"><channel><title>Test</title><link>https://example.org</link><description>Feed</description><item><title>A &amp; B</title><link>/a</link><description><![CDATA[<b>hello</b> world]]></description><pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>','https://example.org/feed');
  assert.equal(f.items[0].title,'A & B');assert.equal(f.items[0].link,'https://example.org/a');assert.equal(f.items[0].description,'hello world');assert.equal(f.items[0].publishedAt,'2026-12-23T10:00:00.000Z')
