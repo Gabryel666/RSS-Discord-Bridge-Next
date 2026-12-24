@@ -10,7 +10,7 @@
 
 [![Aperçu web](https://img.shields.io/badge/APER%C3%87U_WEB-24352b?style=flat-square&logo=rss)](https://gabryel666.github.io/RSS-Discord-Bridge-Next/)
 
-[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.4.0--alpha.2-41634f)
+[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.4.0--alpha.3-41634f)
 
 [**Consulter l’aperçu web**](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) · [Documentation et code](https://github.com/Gabryel666/RSS-Discord-Bridge-Next) · [English ↓](#english)
 
@@ -19,7 +19,7 @@
 ---
 
 > [!NOTE]
-> **Version alpha.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. La diffusion automatique est disponible mais désactivée par défaut ; elle s’active dans Paramètres → Général.
+> **Version alpha.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
 
 ## Votre veille, simplement
 
@@ -39,14 +39,14 @@
 2. Décompressez l’archive et lancez `rss-discord-bridge-next.exe`. Windows 10/11 et WebView2 sont requis. L’alpha n'est pas signée ; vérifiez l'origine du fichier avant de l'exécuter.
 3. Dans Paramètres, connectez le dépôt (public ou privé) et fournissez une fois un jeton fine-grained limité à ce dépôt : Contents, Actions, Secrets en lecture/écriture. Le gestionnaire d’identifiants Windows conserve le jeton ; aucun fichier de configuration ni stockage navigateur ne reçoit le jeton. L'application n'utilise pas Windows Hello.
 4. Après connexion, chaque modification de configuration est enregistrée automatiquement. Un échec est signalé et peut être relancé. En cas de conflit, exportez vos réglages puis reconnectez-vous pour récupérer la dernière configuration.
-5. Fermez l'application : GitHub Actions continue de collecter avec les derniers réglages synchronisés. La diffusion automatique s’active indépendamment dans Paramètres → Général.
+5. Fermez l'application : GitHub Actions continue de collecter avec les derniers réglages synchronisés. Pour envoyer les nouveaux articles vers Discord, choisissez vos salons dans les flux et cliquez sur Démarrer les envois dans Paramètres → Général.
 
 La compilation Windows est automatisée ; la première distribution et la validation sur un PC Windows restent les étapes de cette alpha. Les mises à jour se téléchargent depuis GitHub, pas encore directement depuis l’application.
 
 ## Diffuser automatiquement les articles
 
-1. Configurez et testez chaque webhook dans **Paramètres → Destinations Discord**.
-2. Choisissez le mode **Automatique** dans les actions des sources à diffuser. Dans **Paramètres → Général**, activez les affectations Auto, ou activez explicitement toutes les affectations en simulation. Rien n'est envoyé tant que la diffusion globale est en pause.
+1. Connectez et testez chaque salon dans **Paramètres → Salons Discord**.
+2. Cochez les salons souhaités dans les réglages de chaque flux. Dans **Paramètres → Général**, cliquez sur **Démarrer les envois**. Vous pourrez ensuite les mettre en pause avec le même bouton. La collecte continue même en pause.
 3. Les nouvelles découvertes sont inscrites dans une file persistante GitHub (branche runtime, fichier delivery.json). Le premier relevé d'un flux et les publications datées d'avant l'activation n'envoient rien. La reprise après une pause commence à la nouvelle date d'activation, sans rattrapage.
 4. Le collecteur choisit les salons selon les filtres et la collection, puis envoie au plus dix messages par salon et par exécution. Le même lien canonique dans le même salon n'est envoyé qu'une fois, même si plusieurs sources ou règles le détectent. Chaque salon utilise uniquement son propre secret GitHub.
 5. Le journal de publications montre l'état de chaque article : en attente, publié, nouvel essai, échec ou à vérifier. Les refus temporaires explicites sont repris ; en cas de réponse ambiguë ou de coupure pendant l'envoi, l'article est marqué à vérifier au lieu d'être renvoyé automatiquement. Les webhooks Discord ne garantissent pas une livraison exactement une fois en cas de coupure : vérifiez le salon avant toute reprise manuelle.
@@ -58,9 +58,9 @@ Le journal est public si le dépôt l'est ; il ne contient ni jeton ni URL de we
 1. [Ouvrez l’application](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) pour explorer le tableau de bord public.
 2. Pour votre propre instance, créez un fork public du dépôt, activez Actions puis GitHub Pages depuis la branche `main`, dossier `/docs`.
 3. Dans **Paramètres → Général**, connectez votre instance avec un jeton GitHub fine-grained limité au dépôt. Autorisations : Contents (lecture/écriture), Secrets (lecture/écriture), Actions (lecture/écriture pour le test).
-4. Dans **Paramètres → Destinations Discord**, ajoutez une destination, enregistrez la configuration, puis collez le webhook. Il est chiffré localement avec LibSodium avant son transfert vers GitHub Secrets.
+4. Dans **Paramètres → Salons Discord**, ajoutez une destination, enregistrez la configuration, puis collez le webhook. Il est chiffré localement avec LibSodium avant son transfert vers GitHub Secrets.
 5. Le bouton **Tester** lance un unique message Discord via GitHub Actions. Vérifiez le résultat dans Actions. Ce test ne publie pas d’article. Activez la diffusion dans Paramètres → Général après avoir vérifié le salon.
-6. Dans **Sources → Actions**, affectez le flux à sa collection et à un ou plusieurs salons. Enregistrez sur GitHub.
+6. Dans **Flux RSS → Modifier**, choisissez la collection du flux et cochez un ou plusieurs salons Discord. Enregistrez sur GitHub.
 
 > [!IMPORTANT]
 > Les sources, noms, réglages et journaux d'un dépôt public sont publics. N'y inscrivez jamais de flux privés, d'identifiants ou de webhooks. Les URL de webhooks sont conservées uniquement dans GitHub Secrets ; le jeton d'administration reste en mémoire pendant la session. Une suppression de destination ne supprime pas automatiquement son secret : révoquez-le dans Discord et supprimez-le dans GitHub Secrets si nécessaire.
