@@ -43,3 +43,13 @@ test('delivery callback only sees newly collected non-baseline items, not initia
  await collect(single,second,{now:new Date(+now+7200000),fetcher:async()=>({items:[a,b]}),onArticle:x=>seen.push(x)});
  assert.equal(seen.length,1);
 });
+
+test('empty first release feed establishes baseline; first published version is collected next',async()=>{
+ const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');
+ const now=new Date('2026-12-24T11:00Z'),seen=[];
+ const first=await collect(single,emptyState(),{now,fetcher:async()=>({items:[]}),onArticle:x=>seen.push(x)});
+ assert.equal(first.sources.fix.status,'ok');assert.equal(seen.length,0);
+ const version={title:'Version 1',link:'https://github.com/Owner/Repo/releases/tag/v1',publishedAt:'2026-12-24T11:10:00Z'};
+ const second=await collect(single,first,{now:new Date(+now+3600000),fetcher:async()=>({items:[version]}),onArticle:x=>seen.push(x)});
+ assert.equal(second.summary.newArticles,1);assert.equal(seen.length,1);assert.equal(seen[0].baseline,false);
+});
