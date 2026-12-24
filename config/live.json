@@ -212,6 +212,15 @@
       "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future"
+    },
+    {
+      "id": "rss-discord-bridge-next-releases",
+      "name": "RSS Discord Bridge Next : nouvelles versions",
+      "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
+      "collectionIds": [],
+      "intervalMinutes": 30,
+      "enabled": true,
+      "firstSync": "future"
     }
   ],
   "destinations": [
