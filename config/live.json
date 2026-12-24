@@ -3,7 +3,8 @@
   "settings": {
     "language": "fr",
     "defaultIntervalMinutes": 30,
-    "publishEnabled": false
+    "publishEnabled": true,
+    "publishSince": "2026-12-24T10:35:05.402Z"
   },
   "collections": [
     {
