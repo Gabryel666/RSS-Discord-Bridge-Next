@@ -51,7 +51,7 @@ La compilation Windows est automatisée ; la première distribution et la valida
 4. Le collecteur choisit les salons selon les filtres et la collection, puis envoie au plus dix messages par salon et par exécution. Le même lien canonique dans le même salon n'est envoyé qu'une fois, même si plusieurs sources ou règles le détectent. Chaque salon utilise uniquement son propre secret GitHub.
 5. Le journal de publications montre l'état de chaque article : en attente, publié, nouvel essai, échec ou à vérifier. Les refus temporaires explicites sont repris ; en cas de réponse ambiguë ou de coupure pendant l'envoi, l'article est marqué à vérifier au lieu d'être renvoyé automatiquement. Les webhooks Discord ne garantissent pas une livraison exactement une fois en cas de coupure : vérifiez le salon avant toute reprise manuelle.
 
-Le journal est public si le dépôt l'est ; il ne contient ni jeton ni URL de webhook. GitHub Actions planifie la collecte toutes les 15 minutes sans garantie d'heure exacte. La diffusion nécessite que les secrets soient disponibles et que les exécutions soient autorisées.
+Le journal est public si le dépôt l'est ; il ne contient ni jeton ni URL de webhook. GitHub Actions planifie la collecte toutes les 30 minutes entre 8 h et 22 h, puis une fois par heure la nuit (heure de Paris), sans garantie d'heure exacte. Les tâches de collecte et de diffusion utilisent le runner léger ubuntu-slim ; les tests complets sont exécutés séparément lors des changements de code. Pour un dépôt privé, surveillez le budget Actions dans vos paramètres GitHub. La diffusion nécessite que les secrets soient disponibles et que les exécutions soient autorisées.
 
 ## Aperçu web et configuration initiale
 
@@ -80,7 +80,7 @@ flowchart LR
     F --> G["Test Discord"]
 ```
 
-L’application Tauri utilise directement l’API GitHub, avec des opérations réseau limitées au dépôt et aux routes requises. L’aperçu web reste facultatif. Le moteur Node.js 24 vérifie les sources arrivées à échéance selon un planificateur à 15 minutes. GitHub Pages affiche le journal public de la branche `runtime`. L'application utilise une bibliothèque LibSodium intégrée localement : aucun script CDN pour le chiffrement.
+L’application Tauri utilise directement l’API GitHub, avec des opérations réseau limitées au dépôt et aux routes requises. L’aperçu web reste facultatif. Le moteur Node.js 24 vérifie les sources arrivées à échéance selon les passages du planificateur toutes les 30 minutes le jour et toutes les heures la nuit. GitHub Pages affiche le journal public de la branche `runtime`. L'application utilise une bibliothèque LibSodium intégrée localement : aucun script CDN pour le chiffrement.
 
 ## Développement
 
