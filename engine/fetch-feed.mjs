@@ -4,6 +4,7 @@ import {lookup} from 'node:dns/promises';
 import {isIP} from 'node:net';
 import ipaddr from 'ipaddr.js';
 import Parser from 'rss-parser';
+import {isOwnReleaseFeed,fetchOwnReleases} from './github-releases.mjs';
 
 const MAX_BYTES = 3 * 1024 * 1024;
 const parser = new Parser({
@@ -41,6 +42,7 @@ function request(u,ip,headers){
   });
 }
 export async function fetchFeed(raw,conditional={}){
+  if(process.env.RSS_RELEASES_TOKEN&&isOwnReleaseFeed(raw,process.env.GITHUB_REPOSITORY))return fetchOwnReleases(raw,conditional);
   let u=checkUrl(raw);let headers={};
   if(conditional.etag)headers['If-None-Match']=conditional.etag;
   if(conditional.lastModified)headers['If-Modified-Since']=conditional.lastModified;

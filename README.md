@@ -53,6 +53,10 @@ La compilation Windows est automatisée ; la première distribution et la valida
 
 Le journal est public si le dépôt l'est ; il ne contient ni jeton ni URL de webhook. GitHub Actions planifie la collecte toutes les 30 minutes entre 8 h et 22 h, puis une fois par heure la nuit (heure de Paris), sans garantie d'heure exacte. Les tâches de collecte et de diffusion utilisent le runner léger ubuntu-slim ; les tests complets sont exécutés séparément lors des changements de code. Pour un dépôt privé, surveillez le budget Actions dans vos paramètres GitHub. La diffusion nécessite que les secrets soient disponibles et que les exécutions soient autorisées.
 
+## Suivre les versions de ce dépôt
+
+Ajoutez `https://github.com/<propriétaire>/<dépôt>/releases.atom` comme flux pour le dépôt qui héberge votre collecteur. GitHub Actions utilise son accès interne pour lire ses propres versions, même en dépôt privé. Les autres flux restent publics et ne reçoivent jamais ce jeton. Lorsqu’une version GitHub est publiée, le collecteur la détecte ; il transmet le nom de la version et le lien, sans recopier les notes potentiellement privées. Un premier relevé établit l’historique ; les versions suivantes sont envoyées aux salons sélectionnés, si les envois sont actifs.
+
 ## Aperçu web et configuration initiale
 
 1. [Ouvrez l’application](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) pour explorer le tableau de bord public.
