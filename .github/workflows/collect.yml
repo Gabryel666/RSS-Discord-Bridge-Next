@@ -7,6 +7,8 @@ on:
     - cron: '37 8-21 * * *'
       timezone: Europe/Paris
   workflow_dispatch:
+  release:
+    types: [published]
   push:
     branches: [main]
     paths:
@@ -28,6 +30,8 @@ jobs:
       has_destinations: ${{ steps.collect.outputs.has_destinations }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
@@ -36,6 +40,7 @@ jobs:
         id: collect
         env:
           EVENT: ${{ github.event_name }}
+          RSS_RELEASES_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           STATE_DIR="$RUNNER_TEMP/rdb-runtime"

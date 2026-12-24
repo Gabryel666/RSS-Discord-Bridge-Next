@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {parseFeed,publicAddress,checkUrl} from '../engine/fetch-feed.mjs';
 import {collect,emptyState} from '../engine/collector.mjs';
-const config=JSON.parse(await readFile(new URL('../config/live.json',import.meta.url)));
+const config=JSON.parse(await readFile(new URL('../config/example.json',import.meta.url)));
 test('RSS parser handles links, markup and date',async()=>{
  const f=await parseFeed('<rss version="2.0"><channel><title>Test</title><link>https://example.org</link><description>Feed</description><item><title>A &amp; B</title><link>/a</link><description><![CDATA[<b>hello</b> world]]></description><pubDate>Wed, 23 Dec 2026 10:00:00 GMT</pubDate></item></channel></rss>','https://example.org/feed');
  assert.equal(f.items[0].title,'A & B');assert.equal(f.items[0].link,'https://example.org/a');assert.equal(f.items[0].description,'hello world');assert.equal(f.items[0].publishedAt,'2026-12-23T10:00:00.000Z')
@@ -42,4 +42,14 @@ test('delivery callback only sees newly collected non-baseline items, not initia
  assert.equal(seen.length,1);assert.equal(seen[0].title,'New');
  await collect(single,second,{now:new Date(+now+7200000),fetcher:async()=>({items:[a,b]}),onArticle:x=>seen.push(x)});
  assert.equal(seen.length,1);
+});
+
+test('empty first release feed establishes baseline; first published version is collected next',async()=>{
+ const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');
+ const now=new Date('2026-12-24T11:00Z'),seen=[];
+ const first=await collect(single,emptyState(),{now,fetcher:async()=>({items:[]}),onArticle:x=>seen.push(x)});
+ assert.equal(first.sources.fix.status,'ok');assert.equal(seen.length,0);
+ const version={title:'Version 1',link:'https://github.com/Owner/Repo/releases/tag/v1',publishedAt:'2026-12-24T11:10:00Z'};
+ const second=await collect(single,first,{now:new Date(+now+3600000),fetcher:async()=>({items:[version]}),onArticle:x=>seen.push(x)});
+ assert.equal(second.summary.newArticles,1);assert.equal(seen.length,1);assert.equal(seen[0].baseline,false);
 });
