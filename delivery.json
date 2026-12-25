@@ -8,6 +8,66 @@
       "attempts": 1,
       "reason": "Message accepté par Discord.",
       "updatedAt": "2026-12-25T02:59:46.307Z"
+    },
+    "9950f0fb95c6a9f4d162d72e82989c9e67453b340bda39d73d0836fccfc2b193": {
+      "destinationId": "news",
+      "articleKey": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-1ere-ed-limitee-en",
+      "article": {
+        "title": "World of Warcraft",
+        "link": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-1ere-ed-limitee-en",
+        "guid": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-1ere-ed-limitee-en",
+        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11570.jpg",
+        "description": "Wizards of the Coast - D&D5 - Dungeons and Dragons Fifth Edition. Gare aux murlocs avec cette couverture alternative !",
+        "publishedAt": "2026-12-25T12:30:00.000Z",
+        "categories": [],
+        "key": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-1ere-ed-limitee-en",
+        "sourceId": "grog",
+        "sourceName": "Le Grog",
+        "observedAt": "2026-12-25T15:03:55.966Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
+    },
+    "08c2982dd1f9ff5d86bdacbdfe2fee6e2987b04997a5f412f1ad526a002f4b02": {
+      "destinationId": "news",
+      "articleKey": "url:https://www.legrog.org/jeux/7e-mer/cathay/over-troubled-waters-games-of-virtue-en",
+      "article": {
+        "title": "Over Troubled Waters – Games of Virtue",
+        "link": "https://www.legrog.org/jeux/7e-mer/cathay/over-troubled-waters-games-of-virtue-en",
+        "guid": "https://www.legrog.org/jeux/7e-mer/cathay/over-troubled-waters-games-of-virtue-en",
+        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11580.jpg",
+        "description": "Chaosium - 7th Sea. Simon says : sois un pont !",
+        "publishedAt": "2026-12-25T11:54:00.000Z",
+        "categories": [],
+        "key": "url:https://www.legrog.org/jeux/7e-mer/cathay/over-troubled-waters-games-of-virtue-en",
+        "sourceId": "grog",
+        "sourceName": "Le Grog",
+        "observedAt": "2026-12-25T15:03:55.966Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
     }
   }
 }
