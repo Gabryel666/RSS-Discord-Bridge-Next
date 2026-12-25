@@ -20,34 +20,10 @@
     "08c2982dd1f9ff5d86bdacbdfe2fee6e2987b04997a5f412f1ad526a002f4b02": {
       "destinationId": "news",
       "articleKey": "url:https://www.legrog.org/jeux/7e-mer/cathay/over-troubled-waters-games-of-virtue-en",
-      "article": {
-        "title": "Over Troubled Waters – Games of Virtue",
-        "link": "https://www.legrog.org/jeux/7e-mer/cathay/over-troubled-waters-games-of-virtue-en",
-        "guid": "https://www.legrog.org/jeux/7e-mer/cathay/over-troubled-waters-games-of-virtue-en",
-        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11580.jpg",
-        "description": "Chaosium - 7th Sea. Simon says : sois un pont !",
-        "publishedAt": "2026-12-25T11:54:00.000Z",
-        "categories": [],
-        "key": "url:https://www.legrog.org/jeux/7e-mer/cathay/over-troubled-waters-games-of-virtue-en",
-        "sourceId": "grog",
-        "sourceName": "Le Grog",
-        "observedAt": "2026-12-25T15:03:55.966Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "news",
-            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ]
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-25T15:04:57.202Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-25T15:05:03.708Z"
     }
   }
 }
