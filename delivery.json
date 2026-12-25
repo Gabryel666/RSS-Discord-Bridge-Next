@@ -1,4 +1,35 @@
 {
   "schemaVersion": 1,
-  "entries": {}
+  "entries": {
+    "1f2893d6338f8124f292aaa40fb5ac0c2cba88e7dbb65af0f994c7bc9004238c": {
+      "destinationId": "news",
+      "articleKey": "url:https://www.legrog.org/jeux/gardiens-de-l-ether",
+      "article": {
+        "title": "Les Gardiens de l’Éther : Doucement la lumière revient, et sous les sapins, s’entendent les chuchotements des Gardiens",
+        "link": "https://www.legrog.org/jeux/gardiens-de-l-ether",
+        "guid": "https://www.legrog.org/jeux/gardiens-de-l-ether",
+        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11581.jpg",
+        "description": "Une perturbation dans les flux de l’Éther a longuement retardé cet édito. Mais par la magie du Gardien de Noël, le message a pu enfin atteindre notre galaxie. Cela en valait-il la peine ? Ce sera à vous de nous le dire… même si nous avons notre petite idée sur la question. Les Gardiens de l’Éther est une création originale de Gabriel Pardon ; il nous offre là un mélange des genre très rafraîchissant, un univers très coloré, empreint de mysticisme, nimbé de mystères, et secoué d’enjeux géopolitiques et technologiques. Un univers immense s’étendant sur pas moins de trois galaxies reliées entre elles par des flux spatiaux à l’origine et au fonctionnement nébuleux (mais qui font bien l’affaire d’empires stellaires pragmatiques). Et si ce n’était pas suffisant, cet univers s’étend également sur trois mondes parallèles liés entre eux par les flux de l’Éther. Au milieu de toute cette immensité, des Chamans écoutent les chuchotements des Gardiens de l’Éther pour préserver l’équilibre entre les mondes. Un équilibre mis à mal par des forces qui semblent vouloir oublier définitivement le passé, et se tourner pour leurs seuls profits vers un avenir purement technologique, quitte à provoquer de",
+        "publishedAt": "2026-12-25T02:43:00.000Z",
+        "categories": [],
+        "key": "url:https://www.legrog.org/jeux/gardiens-de-l-ether",
+        "sourceId": "grog",
+        "sourceName": "Le Grog",
+        "observedAt": "2026-12-25T02:59:19.945Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
+    }
+  }
 }
