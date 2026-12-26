@@ -28,34 +28,10 @@
     "8db733f91f4b8dfb71503e509800b4701f4282a389f21a66a00a8e9c8bcaab0c": {
       "destinationId": "news",
       "articleKey": "url:https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruines-fr",
-      "article": {
-        "title": "Empire en Ruines (L')",
-        "link": "https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruines-fr",
-        "guid": "https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruines-fr",
-        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11576.jpg",
-        "description": "Khaos Project - Warhammer. Allez-vous protéger l'Empire, ou lui donner le coup de grâce ?",
-        "publishedAt": "2026-12-26T16:30:00.000Z",
-        "categories": [],
-        "key": "url:https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruines-fr",
-        "sourceId": "grog",
-        "sourceName": "Le Grog",
-        "observedAt": "2026-12-26T19:02:02.602Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "news",
-            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ]
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-26T19:02:34.982Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-26T19:02:38.054Z"
     }
   }
 }
