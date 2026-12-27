@@ -60,34 +60,10 @@
     "467618bf36befd49a0fdec7f412d8232e40441f3a260e87437a6f157c31174f4": {
       "destinationId": "news",
       "articleKey": "url:https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
-      "article": {
-        "title": "L'École des Amachaqs",
-        "link": "https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
-        "guid": "https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
-        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11579.jpg",
-        "description": "Odonata éditions - Sapa Inca. Huit scénarios viennent enrichir l'éventail des possibles... et des destinations, dans l'Empire inca et en Amazonie.",
-        "publishedAt": "2026-12-27T20:15:00.000Z",
-        "categories": [],
-        "key": "url:https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
-        "sourceId": "grog",
-        "sourceName": "Le Grog",
-        "observedAt": "2026-12-27T23:41:58.528Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "news",
-            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ]
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-27T23:42:37.143Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-27T23:42:40.179Z"
     },
     "fe2ac8a9ebb1709b932060be91a7044c8c3672639f414508b649df32f643d21c": {
       "destinationId": "news",
