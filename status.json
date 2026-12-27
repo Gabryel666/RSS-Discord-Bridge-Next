@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T19:57:37.720Z",
+  "updatedAt": "2026-12-27T23:41:58.528Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -19,23 +19,23 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": null,
       "lastModified": null,
       "feedTitle": "Guide du Rôliste Galactique : les dernières news du jeu de rôles",
       "itemCount": 40,
       "parserVersion": 2,
-      "lastArticleAt": "2026-12-26T16:30:00.000Z"
+      "lastArticleAt": "2026-12-27T23:00:00.000Z"
     },
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -47,9 +47,9 @@
     "csb": {
       "name": "Custom System Builder",
       "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"f43b473b7cfe544f0461514bac6fb515\"",
       "lastModified": null,
@@ -61,10 +61,10 @@
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -75,10 +75,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -89,10 +89,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -103,10 +103,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -117,10 +117,10 @@
     "fvt-systeme-vampire-5ed": {
       "name": "Système Vampire 5ed",
       "url": "https://github.com/WoD5E-Developers/wod5e/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"0ed70f890612f940e656283ecbfa19dc\"",
       "lastModified": null,
@@ -131,10 +131,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -145,10 +145,10 @@
     "fvt-systeme-shadowrun-6": {
       "name": "Système Shadowrun 6",
       "url": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"e5700f4b8c1d4013dc69745ba5611d43\"",
       "lastModified": null,
@@ -159,10 +159,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -173,10 +173,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -187,10 +187,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": "W/\"cbdbb45553f99a48ec7bd06616ac881c\"",
       "lastModified": null,
@@ -201,10 +201,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -215,12 +215,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-27T19:37:17.938Z",
+      "lastCheck": "2026-12-27T23:41:58.528Z",
       "status": "ok",
       "parserVersion": 2,
-      "lastSuccess": "2026-12-27T19:37:17.938Z",
+      "lastSuccess": "2026-12-27T23:41:58.528Z",
       "error": null,
-      "etag": "\"7d6112ce7f4d2afedf0ecaa9a27deef3e69bcf95bfe3f65b739a1734b14177a6\"",
+      "etag": "\"a7833c132505894df8a341528f59b81dc2bb5fba729ed2f0c81e86b9f2e25cef\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 0,
@@ -228,6 +228,126 @@
     }
   },
   "articles": [
+    {
+      "title": "Hebdo du 28 décembre 2026",
+      "link": "https://www.legrog.org/grog/hebdo/28-12-2026",
+      "guid": "https://www.legrog.org/grog/hebdo/28-12-2026",
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg",
+      "description": "Il est trop tard, même pour le Père Noël. Tous les cadeaux ont déjà été distribués. Et pourtant il refuse encore de révéler la liste des enfants pas sages malgré les demandes insistantes des parents. Et comme à chaque fois qu’on le prend en défaut, le vieil homme préfère lancer un ultime pavé dans la mare plutôt que de faire face à ses responsabilités. Cette fois-ci, il menace de geler les dernières fiches du GRoG, arguant qu’elles constituent une menace pour la bonne pratique du jeu de rôle et la santé des enfants. Mais sa menace ne saurait fonctionner cette fois-ci. Car depuis la mise en place de la nouvelle version du GRoG, le processus de fichage crée une intrication quantique entre plusieurs sites de conservation des ouvrages, ouvrant automatiquement l’accès à chacun de ces derniers depuis n’importe quelle interface de l’Ordo Grogensis. Et pour preuve, voici la liste des dernières fiches en question : Des écrans de MJ en pagaille pour Ptolus, Starfinder, et World of Warcraft ! La version limitée de World of Warcraft ; la fin de la campagne impériale avec l’Empire en Ruine et son Compagnon ; l’École des Amachaqs pour Sapa Inca ; le recueil de scénarios Over Troubled Waters – Ga",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/grog/hebdo/28-12-2026",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-27T23:41:58.528Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ]
+    },
+    {
+      "title": "World of Warcraft - DM's screen",
+      "link": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
+      "guid": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11567.jpg",
+      "description": "Wizards of the Coast - D&D5 . C’est le moment de se libérer de vos écrans d’ordinateurs !",
+      "publishedAt": "2026-12-27T20:20:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-27T23:41:58.528Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ]
+    },
+    {
+      "title": "Arcana Unleashed Map Pack",
+      "link": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
+      "guid": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11578.jpg",
+      "description": "Wizards of the Coast - D&D5. La magie au bout des doigts avec ce pack de cartes !",
+      "publishedAt": "2026-12-27T20:17:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-27T23:41:58.528Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ]
+    },
+    {
+      "title": "L'École des Amachaqs",
+      "link": "https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
+      "guid": "https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11579.jpg",
+      "description": "Odonata éditions - Sapa Inca. Huit scénarios viennent enrichir l'éventail des possibles... et des destinations, dans l'Empire inca et en Amazonie.",
+      "publishedAt": "2026-12-27T20:15:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-27T23:41:58.528Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ]
+    },
+    {
+      "title": "Compagnon",
+      "link": "https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
+      "guid": "https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11577.jpg",
+      "description": "Khaos Project - Warhammer. Le Compagnon dans l'ultime étape de votre voyage pour sauver l'Empire ... ou le condamner !",
+      "publishedAt": "2026-12-27T16:30:00.000Z",
+      "categories": [],
+      "key": "url:https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-27T23:41:58.528Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ]
+    },
     {
       "title": "Empire en Ruines (L')",
       "link": "https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruines-fr",
@@ -7799,9 +7919,9 @@
     }
   ],
   "summary": {
-    "checked": 0,
-    "newArticles": 0,
-    "stored": 346,
+    "checked": 16,
+    "newArticles": 5,
+    "stored": 351,
     "active": 16,
     "errors": 0
   }

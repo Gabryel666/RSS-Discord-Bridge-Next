@@ -32,6 +32,156 @@
       "attempts": 1,
       "reason": "Message accepté par Discord.",
       "updatedAt": "2026-12-26T19:02:38.054Z"
+    },
+    "fded652a7bd645f7537bceb28518a1b2dbbffb19411eb066ac0277fb10d445b0": {
+      "destinationId": "news",
+      "articleKey": "url:https://www.legrog.org/grog/hebdo/28-12-2026",
+      "article": {
+        "title": "Hebdo du 28 décembre 2026",
+        "link": "https://www.legrog.org/grog/hebdo/28-12-2026",
+        "guid": "https://www.legrog.org/grog/hebdo/28-12-2026",
+        "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg",
+        "description": "Il est trop tard, même pour le Père Noël. Tous les cadeaux ont déjà été distribués. Et pourtant il refuse encore de révéler la liste des enfants pas sages malgré les demandes insistantes des parents. Et comme à chaque fois qu’on le prend en défaut, le vieil homme préfère lancer un ultime pavé dans la mare plutôt que de faire face à ses responsabilités. Cette fois-ci, il menace de geler les dernières fiches du GRoG, arguant qu’elles constituent une menace pour la bonne pratique du jeu de rôle et la santé des enfants. Mais sa menace ne saurait fonctionner cette fois-ci. Car depuis la mise en place de la nouvelle version du GRoG, le processus de fichage crée une intrication quantique entre plusieurs sites de conservation des ouvrages, ouvrant automatiquement l’accès à chacun de ces derniers depuis n’importe quelle interface de l’Ordo Grogensis. Et pour preuve, voici la liste des dernières fiches en question : Des écrans de MJ en pagaille pour Ptolus, Starfinder, et World of Warcraft ! La version limitée de World of Warcraft ; la fin de la campagne impériale avec l’Empire en Ruine et son Compagnon ; l’École des Amachaqs pour Sapa Inca ; le recueil de scénarios Over Troubled Waters – Ga",
+        "publishedAt": "2026-12-27T23:00:00.000Z",
+        "categories": [],
+        "key": "url:https://www.legrog.org/grog/hebdo/28-12-2026",
+        "sourceId": "grog",
+        "sourceName": "Le Grog",
+        "observedAt": "2026-12-27T23:41:58.528Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
+    },
+    "a4febf6f635b09c3256ba165a92a67cd291b7919f58e334076f727f0835e23b8": {
+      "destinationId": "news",
+      "articleKey": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
+      "article": {
+        "title": "World of Warcraft - DM's screen",
+        "link": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
+        "guid": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
+        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11567.jpg",
+        "description": "Wizards of the Coast - D&D5 . C’est le moment de se libérer de vos écrans d’ordinateurs !",
+        "publishedAt": "2026-12-27T20:20:00.000Z",
+        "categories": [],
+        "key": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
+        "sourceId": "grog",
+        "sourceName": "Le Grog",
+        "observedAt": "2026-12-27T23:41:58.528Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
+    },
+    "2a5701086d1b62ad67fec9fa2fa92792df2a6cf8fa15ad0b5293665059d5c448": {
+      "destinationId": "news",
+      "articleKey": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
+      "article": {
+        "title": "Arcana Unleashed Map Pack",
+        "link": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
+        "guid": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
+        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11578.jpg",
+        "description": "Wizards of the Coast - D&D5. La magie au bout des doigts avec ce pack de cartes !",
+        "publishedAt": "2026-12-27T20:17:00.000Z",
+        "categories": [],
+        "key": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
+        "sourceId": "grog",
+        "sourceName": "Le Grog",
+        "observedAt": "2026-12-27T23:41:58.528Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
+    },
+    "467618bf36befd49a0fdec7f412d8232e40441f3a260e87437a6f157c31174f4": {
+      "destinationId": "news",
+      "articleKey": "url:https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
+      "article": {
+        "title": "L'École des Amachaqs",
+        "link": "https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
+        "guid": "https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
+        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11579.jpg",
+        "description": "Odonata éditions - Sapa Inca. Huit scénarios viennent enrichir l'éventail des possibles... et des destinations, dans l'Empire inca et en Amazonie.",
+        "publishedAt": "2026-12-27T20:15:00.000Z",
+        "categories": [],
+        "key": "url:https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
+        "sourceId": "grog",
+        "sourceName": "Le Grog",
+        "observedAt": "2026-12-27T23:41:58.528Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
+    },
+    "fe2ac8a9ebb1709b932060be91a7044c8c3672639f414508b649df32f643d21c": {
+      "destinationId": "news",
+      "articleKey": "url:https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
+      "article": {
+        "title": "Compagnon",
+        "link": "https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
+        "guid": "https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
+        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11577.jpg",
+        "description": "Khaos Project - Warhammer. Le Compagnon dans l'ultime étape de votre voyage pour sauver l'Empire ... ou le condamner !",
+        "publishedAt": "2026-12-27T16:30:00.000Z",
+        "categories": [],
+        "key": "url:https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
+        "sourceId": "grog",
+        "sourceName": "Le Grog",
+        "observedAt": "2026-12-27T23:41:58.528Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
     }
   }
 }
