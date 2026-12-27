@@ -44,34 +44,10 @@
     "a4febf6f635b09c3256ba165a92a67cd291b7919f58e334076f727f0835e23b8": {
       "destinationId": "news",
       "articleKey": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
-      "article": {
-        "title": "World of Warcraft - DM's screen",
-        "link": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
-        "guid": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
-        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11567.jpg",
-        "description": "Wizards of the Coast - D&D5 . C’est le moment de se libérer de vos écrans d’ordinateurs !",
-        "publishedAt": "2026-12-27T20:20:00.000Z",
-        "categories": [],
-        "key": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
-        "sourceId": "grog",
-        "sourceName": "Le Grog",
-        "observedAt": "2026-12-27T23:41:58.528Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "news",
-            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ]
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-27T23:42:28.279Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-27T23:42:31.180Z"
     },
     "2a5701086d1b62ad67fec9fa2fa92792df2a6cf8fa15ad0b5293665059d5c448": {
       "destinationId": "news",
