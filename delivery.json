@@ -68,34 +68,10 @@
     "fe2ac8a9ebb1709b932060be91a7044c8c3672639f414508b649df32f643d21c": {
       "destinationId": "news",
       "articleKey": "url:https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
-      "article": {
-        "title": "Compagnon",
-        "link": "https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
-        "guid": "https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
-        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11577.jpg",
-        "description": "Khaos Project - Warhammer. Le Compagnon dans l'ultime étape de votre voyage pour sauver l'Empire ... ou le condamner !",
-        "publishedAt": "2026-12-27T16:30:00.000Z",
-        "categories": [],
-        "key": "url:https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
-        "sourceId": "grog",
-        "sourceName": "Le Grog",
-        "observedAt": "2026-12-27T23:41:58.528Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "news",
-            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ]
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-27T23:42:41.748Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-27T23:42:44.803Z"
     }
   }
 }
