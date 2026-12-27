@@ -52,34 +52,10 @@
     "2a5701086d1b62ad67fec9fa2fa92792df2a6cf8fa15ad0b5293665059d5c448": {
       "destinationId": "news",
       "articleKey": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
-      "article": {
-        "title": "Arcana Unleashed Map Pack",
-        "link": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
-        "guid": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
-        "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11578.jpg",
-        "description": "Wizards of the Coast - D&D5. La magie au bout des doigts avec ce pack de cartes !",
-        "publishedAt": "2026-12-27T20:17:00.000Z",
-        "categories": [],
-        "key": "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
-        "sourceId": "grog",
-        "sourceName": "Le Grog",
-        "observedAt": "2026-12-27T23:41:58.528Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "news",
-            "ruleId": "47dee5ff-bece-4149-b903-e251121c4256",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ]
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-27T23:42:32.811Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-27T23:42:35.605Z"
     },
     "467618bf36befd49a0fdec7f412d8232e40441f3a260e87437a6f157c31174f4": {
       "destinationId": "news",
