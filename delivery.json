@@ -84,8 +84,10 @@
           }
         ]
       },
-      "status": "pending",
-      "attempts": 0
+      "status": "sending",
+      "attempts": 1,
+      "reason": "Envoi réservé.",
+      "updatedAt": "2026-12-27T23:42:37.143Z"
     },
     "fe2ac8a9ebb1709b932060be91a7044c8c3672639f414508b649df32f643d21c": {
       "destinationId": "news",
