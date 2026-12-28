@@ -1,6 +1,7 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 use reqwest::{Client, Method};
 mod update;
+mod images;
 use serde::Serialize;
 use tauri_plugin_opener::OpenerExt;
 
@@ -65,6 +66,10 @@ async fn github_request(client: tauri::State<'_, Client>, repo: String, method: 
     send(&client, &repo, &method, &path, body, token.as_deref()).await
 }
 #[tauri::command]
+async fn load_public_image(url: String) -> Result<String, String> {
+    images::data_url(&url).await
+}
+#[tauri::command]
 fn open_link(app: tauri::AppHandle, url: String) -> Result<(), String> {
     let u = reqwest::Url::parse(&url).map_err(|_| "Lien invalide.")?;
     if !matches!(u.scheme(), "https" | "http") || u.host_str().is_none() || !u.username().is_empty() || u.password().is_some() { return Err("Lien interdit.".into()); }
@@ -74,7 +79,7 @@ fn main() {
     if update::apply_if_requested() { return; }
     let client = Client::builder().redirect(reqwest::redirect::Policy::none()).timeout(std::time::Duration::from_secs(30)).build().expect("HTTP client");
     tauri::Builder::default().manage(client).plugin(tauri_plugin_opener::init())
-        .invoke_handler(tauri::generate_handler![github_connect, github_has_token, github_disconnect, github_request, open_link, update::check_update, update::install_update])
+        .invoke_handler(tauri::generate_handler![github_connect, github_has_token, github_disconnect, github_request, load_public_image, open_link, update::check_update, update::install_update])
         .run(tauri::generate_context!()).expect("application startup");
 }
 #[cfg(test)]

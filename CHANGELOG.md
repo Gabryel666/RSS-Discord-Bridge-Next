@@ -1,3 +1,11 @@
+## 0.6.4 — Journal synchronisé, images Windows et contrôle éditorial
+
+- Synchronisation des publications à l’ouverture, au retour dans l’application et toutes les minutes lorsqu’elle est visible.
+- Statut des envois Discord par article, filtres de publication et possibilité de bloquer ou réautoriser un article individuellement.
+- Exclusion des articles selon une partie de leur adresse, propre à chaque source, sans les supprimer du journal.
+- Chargement natif sécurisé des images sur Windows lorsque l’affichage direct échoue ; cache local en mémoire.
+- Respect des exclusions dans les envois automatiques et manuels, sans renvoyer les articles déjà collectés.
+
 ## 0.6.3 — Flux intelligents et illustrations améliorées
 
 - Conversion automatique des dépôts GitHub et GitLab en flux de releases, et des chaînes YouTube en flux de vidéos.

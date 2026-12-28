@@ -1,4 +1,7 @@
 import '../docs/collection-policy.js';
+import '../docs/article-state.js';
+export const articleBlocked=globalThis.RDBArticleState.blocked;
+export const sourceExcluded=globalThis.RDBArticleState.sourceExcluded;
 export const collectionInterval=globalThis.RDBPolicy.interval;
 export const normalize = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase('fr').trim();
 export function canonicalUrl(value) {
@@ -40,11 +43,13 @@ export function validate(config) {
     }
   }
   if (errors.length) return errors;
+  if(config.blockedArticles!==undefined&&(!Array.isArray(config.blockedArticles)||config.blockedArticles.length>10000||config.blockedArticles.some(k=>typeof k!=='string'||!k||k.length>4096)))errors.push('invalid blocked articles');
   const sourceIds = new Set(config.sources.map(x=>x.id));
   const collectionIds = new Set(config.collections.map(x=>x.id));
   const destIds = new Set(config.destinations.map(x=>x.id));
   for (const c of config.collections) if(c.intervalMinutes!==undefined&&(!Number.isInteger(c.intervalMinutes)||c.intervalMinutes<15||c.intervalMinutes>10080))errors.push(c.id+': invalid collection interval');
   for (const source of config.sources) {
+    if(source.excludeUrl!==undefined&&(!Array.isArray(source.excludeUrl)||source.excludeUrl.length>50||source.excludeUrl.some(t=>typeof t!=='string'||!t.trim()||t.length>200)))errors.push(source.id+': invalid URL exclusions');
     if (!canonicalUrl(source.url)) errors.push(source.id + ': invalid feed URL');
     if (!Number.isInteger(source.intervalMinutes) || source.intervalMinutes < 15) errors.push(source.id + ': invalid interval');
     if (!Array.isArray(source.collectionIds) || source.collectionIds.some(x=>!collectionIds.has(x))) errors.push(source.id + ': unknown collection');
@@ -79,7 +84,7 @@ export function plan(config, itemsBySource, delivered = []) {
         const dest = destinations.get(rule.destinationId);
         if (!dest || dest.enabled === false) continue;
         const deliveryKey = JSON.stringify([key, dest.id]);
-        const status = !matches(article, rule) ? 'filtered' : known.has(deliveryKey) ? 'duplicate' : rule.mode === 'moderated' ? 'review' : 'preview';
+        const status = articleBlocked(config,key)||sourceExcluded(source,article)||!matches(article, rule) ? 'filtered' : known.has(deliveryKey) ? 'duplicate' : rule.mode === 'moderated' ? 'review' : 'preview';
         // Never publish here. A simulated or moderated route must not reserve a real delivery.
         rows.push({sourceId:source.id, ruleId:rule.id, destinationId:dest.id, title:article.title, link:canonicalUrl(article.link), deliveryKey, status, mode:rule.mode});
       }

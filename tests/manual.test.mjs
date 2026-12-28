@@ -30,3 +30,10 @@ test('uncertain response is not retried automatically; hidden invalid webhook re
  const f=fixture(),r=await manualSend({...f,checkpoint:async()=>{},send:async()=>{throw Error('network')}});assert.equal(r.status,'uncertain');
  const g=fixture(),s=await manualSend({...g,webhook:'',checkpoint:async()=>{},send:async()=>{throw Error('should not be called')}});assert.equal(s.status,'failed');
 });
+
+test('article blocks and source URL exclusions prohibit manual delivery before any network call',async()=>{
+ for(const mode of ['blocked','excluded']){
+  const f=fixture();if(mode==='blocked')f.config.blockedArticles=[input.key];else f.config.sources.find(s=>s.id==='fix').excludeUrl=['example.org/a'];
+  await assert.rejects(manualSend({...f,checkpoint:async()=>assert.fail('must not reserve'),send:async()=>assert.fail('must not send')}),/bloquée/);
+ }
+});

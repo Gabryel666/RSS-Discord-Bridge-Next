@@ -1,5 +1,5 @@
 import {createHash} from 'node:crypto';
-import {articleKey, plan, validate} from './core.mjs';
+import {articleKey, plan, validate, articleBlocked, sourceExcluded} from './core.mjs';
 import {webhookUrl, sendArticle} from './discord.mjs';
 
 export const emptyDelivery = () => ({schemaVersion:1, entries:{}});
@@ -12,6 +12,7 @@ function activeSince(config){
  const n=Date.parse(config.settings.publishSince);return Number.isFinite(n)?n:null;
 }
 function route(config, article, destId){
+ if(articleBlocked(config,articleKey(article.sourceId,article))||sourceExcluded(config.sources.find(s=>s.id===article.sourceId),article))return null;
  const since=activeSince(config);
  if(since===null||article.baseline||Date.parse(article.observedAt)<since)return null;
  if(article.publishedAt&&Date.parse(article.publishedAt)<since)return null;
@@ -54,7 +55,7 @@ export async function publishDestination({config,ledger,destinationId,secretName
   const time=now();
   if(e.status==='sending'){setStatus(e,'uncertain','Exécution interrompue après réservation, vérifier Discord.',time);await checkpoint();continue}
   const target=route(config,e.article,destinationId);
-  if(!target){setStatus(e,'cancelled','Affectation ou période de diffusion modifiée.',time);await checkpoint();continue}
+  if(!target){const blocked=articleBlocked(config,e.articleKey)||sourceExcluded(config.sources.find(s=>s.id===e.article?.sourceId),e.article);setStatus(e,'cancelled',blocked?'Publication bloquée par vos réglages.':'Affectation ou période de diffusion modifiée.',time);await checkpoint();continue}
   if(!url){e.reason='Webhook absent ou invalide. En attente de configuration.';await checkpoint();break}
   if(e.nextAttemptAt&&time<Date.parse(e.nextAttemptAt))continue;
   if(attempted>=limit)break;

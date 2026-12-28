@@ -2,7 +2,7 @@ import {readFile,writeFile,appendFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
-import {articleKey,validate} from './core.mjs';
+import {articleKey,validate,articleBlocked,sourceExcluded} from './core.mjs';
 import {assertLedger,deliveryId,annotateStatus} from './delivery.mjs';
 import {webhookUrl,sendArticle} from './discord.mjs';
 
@@ -13,6 +13,7 @@ export function manualTarget(config,state,{sourceId,key,destinationId,requestId}
  const source=config.sources.find(s=>s.id===sourceId);
  const dest=config.destinations.find(d=>d.id===destinationId&&d.enabled!==false);
  if(!article||!source||!dest)throw Error('Article ou salon indisponible.');
+ if(articleBlocked(config,key)||sourceExcluded(source,article))throw Error('Publication bloquée par vos réglages.');
  const rule=config.rules.find(r=>r.enabled!==false&&r.destinationId===dest.id&&(r.sourceIds.includes(source.id)||source.collectionIds.some(id=>r.collectionIds.includes(id))));
  if(!rule)throw Error('Ce salon n’est pas affecté à ce flux.');
  const collection=config.collections.find(c=>source.collectionIds.includes(c.id)&&rule.collectionIds.includes(c.id))||config.collections.find(c=>source.collectionIds.includes(c.id));
