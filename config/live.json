@@ -78,20 +78,6 @@
       "intervalMinutes": 30
     },
     {
-      "id": "podcasts",
-      "name": "Podcasts",
-      "style": {
-        "format": "embed",
-        "color": "#b48950",
-        "prefix": "",
-        "showSource": true,
-        "showDescription": true,
-        "showDate": true,
-        "showImage": true
-      },
-      "intervalMinutes": 60
-    },
-    {
       "id": "8d8215e3-df8e-485f-a6a9-6c19417846ab",
       "name": "Outils",
       "style": {
