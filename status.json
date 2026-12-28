@@ -7989,7 +7989,15 @@
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-28T13:19:36.052Z"
-      }
+      },
+      "manualDeliveries": [
+        {
+          "requestId": "6a66c0f8-719f-41c0-ae58-bba405611b58",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T15:33:31.816Z"
+        }
+      ]
     },
     {
       "title": "Dit des Cieux (Le)",
