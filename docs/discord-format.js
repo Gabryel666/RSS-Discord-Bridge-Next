@@ -25,6 +25,9 @@
   const name=safe(style.webhookName,80).trim();if(name&&!/(discord|clyde)/i.test(name))fields.username=name;
   const avatar=webUrl(style.webhookAvatar,true);if(avatar)fields.avatar_url=avatar;
   if(style.silent)fields.flags=4096;
+  const video=url&&/^(www\.|m\.)?(youtube\.com|youtu\.be)$/i.test(new URL(url).hostname);
+  const mediaLabel=video?'Voir la vidéo ↗':'Ouvrir l’article ↗';
+  const mediaLink=url&&image&&style.showMediaLink?{label:mediaLabel,url}:null;
   const button=url&&style.showButton?{type:1,components:[{type:2,style:5,label:safe(style.buttonLabel||'Lire l’article',80),url}]}:null;
   if(modern){
    fields.flags=(fields.flags||0)|32768;
@@ -45,6 +48,7 @@
     content.push(titleBlock);if(summary)content.push(summary);
    }
    if(gallery&&layout!=='top'&&layout!=='thumbnail')content.push(gallery);
+   if(mediaLink){const target=mediaLink.url.replace(/[()\\]/g,m=>'%'+m.charCodeAt(0).toString(16).toUpperCase());if(target.length<=2048)content.push(text('-# ['+mediaLink.label+']('+target+')'));}
    if(categories)content.push(text('-# '+plain(categories)));
    for(const f of custom)content.push(text('**'+plain(f.name)+'** · '+plain(f.value)));
    if(style.separator!==false&&(button||footer||timestamp||source&&style.sourcePlacement!=='author'))content.push(separator());
@@ -63,6 +67,7 @@
    return fields;
   }
   const embed={title,color:color(style.color)};
+  const classicButton=button||mediaLink&&mediaLink.url.length<=512&&{type:1,components:[{type:2,style:5,label:mediaLabel,url:mediaLink.url}]};
   if(header)fields.content=header;
   if(url&&style.linkTitle!==false)embed.url=url;
   if(description)embed.description=description;
@@ -72,10 +77,10 @@
   const extra=[...(categories?[{name:'Catégories',value:categories,inline:false}]:[]),...custom];if(extra.length)embed.fields=extra;
   const thumbnail=webUrl(style.thumbnailUrl,true);if(thumbnail)embed.thumbnail={url:thumbnail};
   if(image){
-   if(layout==='top'){if(button)fields.components=[button];return {...fields,embeds:[{image,color:embed.color},embed]};}
+   if(layout==='top'){if(classicButton)fields.components=[classicButton];return {...fields,embeds:[{image,color:embed.color},embed]};}
    embed[layout==='thumbnail'?'thumbnail':'image']=image;
   }
-  if(button)fields.components=[button];
+  if(classicButton)fields.components=[classicButton];
   return {...fields,embeds:[embed]};
  }
  root.RDBDiscord={formatDiscord};

@@ -1,4 +1,4 @@
-name: Verify one article illustration
+name: Verify article or source illustrations
 run-name: Vérification image ${{ inputs.request_id }}
 on:
   workflow_dispatch:
@@ -10,7 +10,7 @@ on:
         required: true
         type: string
       article_key:
-        required: true
+        required: false
         type: string
 permissions:
   contents: write
@@ -21,10 +21,11 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-slim
-    timeout-minutes: 4
+    timeout-minutes: 18
     env:
       SOURCE_ID: ${{ inputs.source_id }}
       ARTICLE_KEY: ${{ inputs.article_key }}
+      REQUEST_ID: ${{ inputs.request_id }}
     steps:
       - uses: actions/checkout@v4
         with:

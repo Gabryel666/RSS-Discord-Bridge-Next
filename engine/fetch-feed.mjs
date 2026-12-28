@@ -5,6 +5,7 @@ import {isIP} from 'node:net';
 import ipaddr from 'ipaddr.js';
 import Parser from 'rss-parser';
 import {isOwnReleaseFeed,fetchOwnReleases} from './github-releases.mjs';
+import '../docs/feed-url.js';
 
 const MAX_BYTES = 3 * 1024 * 1024;
 const parser = new Parser({
@@ -41,8 +42,22 @@ function request(u,ip,headers,{probe=false,binary=false}={}){
     req.on('error',reject); req.on('close',()=>clearTimeout(timer));
   });
 }
+export async function resolveFeedUrl(raw){
+ const normalized=globalThis.RDBFeedUrl.normalize(raw);
+ if(!normalized.resolve)return normalized.url;
+ let u=checkUrl(normalized.url);
+ for(let n=0;n<4;n++){
+  if(u.protocol!=='https:'||!['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname))throw Error('Résolution YouTube impossible : utilisez le lien /channel/UC…');
+  const r=await request(u,await resolvePublic(u),{Accept:'text/html, application/xhtml+xml'});
+  if([301,302,303,307,308].includes(r.status)&&r.headers.location){u=checkUrl(new URL(r.headers.location,u).href);continue;}
+  if(r.status===200){const feed=globalThis.RDBFeedUrl.youtubeFeedFromHtml(r.body);if(feed)return feed;}
+  break;
+ }
+ throw Error('Résolution YouTube impossible : utilisez le lien /channel/UC…');
+}
 export async function fetchFeed(raw,conditional={}){
-  if(process.env.RSS_RELEASES_TOKEN&&isOwnReleaseFeed(raw,process.env.GITHUB_REPOSITORY))return fetchOwnReleases(raw,conditional);
+  raw=await resolveFeedUrl(raw);
+  if(process.env.RSS_RELEASES_TOKEN&&isOwnReleaseFeed(raw,process.env.GITHUB_REPOSITORY))return {...await fetchOwnReleases(raw,conditional),resolvedUrl:raw};
   let u=checkUrl(raw);let headers={};
   if(conditional.etag)headers['If-None-Match']=conditional.etag;
   if(conditional.lastModified)headers['If-Modified-Since']=conditional.lastModified;
@@ -55,10 +70,10 @@ export async function fetchFeed(raw,conditional={}){
       if(next.origin!==u.origin)headers={};
       u=next;continue;
     }
-    if(r.status===304)return {notModified:true,etag:r.headers.etag||conditional.etag,lastModified:r.headers['last-modified']||conditional.lastModified};
+    if(r.status===304)return {resolvedUrl:raw,notModified:true,etag:r.headers.etag||conditional.etag,lastModified:r.headers['last-modified']||conditional.lastModified};
     if(r.status!==200)throw Error('HTTP '+r.status);
     const feed=await parseFeed(r.body,u.href);
-    return {...feed,etag:r.headers.etag,lastModified:r.headers['last-modified']};
+    return {...feed,resolvedUrl:raw,etag:r.headers.etag,lastModified:r.headers['last-modified']};
   }
   throw Error('Trop de redirections.');
 }

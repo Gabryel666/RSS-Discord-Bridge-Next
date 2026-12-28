@@ -65,3 +65,12 @@ test('French article dates use DD/MM/YYYY in variables and both Discord formats'
  const invalid=formatDiscord({...a,publishedAt:'invalid'},style);
  assert.ok(!JSON.stringify(invalid).includes('Invalid Date'));
 });
+
+test('optional media link uses the article URL, never the asset URL; YouTube label is explicit',()=>{
+ const a={title:'Video',link:'https://www.youtube.com/watch?v=abcdefghijk',imageUrl:'https://example.org/frame.jpg'};
+ const p=formatDiscord(a,{format:'components',showMediaLink:true,imageLayout:'wide'});
+ assert.ok(p.components[0].components.some(c=>c.type===10&&c.content.includes('[Voir la vidéo ↗](https://www.youtube.com/watch?v=abcdefghijk)')));
+ const classic=formatDiscord(a,{format:'embed',showMediaLink:true});
+ assert.equal(classic.components[0].components[0].url,a.link);
+ const disabled=formatDiscord(a,{format:'components',showMediaLink:false});assert.ok(!JSON.stringify(disabled).includes('Voir la vidéo'));
+});

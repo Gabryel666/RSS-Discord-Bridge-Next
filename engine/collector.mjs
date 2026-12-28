@@ -6,7 +6,7 @@ const MAX_ARTICLES=500;
 function safeError(e){
   const msg=String(e?.message||'Erreur de collecte');
   if(/^HTTP \d{3}$/.test(msg))return msg;
-  if(/^(URL non autorisée|Adresse réseau privée|Délai de téléchargement|Flux trop volumineux|Encodage de réponse|Le document ne ressemble|Déclaration XML|Trop de redirections|Redirection sans destination)/.test(msg))return msg.slice(0,200);
+  if(/^(URL non autorisée|Adresse réseau privée|Délai de téléchargement|Flux trop volumineux|Encodage de réponse|Le document ne ressemble|Déclaration XML|Trop de redirections|Redirection sans destination|Résolution YouTube impossible)/.test(msg))return msg.slice(0,200);
   if(e?.code==='ENOTFOUND'||e?.code==='EAI_AGAIN')return 'Résolution DNS impossible';
   return 'Flux indisponible ou XML invalide';
 }
@@ -27,9 +27,9 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
     const same=old.url===s.url;
     const next={...(same?old:{}),name:s.name,url:s.url,lastCheck:date};
     try {
-      const feed=await fetcher(s.url,same&&old.parserVersion===3?{etag:old.etag,lastModified:old.lastModified}:{});
+      const feed=await fetcher(same&&old.resolvedFeedUrl?old.resolvedFeedUrl:s.url,same&&old.parserVersion===3?{etag:old.etag,lastModified:old.lastModified}:{});
       if(!feed.notModified&&!Array.isArray(feed.items))throw Error('Flux invalide');
-      Object.assign(next,{status:'ok',parserVersion:3,lastSuccess:date,error:null,consecutiveErrors:0,lastResult:feed.notModified?'unchanged':'updated',etag:feed.etag||null,lastModified:feed.lastModified||null,feedTitle:feed.title||next.feedTitle||s.name});
+      Object.assign(next,{status:'ok',resolvedFeedUrl:feed.resolvedUrl||next.resolvedFeedUrl||s.url,parserVersion:3,lastSuccess:date,error:null,consecutiveErrors:0,lastResult:feed.notModified?'unchanged':'updated',etag:feed.etag||null,lastModified:feed.lastModified||null,feedTitle:feed.title||next.feedTitle||s.name});
       if(!feed.notModified){
         next.itemCount=feed.items.length;
         const dates=feed.items.map(a=>a.publishedAt).filter(Boolean).sort();
