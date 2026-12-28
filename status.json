@@ -698,8 +698,9 @@
         {
           "requestId": "01110676-4fb8-41c7-8bff-ec55858d006b",
           "destinationId": "news",
-          "status": "sending",
-          "updatedAt": "2026-12-28T10:30:51.229Z"
+          "status": "sent",
+          "updatedAt": "2026-12-28T10:30:54.005Z",
+          "reason": "Article envoyé manuellement."
         }
       ]
     },
