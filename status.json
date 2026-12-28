@@ -1883,8 +1883,10 @@
         {
           "requestId": "338a218f-f6f6-498f-8f5e-d9c2ddc61aa2",
           "destinationId": "news",
-          "status": "sending",
-          "updatedAt": "2026-12-28T14:25:46.498Z"
+          "status": "sent",
+          "updatedAt": "2026-12-28T14:25:49.992Z",
+          "imageDelivery": "attached",
+          "reason": "Article envoyé manuellement."
         }
       ]
     },
