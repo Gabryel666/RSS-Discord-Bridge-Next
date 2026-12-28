@@ -146,6 +146,41 @@
         "customFields": []
       },
       "intervalMinutes": 720
+    },
+    {
+      "id": "7628a863-5464-4c12-a06d-04675d88d486",
+      "name": "Intelligence Artificielle",
+      "style": {
+        "format": "components",
+        "color": "#2591d4",
+        "prefix": "",
+        "showSource": false,
+        "showDescription": true,
+        "showDate": false,
+        "showImage": true,
+        "imageLayout": "wide",
+        "imageDeliveryMode": "attachment",
+        "sourcePlacement": "footer",
+        "footerText": "",
+        "descriptionLimit": 1200,
+        "linkTitle": true,
+        "showCategories": false,
+        "headerText": " {{source}} - Actualités AI",
+        "webhookName": "",
+        "webhookAvatar": "",
+        "authorIcon": "",
+        "footerIcon": "",
+        "thumbnailUrl": "",
+        "showButton": false,
+        "buttonLabel": "Lire l’article",
+        "separator": false,
+        "separatorSpacing": "small",
+        "imageSpoiler": false,
+        "silent": true,
+        "titleSize": "normal",
+        "customFields": []
+      },
+      "intervalMinutes": 720
     }
   ],
   "sources": [
@@ -400,6 +435,22 @@
       "include": [],
       "exclude": [],
       "publishSince": "2026-12-24T10:55:42.125Z",
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+      "name": "Intelligence Artificielle → 🔹𝖠𝖨",
+      "sourceIds": [],
+      "collectionIds": [
+        "7628a863-5464-4c12-a06d-04675d88d486"
+      ],
+      "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+      "mode": "auto",
+      "publishSince": "2026-12-28T14:04:29.922Z",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
       "field": "title",
       "match": "any"
     }
