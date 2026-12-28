@@ -1962,7 +1962,15 @@
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-28T14:25:02.025Z"
-      }
+      },
+      "manualDeliveries": [
+        {
+          "requestId": "aeb54546-c2f7-44b7-9a71-5673a3ac9cb2",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T14:29:07.901Z"
+        }
+      ]
     },
     {
       "title": "L'École des Amachaqs",
