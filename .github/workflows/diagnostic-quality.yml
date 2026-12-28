@@ -1,0 +1,17 @@
+name: Real Grog image quality (no Discord posting)
+on:
+  push:
+    branches: ['diagnostic/grog-image-quality']
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: node diagnostics/grog-quality.mjs
