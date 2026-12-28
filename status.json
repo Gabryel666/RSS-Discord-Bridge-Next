@@ -7636,7 +7636,15 @@
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-28T13:03:10.979Z"
-      }
+      },
+      "manualDeliveries": [
+        {
+          "requestId": "63c0ff61-bc81-43c0-92dc-c6d9898929af",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T15:31:16.285Z"
+        }
+      ]
     },
     {
       "title": "Gauthier Redon",
