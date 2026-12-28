@@ -46,7 +46,7 @@
       "id": "foundry",
       "name": "Foundry VTT",
       "style": {
-        "format": "components",
+        "format": "embed",
         "color": "#7264a8",
         "prefix": "",
         "showSource": false,
@@ -354,7 +354,7 @@
       "match": "any"
     },
     {
-      "id": "dbb632ea-e31d-4c2d-8a1a-af3e21eb6f31",
+      "id": "32bd27af-26c0-419a-ad18-8879a8d278d3",
       "name": "Foundry VTT → 🔹𝖥𝗈𝗎𝗇𝖽𝗋𝗒",
       "collectionIds": [
         "foundry"
