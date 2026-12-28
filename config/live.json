@@ -299,7 +299,9 @@
       "id": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "collectionIds": [],
+      "collectionIds": [
+        "98844f1d-2910-4c4f-a06d-86b3f216cc8e"
+      ],
       "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future",
@@ -382,22 +384,6 @@
       "include": [],
       "exclude": [],
       "publishSince": "2026-12-24T10:55:42.125Z",
-      "field": "title",
-      "match": "any"
-    },
-    {
-      "id": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
-      "name": "Jeux gratuits → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
-      "sourceIds": [
-        "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23"
-      ],
-      "collectionIds": [],
-      "destinationId": "news",
-      "mode": "auto",
-      "publishSince": "2026-12-28T13:49:40.778Z",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
       "field": "title",
       "match": "any"
     },
