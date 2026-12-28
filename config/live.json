@@ -227,17 +227,6 @@
       "firstSync": "future"
     },
     {
-      "id": "fvt-systeme-shadowrun-6",
-      "name": "Système Shadowrun 6",
-      "url": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases.atom",
-      "collectionIds": [
-        "foundry"
-      ],
-      "intervalMinutes": 30,
-      "enabled": true,
-      "firstSync": "future"
-    },
-    {
       "id": "fvt-systeme-penombre",
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
