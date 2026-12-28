@@ -334,22 +334,6 @@
   ],
   "rules": [
     {
-      "id": "9fda910b-cbcc-472d-a881-0671aa71dba5",
-      "name": "RSS Discord Bridge Next : nouvelles versions → #actualites-jdr",
-      "sourceIds": [
-        "rss-discord-bridge-next-releases"
-      ],
-      "collectionIds": [],
-      "destinationId": "news",
-      "mode": "auto",
-      "publishSince": "2026-12-28T10:29:06.191Z",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "field": "title",
-      "match": "any"
-    },
-    {
       "id": "0958d39b-6135-4a02-8745-6ad43dc7afa9",
       "name": "Jeux de rôle → #actualites-jdr",
       "collectionIds": [
@@ -395,6 +379,22 @@
       "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
       "mode": "auto",
       "publishSince": "2026-12-28T13:10:57.293Z",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "85300351-1c31-4ef2-97f5-c7f06c911ae2",
+      "name": "RSS Discord Bridge Next : nouvelles versions → 🔹𝖮𝗎𝗍𝗂𝗅𝗌",
+      "sourceIds": [
+        "rss-discord-bridge-next-releases"
+      ],
+      "collectionIds": [],
+      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+      "mode": "auto",
+      "publishSince": "2026-12-28T13:11:48.944Z",
       "enabled": true,
       "include": [],
       "exclude": [],
