@@ -90,6 +90,41 @@
         "showImage": true
       },
       "intervalMinutes": 60
+    },
+    {
+      "id": "8d8215e3-df8e-485f-a6a9-6c19417846ab",
+      "name": "Outils",
+      "style": {
+        "format": "components",
+        "color": "#41634f",
+        "prefix": "",
+        "showSource": false,
+        "showDescription": false,
+        "showDate": false,
+        "showImage": true,
+        "imageLayout": "wide",
+        "imageDeliveryMode": "attachment",
+        "sourcePlacement": "footer",
+        "footerText": "",
+        "descriptionLimit": 1200,
+        "linkTitle": true,
+        "showCategories": false,
+        "headerText": " {{source}} - {{date}}",
+        "webhookName": "",
+        "webhookAvatar": "",
+        "authorIcon": "",
+        "footerIcon": "",
+        "thumbnailUrl": "",
+        "showButton": false,
+        "buttonLabel": "Lire l’article",
+        "separator": true,
+        "separatorSpacing": "small",
+        "imageSpoiler": false,
+        "silent": true,
+        "titleSize": "normal",
+        "customFields": []
+      },
+      "intervalMinutes": 30
     }
   ],
   "sources": [
@@ -347,6 +382,22 @@
         "nightly"
       ],
       "publishSince": "2026-12-24T10:55:42.125Z",
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "8dc52076-f0ad-46b1-8e7a-e17ff63167b1",
+      "name": "Outils → 🔹𝖮𝗎𝗍𝗂𝗅𝗌",
+      "sourceIds": [],
+      "collectionIds": [
+        "8d8215e3-df8e-485f-a6a9-6c19417846ab"
+      ],
+      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+      "mode": "auto",
+      "publishSince": "2026-12-28T13:10:57.293Z",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
       "field": "title",
       "match": "any"
     }
