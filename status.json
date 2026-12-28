@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:29:52.835Z",
+  "updatedAt": "2026-12-28T15:36:04.566Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -578,11 +578,11 @@
     "07ab8fdc-c638-4287-bbca-114394f7cbc1": {
       "name": "Hermes Agent",
       "url": "https://github.com/nousresearch/hermes-agent/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-28T15:36:04.566Z",
       "status": "ok",
       "resolvedFeedUrl": "https://github.com/nousresearch/hermes-agent/releases.atom",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-28T15:36:04.566Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "unchanged",
@@ -938,7 +938,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:36:04.566Z"
+      }
     },
     {
       "title": "RSS Discord Bridge Next v0.6.3",
@@ -8867,7 +8872,7 @@
     }
   ],
   "summary": {
-    "checked": 0,
+    "checked": 1,
     "newArticles": 0,
     "stored": 288,
     "active": 16,
