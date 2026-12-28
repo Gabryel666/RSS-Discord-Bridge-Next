@@ -103,6 +103,7 @@
         "footerIcon": "",
         "thumbnailUrl": "",
         "showButton": false,
+        "showMediaLink": false,
         "buttonLabel": "Lire l’article",
         "separator": true,
         "separatorSpacing": "small",
@@ -418,22 +419,6 @@
       "match": "any"
     },
     {
-      "id": "85fe7632-28f7-4781-baa7-fb255b4e035e",
-      "name": "Outils → 🔹𝖮𝗎𝗍𝗂𝗅𝗌",
-      "sourceIds": [],
-      "collectionIds": [
-        "8d8215e3-df8e-485f-a6a9-6c19417846ab"
-      ],
-      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
-      "mode": "auto",
-      "publishSince": "2026-12-28T13:10:57.293Z",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "field": "title",
-      "match": "any"
-    },
-    {
       "id": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
       "name": "Jeux gratuits → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
       "sourceIds": [],
@@ -478,6 +463,25 @@
       "enabled": true,
       "include": [],
       "exclude": [],
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
+      "name": "Outils → 🔹𝖮𝗎𝗍𝗂𝗅𝗌",
+      "sourceIds": [],
+      "collectionIds": [
+        "8d8215e3-df8e-485f-a6a9-6c19417846ab"
+      ],
+      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+      "mode": "auto",
+      "publishSince": "2026-12-28T13:10:57.293Z",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "rc",
+        "canary"
+      ],
       "field": "title",
       "match": "any"
     }
