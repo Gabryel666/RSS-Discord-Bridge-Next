@@ -1,5 +1,5 @@
 import {articleKey,validate,plan} from './core.mjs';
-import {fetchFeed,fetchPageImage} from './fetch-feed.mjs';
+import {fetchFeed,fetchPageImage,chooseImage} from './fetch-feed.mjs';
 
 export const emptyState=()=>({schemaVersion:1,updatedAt:null,sources:{},articles:[],summary:{}});
 const MAX_ARTICLES=500;
@@ -15,6 +15,7 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
   if(!previous||previous.schemaVersion!==1||!Array.isArray(previous.articles)||!previous.sources)throw Error('État incompatible.');
   const state=structuredClone(previous), date=now.toISOString(), bySource=new Map(config.sources.map(s=>[s.id,s]));
   state.articles=state.articles.filter(a=>bySource.has(a.sourceId));
+  for(const a of state.articles){if(a.imageUrl&&!chooseImage([a.imageUrl],a.link)){a.imageUrl=null;a.imageSource=null;}}
   for(const id of Object.keys(state.sources))if(!bySource.has(id))delete state.sources[id];
   const queue=config.sources.filter(s=>s.enabled!==false&&(force||!state.sources[s.id]?.lastCheck||state.sources[s.id]?.url!==s.url||now-Date.parse(state.sources[s.id].lastCheck)>=s.intervalMinutes*60000));
   const results=[];

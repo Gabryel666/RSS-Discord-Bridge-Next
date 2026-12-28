@@ -86,7 +86,7 @@ export function imageUrl(item,base){
   }
   return chooseImage(values,base);
 }
-function chooseImage(values,base){
+export function chooseImage(values,base){
   for(const value of values){
     if(typeof value!=='string'||!value.trim())continue;
     try{

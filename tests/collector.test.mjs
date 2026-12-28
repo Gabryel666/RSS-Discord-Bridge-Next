@@ -56,3 +56,11 @@ test('empty first release feed establishes baseline; first published version is 
 
 test('page metadata prefers image and rejects tracking / private addresses',()=>{assert.equal(pageImage('<meta content="/hero.jpg" property="og:image">','https://example.org/a'),'https://example.org/hero.jpg');assert.equal(pageImage('<meta name="twitter:image" content="https://127.0.0.1/p.png">','https://example.org'),null);});
 test('bounded page fallback and source diagnostics',async()=>{const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');let calls=0;const items=[1,2,3].map(n=>({title:'T'+n,link:'https://example.org/'+n}));const state=await collect(single,emptyState(),{fetcher:async()=>({items}),imageFetcher:async()=>{calls++;return 'https://example.org/hero.jpg'},imageBudget:1});assert.equal(calls,1);assert.equal(state.sources.fix.imageCount,1);assert.equal(state.articles.filter(a=>a.imageSource==='article').length,1);assert.equal(state.sources.fix.lastResult,'updated');const fail=await collect(single,state,{force:true,fetcher:async()=>{throw Error('HTTP 503')}});assert.equal(fail.sources.fix.consecutiveErrors,1);assert.equal(fail.sources.fix.lastSuccess,state.sources.fix.lastSuccess);});
+
+test('old GitHub avatars are removed from the journal and not counted as article illustrations',async()=>{
+ const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');
+ const a={title:'Old',link:'https://example.org/old',imageUrl:'https://avatars.githubusercontent.com/u/123'};
+ const state=await collect(single,emptyState(),{fetcher:async()=>({items:[a]})});
+ const next=await collect(single,state,{force:true,fetcher:async()=>({items:[{...a,imageUrl:null}]})});
+ assert.equal(next.articles[0].imageUrl,null);assert.equal(next.sources.fix.imageCount,0);
+});
