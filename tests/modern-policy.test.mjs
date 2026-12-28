@@ -49,3 +49,19 @@ test('modern card title links to the article independently of the read button',(
  const invalid=formatDiscord({...a,link:'javascript:alert(1)'},{format:'components',linkTitle:true}).components[0].components;
  assert.ok(!JSON.stringify(invalid).includes('javascript:'));
 });
+
+test('French article dates use DD/MM/YYYY in variables and both Discord formats',()=>{
+ const a={title:'Actualités',sourceName:'Le Grog',publishedAt:'2026-02-03T10:00:00Z',link:'https://example.org/a'};
+ const style={headerText:'Publication du {{date}}',footerText:'Archive {{date}}',showDate:true,showSource:false};
+ const modern=formatDiscord(a,{...style,format:'components'}).components[0].components;
+ assert.ok(modern.some(c=>c.content==='**Publication du 03/02/2026**'));
+ assert.ok(modern.some(c=>c.content?.includes('Archive 03/02/2026 · 03/02/2026')));
+ const classic=formatDiscord(a,style);
+ assert.equal(classic.content,'Publication du 03/02/2026');
+ assert.equal(classic.embeds[0].footer.text,'Archive 03/02/2026 · 03/02/2026');
+ assert.equal(classic.embeds[0].timestamp,undefined);
+ const hidden=formatDiscord(a,{format:'components',showDate:false,showSource:false});
+ assert.ok(!JSON.stringify(hidden).includes('03/02/2026'));
+ const invalid=formatDiscord({...a,publishedAt:'invalid'},style);
+ assert.ok(!JSON.stringify(invalid).includes('Invalid Date'));
+});

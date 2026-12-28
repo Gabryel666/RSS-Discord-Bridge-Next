@@ -7,7 +7,8 @@
  const color=s=>/^#[0-9a-f]{6}$/i.test(s||'')?parseInt(s.slice(1),16):0x41634f;
  const plain=s=>String(s??'').replace(/[\\`*_~|\[\]<>]/g,'\\$&').replace(/[\r\n]+/g,' ');
  const date=a=>a.publishedAt&&!Number.isNaN(Date.parse(a.publishedAt))?new Date(a.publishedAt).toISOString():undefined;
- function variables(value,a){return String(value??'').replace(/\{\{(title|source|categories|date|link)\}\}/g,(_,k)=>({title:a.title,source:a.sourceName,categories:(a.categories||[]).join(' · '),date:date(a)?.slice(0,10),link:a.link}[k]||''))}
+ const dateLabel=a=>date(a)?.slice(0,10).split('-').reverse().join('/');
+ function variables(value,a){return String(value??'').replace(/\{\{(title|source|categories|date|link)\}\}/g,(_,k)=>({title:a.title,source:a.sourceName,categories:(a.categories||[]).join(' · '),date:dateLabel(a),link:a.link}[k]||''))}
  function formatDiscord(article,style={}){
   const title=safe((style.prefix?style.prefix+' · ':'')+(article.title||'Sans titre'),256);
   const url=webUrl(article.link),modern=style.format==='components';
@@ -17,7 +18,7 @@
   const footer=safe(variables(style.footerText,article),150),header=safe(variables(style.headerText,article),200);
   const categories=style.showCategories&&Array.isArray(article.categories)?safe(article.categories.filter(x=>typeof x==='string').join(' · '),250):'';
   const custom=(Array.isArray(style.customFields)?style.customFields:[]).slice(0,4).map(f=>({name:safe(f?.name,80),value:safe(variables(f?.value,article),200),inline:!!f?.inline})).filter(f=>f.name&&f.value);
-  const timestamp=style.showDate!==false?date(article):undefined;
+  const timestamp=style.showDate!==false?dateLabel(article):undefined;
   const imageUrl=style.showImage!==false?webUrl(article.imageUrl,true):undefined;
   const image=imageUrl&&!/^https:\/\/avatars\.githubusercontent\.com\//i.test(imageUrl)?{url:imageUrl}:null;
   const name=safe(style.webhookName,80).trim();if(name&&!/(discord|clyde)/i.test(name))fields.username=name;
@@ -46,7 +47,7 @@
    if(categories)content.push(text('-# '+plain(categories)));
    for(const f of custom)content.push(text('**'+plain(f.name)+'** · '+plain(f.value)));
    if(style.separator!==false&&(button||footer||timestamp||source&&style.sourcePlacement!=='author'))content.push(separator());
-   const tail=[style.sourcePlacement==='author'?'':source,footer,timestamp?'<t:'+Math.floor(Date.parse(timestamp)/1000)+':f>':''].filter(Boolean).map(x=>x.startsWith('<t:')?x:plain(x)).join(' · ');
+   const tail=[style.sourcePlacement==='author'?'':source,footer,timestamp].filter(Boolean).map(plain).join(' · ');
    if(tail)content.push(text('-# '+tail));
    if(button)content.push(button);
    // Escape expansion can increase length; protect Discord's 4000-character total.
@@ -65,10 +66,9 @@
   if(url&&style.linkTitle!==false)embed.url=url;
   if(description)embed.description=description;
   if(source&&style.sourcePlacement==='author'){embed.author={name:source};const icon=webUrl(style.authorIcon,true);if(icon)embed.author.icon_url=icon;}
-  const footerText=[style.sourcePlacement==='author'?'':source,footer].filter(Boolean).join(' · ');
+  const footerText=[style.sourcePlacement==='author'?'':source,footer,timestamp].filter(Boolean).join(' · ');
   if(footerText){embed.footer={text:footerText};const icon=webUrl(style.footerIcon,true);if(icon)embed.footer.icon_url=icon;}
   const extra=[...(categories?[{name:'Catégories',value:categories,inline:false}]:[]),...custom];if(extra.length)embed.fields=extra;
-  if(timestamp)embed.timestamp=timestamp;
   const thumbnail=webUrl(style.thumbnailUrl,true);if(thumbnail)embed.thumbnail={url:thumbnail};
   if(image){
    if(style.imageLayout==='top'){if(button)fields.components=[button];return {...fields,embeds:[{image,color:embed.color},embed]};}
