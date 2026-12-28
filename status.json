@@ -693,7 +693,15 @@
       "sourceName": "RSS Discord Bridge Next : nouvelles versions",
       "observedAt": "2026-12-28T09:52:49.266Z",
       "baseline": false,
-      "routes": []
+      "routes": [],
+      "manualDeliveries": [
+        {
+          "requestId": "01110676-4fb8-41c7-8bff-ec55858d006b",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T10:30:51.229Z"
+        }
+      ]
     },
     {
       "title": "Hebdo du 28 décembre 2026",
