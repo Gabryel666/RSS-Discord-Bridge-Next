@@ -1,0 +1,17 @@
+name: Windows native image verification (no release)
+on:
+  push:
+    branches: ['diagnostic/desktop-image-windows']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Native Windows tests
+        run: cargo test --manifest-path src-tauri/Cargo.toml
+      - name: Download the actual Grog illustration through the native Windows code
+        run: cargo test --manifest-path src-tauri/Cargo.toml live_grog_image_download -- --ignored --nocapture
