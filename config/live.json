@@ -11,19 +11,33 @@
       "id": "jdr",
       "name": "Jeux de rôle",
       "style": {
-        "format": "embed",
+        "format": "components",
         "color": "#dcb038",
-        "prefix": "Actualité JDR",
+        "prefix": "",
         "showSource": true,
         "showDescription": true,
         "showDate": true,
         "showImage": true,
-        "imageLayout": "top",
-        "sourcePlacement": "author",
+        "imageLayout": "wide",
+        "sourcePlacement": "footer",
         "footerText": "",
         "descriptionLimit": 800,
-        "linkTitle": true,
-        "showCategories": false
+        "linkTitle": false,
+        "showCategories": false,
+        "headerText": "",
+        "webhookName": "Actualités JDR",
+        "webhookAvatar": "",
+        "authorIcon": "",
+        "footerIcon": "",
+        "thumbnailUrl": "",
+        "showButton": true,
+        "buttonLabel": "Lire l’actu",
+        "separator": true,
+        "separatorSpacing": "small",
+        "imageSpoiler": false,
+        "silent": false,
+        "titleSize": "small",
+        "customFields": []
       },
       "intervalMinutes": 30
     },
@@ -272,20 +286,6 @@
       "match": "any"
     },
     {
-      "id": "e307512a-cfbb-41ed-a216-42b3cda7fdce",
-      "name": "Jeux de rôle → #actualites-jdr",
-      "collectionIds": [
-        "jdr"
-      ],
-      "sourceIds": [],
-      "destinationId": "news",
-      "mode": "auto",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "publishSince": "2026-12-24T10:55:42.125Z"
-    },
-    {
       "id": "d3cb61ca-37a8-4693-ba16-a131e95b0a0f",
       "name": "Foundry VTT → #foundry",
       "collectionIds": [
@@ -316,6 +316,22 @@
       "include": [],
       "exclude": [],
       "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "513ea428-b2f1-4edb-815c-611433e3a9da",
+      "name": "Jeux de rôle → #actualites-jdr",
+      "collectionIds": [
+        "jdr"
+      ],
+      "sourceIds": [],
+      "destinationId": "news",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z",
+      "field": "title",
+      "match": "any"
     }
   ]
 }
