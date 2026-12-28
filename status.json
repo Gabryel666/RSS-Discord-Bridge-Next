@@ -692,7 +692,15 @@
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-28T11:06:26.854Z"
-      }
+      },
+      "manualDeliveries": [
+        {
+          "requestId": "ab346dbe-077a-45cc-a38c-015a61479ea7",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T11:09:45.604Z"
+        }
+      ]
     },
     {
       "title": "RSS Discord Bridge Next v0.5.1",
