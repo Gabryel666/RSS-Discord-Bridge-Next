@@ -32,6 +32,7 @@
         "footerIcon": "",
         "thumbnailUrl": "",
         "showButton": false,
+        "showMediaLink": false,
         "buttonLabel": "Lire l’actu",
         "separator": true,
         "separatorSpacing": "small",
@@ -40,7 +41,7 @@
         "titleSize": "normal",
         "customFields": []
       },
-      "intervalMinutes": 30
+      "intervalMinutes": 360
     },
     {
       "id": "foundry",
@@ -191,7 +192,7 @@
       "collectionIds": [
         "jdr"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 360,
       "enabled": true,
       "firstSync": "future"
     },
@@ -202,7 +203,7 @@
       "collectionIds": [
         "jdr"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 360,
       "enabled": true,
       "firstSync": "future",
       "enrichImages": true
@@ -214,7 +215,7 @@
       "collectionIds": [
         "jdr"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 360,
       "enabled": true,
       "firstSync": "future",
       "enrichImages": true
@@ -435,22 +436,6 @@
       "match": "any"
     },
     {
-      "id": "c74e1306-dd9b-4a02-98be-b66032f95bbc",
-      "name": "Jeux de rôle → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
-      "collectionIds": [
-        "jdr"
-      ],
-      "sourceIds": [],
-      "destinationId": "news",
-      "mode": "auto",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "publishSince": "2026-12-24T10:55:42.125Z",
-      "field": "title",
-      "match": "any"
-    },
-    {
       "id": "00a074db-4b12-4d11-9deb-ba5eb0475080",
       "name": "Intelligence Artificielle → 🔹𝖠𝖨",
       "sourceIds": [],
@@ -463,6 +448,22 @@
       "enabled": true,
       "include": [],
       "exclude": [],
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "a1d67b7b-101a-4915-b226-bc1ad0f8e5ac",
+      "name": "Jeux de rôle → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
+      "collectionIds": [
+        "jdr"
+      ],
+      "sourceIds": [],
+      "destinationId": "news",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z",
       "field": "title",
       "match": "any"
     }
