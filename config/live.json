@@ -111,6 +111,41 @@
         "customFields": []
       },
       "intervalMinutes": 720
+    },
+    {
+      "id": "98844f1d-2910-4c4f-a06d-86b3f216cc8e",
+      "name": "Jeux gratuits",
+      "style": {
+        "format": "components",
+        "color": "#018e3c",
+        "prefix": "",
+        "showSource": true,
+        "showDescription": true,
+        "showDate": true,
+        "showImage": true,
+        "imageLayout": "top",
+        "imageDeliveryMode": "attachment",
+        "sourcePlacement": "footer",
+        "footerText": "",
+        "descriptionLimit": 1200,
+        "linkTitle": true,
+        "showCategories": false,
+        "headerText": " {{source}} - Jeux Gratuits - {{date}}",
+        "webhookName": "",
+        "webhookAvatar": "",
+        "authorIcon": "",
+        "footerIcon": "",
+        "thumbnailUrl": "",
+        "showButton": true,
+        "buttonLabel": "Lire l’article",
+        "separator": true,
+        "separatorSpacing": "small",
+        "imageSpoiler": false,
+        "silent": false,
+        "titleSize": "normal",
+        "customFields": []
+      },
+      "intervalMinutes": 1440
     }
   ],
   "sources": [
@@ -360,6 +395,22 @@
       "destinationId": "news",
       "mode": "auto",
       "publishSince": "2026-12-28T13:49:40.778Z",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "4b6aaabb-4f20-450c-9881-549d530d2a20",
+      "name": "Jeux gratuits → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
+      "sourceIds": [],
+      "collectionIds": [
+        "98844f1d-2910-4c4f-a06d-86b3f216cc8e"
+      ],
+      "destinationId": "news",
+      "mode": "auto",
+      "publishSince": "2026-12-28T13:51:40.496Z",
       "enabled": true,
       "include": [],
       "exclude": [],
