@@ -7630,21 +7630,20 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11553.jpg",
-      "imageSource": "feed",
-      "imageValidation": {
-        "status": "verified",
-        "reason": "Format image reconnu",
-        "checkedAt": "2026-12-28T13:03:10.979Z"
-      },
+      "imageUrl": "https://www.legrog.org/visuels/details/22470.jpg",
+      "imageSource": "article",
       "manualDeliveries": [
         {
           "requestId": "63c0ff61-bc81-43c0-92dc-c6d9898929af",
           "destinationId": "news",
-          "status": "sending",
-          "updatedAt": "2026-12-28T15:31:16.285Z"
+          "status": "sent",
+          "updatedAt": "2026-12-28T15:31:20.421Z",
+          "imageDelivery": "attached",
+          "reason": "Article envoyé manuellement."
         }
-      ]
+      ],
+      "imageWidth": 350,
+      "imageHeight": 516
     },
     {
       "title": "Gauthier Redon",
