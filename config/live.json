@@ -100,11 +100,12 @@
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
       "collectionIds": [
-        "podcasts"
+        "jdr"
       ],
-      "intervalMinutes": 60,
+      "intervalMinutes": 30,
       "enabled": true,
-      "firstSync": "future"
+      "firstSync": "future",
+      "enrichImages": true
     },
     {
       "id": "csb",
