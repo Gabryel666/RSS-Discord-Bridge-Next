@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:37:43.522Z",
+  "updatedAt": "2026-12-28T14:39:14.861Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -130,10 +130,10 @@
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -160,10 +160,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -185,10 +185,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -216,10 +216,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -242,10 +242,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -342,10 +342,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -373,10 +373,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -404,10 +404,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -435,10 +435,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -470,12 +470,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
-      "etag": "W/\"0f5bba3340853db18d3d0747b9c51dc199990e22b37ad240b9e2ed5aa6c08dd9\"",
+      "etag": "W/\"afc78a158c0602027805da261af385dbf17a9c6a4bc5767e13a30be9e000ee36\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 6,
@@ -497,10 +497,10 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
@@ -545,10 +545,10 @@
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
       "name": "Korben",
       "url": "https://korben.info/categories/intelligence-artificielle/feed",
-      "lastCheck": "2026-12-28T14:37:43.522Z",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:37:43.522Z",
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
@@ -573,9 +573,295 @@
       ],
       "imageCount": 12,
       "resolvedFeedUrl": "https://korben.info/categories/intelligence-artificielle/feed"
+    },
+    "07ab8fdc-c638-4287-bbca-114394f7cbc1": {
+      "name": "Hermes Agent",
+      "url": "https://github.com/nousresearch/hermes-agent/releases.atom",
+      "lastCheck": "2026-12-28T14:39:14.861Z",
+      "status": "ok",
+      "resolvedFeedUrl": "https://github.com/nousresearch/hermes-agent/releases.atom",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T14:39:14.861Z",
+      "error": null,
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "etag": "W/\"fc0560b53aa84eb59300d68096cbdafb\"",
+      "lastModified": null,
+      "feedTitle": "Release notes from hermes-agent",
+      "itemCount": 10,
+      "lastArticleAt": "2026-12-28T07:34:59.000Z",
+      "lastImageLookup": "2026-12-28T14:39:14.861Z",
+      "feedKeys": [
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.2",
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2",
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1",
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.1"
+      ],
+      "imageCount": 10
     }
   },
   "articles": [
+    {
+      "title": "Hermes Agent canary canary.20261228T065539Z-v1.1.2",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
+      "guid": "tag:github.com,2008:Repository/1024554267/canary.20261228T065539Z-v1.1.2",
+      "imageUrl": "https://opengraph.githubassets.com/bb3ba38cefa975af1d07aa4975b4d6de7a50d901894021a77e80836f150ae38b/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
+      "description": "Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Plugin-catalog): add Studio Router media backend (1a813a18) — @r-sargento Plugin-catalog): add Studio Router (840d5287) — @r-sargento Plugin-catalog: add telegram-reactions and live-status-bubble (b72a12c6) — @sandstorm12 Plugin-catalog: add cartesia-voice (community, voice) (114928bf) — @UtkarshDixit-py Plugin-catalog): add atsprep plugin (50085390) — @Devabubakar Catalog): add Posttu social media plu",
+      "publishedAt": "2026-12-28T07:34:59.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Hermes Agent canary canary.20261228T024322Z-v1.1.2",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2",
+      "guid": "tag:github.com,2008:Repository/1024554267/canary.20261228T024322Z-v1.1.2",
+      "imageUrl": "https://opengraph.githubassets.com/81274512e23b1017afe40395804c7c159d060ada5caae51b4bd6ce08a732aea9/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2",
+      "description": "Hermes Agent v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2) Release Date: December 28, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Plugin-catalog): update LinkBunny Exchange to 1.0.7 (d8778557) — @hboon Plugin-catalog): update LinkBunny Exchange to 1.0.5 (fc9f22e5) — @hboon Plugin-catalog: add lonely-mountain (df0e8e36) — @noamliav Catalog: add orchestra (live parallel-agent pane) (a365eb8d) — @kaganpmk Plugin-catalog): repin spur to drop the device-flow login line (378bf1bd) — @vamsinagasai Catalog: add ProveCart transaction veri",
+      "publishedAt": "2026-12-28T03:22:23.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Hermes Agent v1.1.2",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "guid": "tag:github.com,2008:Repository/1024554267/v1.1.2",
+      "imageUrl": "https://opengraph.githubassets.com/3f7657ac2eb9ee5df8d74b27da20d1ac9b552f5580419a124e7b31176e247c59/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "description": "Hermes Agent v1.1.2 Release Date: December 27, 2026 Patch release. This tag rolls up the 343 PRs merged since v1.1.1 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.2.0. Desktop downloads Platform Installer macOS · Apple Silicon Download Windows · Universal Download Windows · x64 Download Windows · ARM64 Download Linux · x64 Download Linux · ARM64 Download New: an offer to repeat a finished task After a task that makes sense to repeat, Hermes can show one card offering to run it on a schedule. Nothing is saved unless you allow it, a chat gets at most one offer, and typing your next message dismisses the card. This is a trial. Only new installs that share usage metrics take part, and half of them see the offer. Existing installs and messaging apps do not. (#176049, #176381, #176407) About this release Measured at commit d8778557d325, the window since v1.1.1 contains 1,128 non-merge commits across 2,583 changed files (+144,361 / −38,416), 343 merged PRs and 169 closed issues. Also in the window: version history fo",
+      "publishedAt": "2026-12-28T02:40:07.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:39:14.861Z"
+      }
+    },
+    {
+      "title": "rc.1-v1.1.2",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.2",
+      "guid": "tag:github.com,2008:Repository/1024554267/rc.1-v1.1.2",
+      "imageUrl": "https://opengraph.githubassets.com/9e831c1b42659fe774613a2eabb38b4f6728118cfb47f3bed721520376461a6f/NousResearch/hermes-agent",
+      "description": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798421770,\"commit\":\"d8…",
+      "publishedAt": "2026-12-28T01:36:10.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.2",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Hermes Agent canary canary.20261227T064431Z-v1.1.1",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
+      "guid": "tag:github.com,2008:Repository/1024554267/canary.20261227T064431Z-v1.1.1",
+      "imageUrl": "https://opengraph.githubassets.com/58ebfde753cb0b6ea8aab92b8c294efe293b04f5f323caa340ff66a67a45100a/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
+      "description": "Hermes Agent v1.1.1+canary.20261227T064431Z (canary.20261227T064431Z-v1.1.1) Release Date: December 27, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed 🔧 Improvements Compaction): collapse handoff, handoff drive and replay cleanup into assembly (9c4d4dc2) — @kshitijk4poor Web): fast-path plain-JSON conditional responses and offload async routes (e555cdb5) — @unsupportedpastels Inbox): batch inbox.list session summary reads into 2 SQL queries (10751c14) — @unsupportedpastels 🐛 Bug Fixes Nous): keep the provider visible to plan models during a pause (03425d76) —",
+      "publishedAt": "2026-12-27T07:23:10.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Hermes Agent canary canary.20261226T205946Z-v1.1.1",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
+      "guid": "tag:github.com,2008:Repository/1024554267/canary.20261226T205946Z-v1.1.1",
+      "imageUrl": "https://opengraph.githubassets.com/3cb7e835a30d7757768daaab9f07647c529fc1d11bd26e5b5ce3f0e4cad114f5/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
+      "description": "Hermes Agent v1.1.1+canary.20261226T205946Z (canary.20261226T205946Z-v1.1.1) Release Date: December 26, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Machines): tell the agent each machine's hardware and what the user keeps it for (4eb13f66) Compaction): add closed RowKind classifier in agent/compaction/row_kinds.py (bcd83dae) — @kshitijk4poor Compaction): extract pure cut-planning primitives into agent/compaction/cut_plan.py (4ce50330) — @kshitijk4poor Compaction): add typed Trigger and single-owner automatic-compaction Guard (747d1a1d) — @kshitijk",
+      "publishedAt": "2026-12-26T21:34:38.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Hermes Agent canary canary.20261226T064437Z-v1.1.1",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
+      "guid": "tag:github.com,2008:Repository/1024554267/canary.20261226T064437Z-v1.1.1",
+      "imageUrl": "https://opengraph.githubassets.com/8b471a7061058f4bb18a1e38c5f9ea42ad44593d4f9e1e1a01686b1620843f33/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
+      "description": "Hermes Agent v1.1.1+canary.20261226T064437Z (canary.20261226T064437Z-v1.1.1) Release Date: December 26, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features AIPCS to the community Memory catalogue (1aee88cb) — @randallcmark Session_search): list only the later prompts the first match misses (f539b361) Agent): GPT models fix what they are asked about instead of describing the fix (f81e41cb) Correct watcher advice that silently skips new items after a reset (889de806) Cron): offer routines to the test's \"on\" half and count the answers (02200f9b) Cron): offer",
+      "publishedAt": "2026-12-26T07:38:55.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Hermes Agent canary canary.20261225T064627Z-v1.1.1",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1",
+      "guid": "tag:github.com,2008:Repository/1024554267/canary.20261225T064627Z-v1.1.1",
+      "imageUrl": "https://opengraph.githubassets.com/1c85d439f6f06de59c418e53d9060518c5830251b689e2a16e3426eff615ff94/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1",
+      "description": "Hermes Agent v1.1.1+canary.20261225T064627Z (canary.20261225T064627Z-v1.1.1) Release Date: December 25, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed 🔧 Improvements Desktop): skip color transitions through the latest skin switch (bb0cef57) — @BearHuddleston Desktop): apply the focused chat palette before layout (ce25be39) — @BearHuddleston 🐛 Bug Fixes Gateway): collecting an encode never takes one a new capture uses (5436459f) — @BearHuddleston Desktop): keep a late first theme install out of the global fallback (17b3fe55) — @BearHuddleston Desktop): move no",
+      "publishedAt": "2026-12-25T07:36:38.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Hermes Agent v1.1.1",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "guid": "tag:github.com,2008:Repository/1024554267/v1.1.1",
+      "imageUrl": "https://opengraph.githubassets.com/3e7fd75a9dd12cdd5df16085643309e9845ae97076a13be59886272ff5cab31f/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "description": "Hermes Agent v1.1.1 Release Date: December 24, 2026 Patch release. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway, and rolls up the 45 PRs merged since v1.1.0 for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.2.0. Desktop downloads Platform Installer macOS · Apple Silicon Download Windows · Universal Download Windows · x64 Download Windows · ARM64 Download Linux · x64 Download Linux · ARM64 Download Mobile sign-in fix Who was affected: anyone using the released Hermes Mobile apps with a gateway on v1.1.0. Android failed at sign-in, and iOS got stuck once its first access token expired. What to do: update the gateway to v1.1.1. Installed mobile apps then work again without an app update. v1.1.0 added a login id to the sign-in and refresh responses that released mobile apps could not read. The id now comes back in a response header instead. Desktop v1.1.0 still gets the copy it expects, so it stays signed in when the gateway is updated. (#175946) Known edge case: a gateway-to-gateway connection that signed in before",
+      "publishedAt": "2026-12-24T20:49:16.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "rc.1-v1.1.1",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.1",
+      "guid": "tag:github.com,2008:Repository/1024554267/rc.1-v1.1.1",
+      "imageUrl": "https://opengraph.githubassets.com/9e831c1b42659fe774613a2eabb38b4f6728118cfb47f3bed721520376461a6f/NousResearch/hermes-agent",
+      "description": "{\"attempt\":1,\"autopublish\":false,\"claimEpoch\":1798141168,\"commit\":\"4f…",
+      "publishedAt": "2026-12-24T19:39:28.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-28T14:39:14.861Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.1",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-28T14:39:14.861Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
     {
       "title": "RSS Discord Bridge Next v0.6.3",
       "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.3",
@@ -606,7 +892,12 @@
         }
       ],
       "imageWidth": 1200,
-      "imageHeight": 600
+      "imageHeight": 600,
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:39:14.861Z"
+      }
     },
     {
       "title": "Mario saute et c'est l'IA qui pilote",
@@ -710,7 +1001,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:39:14.861Z"
+      }
     },
     {
       "title": "Claude peut désormais retenir vos mots de passe et se connecter pour vous",
@@ -1112,7 +1408,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:39:14.861Z"
+      }
     },
     {
       "title": "Messager des morts gratuit sur Epic Games",
@@ -8349,10 +8650,10 @@
     }
   ],
   "summary": {
-    "checked": 15,
-    "newArticles": 0,
-    "stored": 277,
-    "active": 15,
+    "checked": 16,
+    "newArticles": 10,
+    "stored": 287,
+    "active": 16,
     "errors": 0
   }
 }
