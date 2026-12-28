@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {parseFeed,publicAddress,checkUrl} from '../engine/fetch-feed.mjs';
+import {parseFeed,publicAddress,checkUrl,pageImage} from '../engine/fetch-feed.mjs';
 import {collect,emptyState} from '../engine/collector.mjs';
 const config=JSON.parse(await readFile(new URL('../config/example.json',import.meta.url)));
 test('RSS parser handles links, markup and date',async()=>{
@@ -53,3 +53,6 @@ test('empty first release feed establishes baseline; first published version is 
  const second=await collect(single,first,{now:new Date(+now+3600000),fetcher:async()=>({items:[version]}),onArticle:x=>seen.push(x)});
  assert.equal(second.summary.newArticles,1);assert.equal(seen.length,1);assert.equal(seen[0].baseline,false);
 });
+
+test('page metadata prefers image and rejects tracking / private addresses',()=>{assert.equal(pageImage('<meta content="/hero.jpg" property="og:image">','https://example.org/a'),'https://example.org/hero.jpg');assert.equal(pageImage('<meta name="twitter:image" content="https://127.0.0.1/p.png">','https://example.org'),null);});
+test('bounded page fallback and source diagnostics',async()=>{const single=structuredClone(config);single.sources=single.sources.filter(s=>s.id==='fix');let calls=0;const items=[1,2,3].map(n=>({title:'T'+n,link:'https://example.org/'+n}));const state=await collect(single,emptyState(),{fetcher:async()=>({items}),imageFetcher:async()=>{calls++;return 'https://example.org/hero.jpg'},imageBudget:1});assert.equal(calls,1);assert.equal(state.sources.fix.imageCount,1);assert.equal(state.articles.filter(a=>a.imageSource==='article').length,1);assert.equal(state.sources.fix.lastResult,'updated');const fail=await collect(single,state,{force:true,fetcher:async()=>{throw Error('HTTP 503')}});assert.equal(fail.sources.fix.consecutiveErrors,1);assert.equal(fail.sources.fix.lastSuccess,state.sources.fix.lastSuccess);});

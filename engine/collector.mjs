@@ -1,5 +1,5 @@
 import {articleKey,validate,plan} from './core.mjs';
-import {fetchFeed} from './fetch-feed.mjs';
+import {fetchFeed,fetchPageImage} from './fetch-feed.mjs';
 
 export const emptyState=()=>({schemaVersion:1,updatedAt:null,sources:{},articles:[],summary:{}});
 const MAX_ARTICLES=500;
@@ -10,7 +10,7 @@ function safeError(e){
   if(e?.code==='ENOTFOUND'||e?.code==='EAI_AGAIN')return 'Résolution DNS impossible';
   return 'Flux indisponible ou XML invalide';
 }
-export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false,onArticle=()=>{}}={}){
+export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false,onArticle=()=>{},imageFetcher=fetcher===fetchFeed?fetchPageImage:null,imageBudget=12}={}){
   const errors=validate(config);if(errors.length)throw Error(errors.join('; '));
   if(!previous||previous.schemaVersion!==1||!Array.isArray(previous.articles)||!previous.sources)throw Error('État incompatible.');
   const state=structuredClone(previous), date=now.toISOString(), bySource=new Map(config.sources.map(s=>[s.id,s]));
@@ -18,21 +18,40 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
   for(const id of Object.keys(state.sources))if(!bySource.has(id))delete state.sources[id];
   const queue=config.sources.filter(s=>s.enabled!==false&&(force||!state.sources[s.id]?.lastCheck||state.sources[s.id]?.url!==s.url||now-Date.parse(state.sources[s.id].lastCheck)>=s.intervalMinutes*60000));
   const results=[];
+  let remainingImages=imageBudget;
+  const existing=new Map(state.articles.map(a=>[JSON.stringify([a.sourceId,a.key]),a]));
   for(let offset=0;offset<queue.length;offset+=6)results.push(...await Promise.all(queue.slice(offset,offset+6).map(async(s)=>{
     const old=state.sources[s.id]||{};
     const same=old.url===s.url;
     const next={...(same?old:{}),name:s.name,url:s.url,lastCheck:date};
     try {
-      const feed=await fetcher(s.url,same&&old.parserVersion===2?{etag:old.etag,lastModified:old.lastModified}:{});
+      const feed=await fetcher(s.url,same&&old.parserVersion===3?{etag:old.etag,lastModified:old.lastModified}:{});
       if(!feed.notModified&&!Array.isArray(feed.items))throw Error('Flux invalide');
-      Object.assign(next,{status:'ok',parserVersion:2,lastSuccess:date,error:null,etag:feed.etag||null,lastModified:feed.lastModified||null,feedTitle:feed.title||next.feedTitle||s.name});
+      Object.assign(next,{status:'ok',parserVersion:3,lastSuccess:date,error:null,consecutiveErrors:0,lastResult:feed.notModified?'unchanged':'updated',etag:feed.etag||null,lastModified:feed.lastModified||null,feedTitle:feed.title||next.feedTitle||s.name});
       if(!feed.notModified){
         next.itemCount=feed.items.length;
         const dates=feed.items.map(a=>a.publishedAt).filter(Boolean).sort();
         next.lastArticleAt=dates.at(-1)||next.lastArticleAt||null;
       }
+      // Prioritize new feed entries, then backfill known articles even on HTTP 304.
+      // Failed lookups are retried at most weekly, with a small shared budget.
+      const items=feed.notModified?[]:feed.items;
+      const candidates=[...items,...state.articles.filter(a=>a.sourceId===s.id)];
+      if(imageFetcher&&s.enrichImages!==false){
+        let attempts=0;const attempted=new Set();
+        for(const a of candidates){
+          const key=articleKey(s.id,a), oldArticle=existing.get(JSON.stringify([s.id,key]));
+          if(attempts>=4||remainingImages<=0)break;
+          if(!key||!a.link||a.imageUrl||oldArticle?.imageUrl||attempted.has(key)||Date.parse(oldArticle?.imageLookupAt||a.imageLookupAt)>+now-7*86400000)continue;
+          attempted.add(key);attempts++;remainingImages--;a.imageLookupAt=date;
+          if(oldArticle)oldArticle.imageLookupAt=date;
+          try{a.imageUrl=await imageFetcher(a.link)||null;if(a.imageUrl){a.imageSource='article';if(oldArticle){oldArticle.imageUrl=a.imageUrl;oldArticle.imageSource='article';}}}catch{}
+        }
+      }
+      if(!feed.notModified){next.feedKeys=items.map(a=>articleKey(s.id,a));next.imageCount=items.filter(a=>a.imageUrl||existing.get(JSON.stringify([s.id,articleKey(s.id,a)]))?.imageUrl).length;}
+      else if(next.feedKeys)next.imageCount=next.feedKeys.filter(key=>key&&existing.get(JSON.stringify([s.id,key]))?.imageUrl).length;
       return {s,next,items:feed.notModified?[]:feed.items,first:!same||!old.lastSuccess};
-    } catch(e){Object.assign(next,{status:'error',error:safeError(e)});return {s,next,items:[],first:false}}
+    } catch(e){Object.assign(next,{status:'error',error:safeError(e),consecutiveErrors:(same?old.consecutiveErrors||0:0)+1,lastResult:'error'});return {s,next,items:[],first:false}}
   })));
   const keys=new Map(state.articles.map(a=>[JSON.stringify([a.sourceId,a.key]),a]));
   let added=0;
@@ -40,10 +59,10 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
     state.sources[s.id]=next;
     for(const a of items){
       const key=articleKey(s.id,a);if(!key)continue;
-      const identity=JSON.stringify([s.id,key]);if(keys.has(identity)){const previous=keys.get(identity);if(a.imageUrl)previous.imageUrl=a.imageUrl;if(a.publishedAt)previous.publishedAt=a.publishedAt;continue;}
+      const identity=JSON.stringify([s.id,key]);if(keys.has(identity)){const previous=keys.get(identity);if(a.imageUrl){previous.imageUrl=a.imageUrl;previous.imageSource=a.imageSource||'feed';}if(a.publishedAt)previous.publishedAt=a.publishedAt;continue;}
       added++;
       const routes=plan(config,{[s.id]:[a]}).map(r=>({destinationId:r.destinationId,ruleId:r.ruleId,status:r.status,mode:r.mode}));
-      const entry={...a,key,sourceId:s.id,sourceName:s.name,observedAt:date,baseline:first&&s.firstSync==='future',routes};state.articles.push(entry);keys.set(identity,entry);if(!first)onArticle(entry);
+      const entry={...a,imageSource:a.imageUrl?(a.imageSource||'feed'):null,key,sourceId:s.id,sourceName:s.name,observedAt:date,baseline:first&&s.firstSync==='future',routes};state.articles.push(entry);keys.set(identity,entry);if(!first)onArticle(entry);
     }
   }
   state.articles.sort((a,b)=>String(b.observedAt).localeCompare(String(a.observedAt))||String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')));

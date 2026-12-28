@@ -6,11 +6,11 @@
 
 *Votre veille, votre bureau. La collecte tourne sur GitHub, même PC éteint.*
 
-[![Windows Desktop](https://img.shields.io/badge/WINDOWS_DESKTOP-41634f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/desktop.yml)
+[![Windows Desktop](https://img.shields.io/badge/WINDOWS_DESKTOP-41634f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/latest)
 
 [![Aperçu web](https://img.shields.io/badge/APER%C3%87U_WEB-24352b?style=flat-square&logo=rss)](https://gabryel666.github.io/RSS-Discord-Bridge-Next/)
 
-[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.4.0--alpha.3-41634f)
+[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.5.0-41634f)
 
 [**Consulter l’aperçu web**](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) · [Documentation et code](https://github.com/Gabryel666/RSS-Discord-Bridge-Next) · [English ↓](#english)
 
@@ -19,7 +19,7 @@
 ---
 
 > [!NOTE]
-> **Version alpha.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
+> **Version 0.5.0.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
 
 ## Votre veille, simplement
 
@@ -27,21 +27,22 @@
 |:---|:---|:---|
 | Ajoutez vos flux RSS, Atom, vidéos et releases. Choisissez leurs collections et salons Discord directement depuis Actions. | Consultez les articles réellement collectés, leurs images, leurs liens et leurs destinations et états de diffusion. | Configurez les collections, leurs modèles Discord et les webhooks protégés par GitHub Secrets. |
 
-- Sources actives, date du dernier article et diagnostic de collecte.
-- Habillage Discord par collection : couleur, présentation compacte ou enrichie, source, miniature et date.
-- Mode simple et mode avancé pour les filtres par destination.
+- Sources actives, date du dernier article et diagnostic de collecte : dernier succès, erreurs consécutives, nombre d’articles illustrés et relance manuelle.
+- Illustrations : récupération RSS/Atom puis métadonnées publiques des pages (12 recherches supplémentaires maximum par collecte, désactivable par flux). Les sites protégés ne sont pas contournés.
+- Habillage Discord par collection : couleur, présentation compacte ou enrichie, source, miniature, grande image ou image au-dessus du texte (deux embeds), et date.
+- Filtres de diffusion facultatifs par salon dans chaque flux (mots inclus/exclus, champ recherché, aperçu sur les articles connus).
 - Application Windows portable Tauri ; aperçu web disponible séparément.
 - Aucune IA, aucun serveur à maintenir pour la collecte.
 
-## Windows Desktop (alpha)
+## Windows Desktop (portable)
 
-1. Ouvrez [Windows Desktop sur GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/desktop.yml), choisissez la dernière compilation réussie et téléchargez l’artefact **RSS-Discord-Bridge-Next-Windows-x64**. Une session GitHub est nécessaire pour télécharger un artefact Actions.
-2. Décompressez l’archive et lancez `rss-discord-bridge-next.exe`. Windows 10/11 et WebView2 sont requis. L’alpha n'est pas signée ; vérifiez l'origine du fichier avant de l'exécuter.
+1. Téléchargez [la dernière version Windows](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/latest) : fichier **RSS-Discord-Bridge-Next-Windows-x64.exe**, accompagné de sa somme de contrôle SHA-256.
+2. Placez l’exécutable dans un dossier accessible en écriture et lancez-le. Windows 10/11 et WebView2 sont requis. L’application n’est pas signée ; vérifiez l'origine du fichier avant de l'exécuter.
 3. Dans Paramètres, connectez le dépôt (public ou privé) et fournissez une fois un jeton fine-grained limité à ce dépôt : Contents, Actions, Secrets en lecture/écriture. Le gestionnaire d’identifiants Windows conserve le jeton ; aucun fichier de configuration ni stockage navigateur ne reçoit le jeton. L'application n'utilise pas Windows Hello.
 4. Après connexion, chaque modification de configuration est enregistrée automatiquement. Un échec est signalé et peut être relancé. En cas de conflit, exportez vos réglages puis reconnectez-vous pour récupérer la dernière configuration.
 5. Fermez l'application : GitHub Actions continue de collecter avec les derniers réglages synchronisés. Pour envoyer les nouveaux articles vers Discord, choisissez vos salons dans les flux et cliquez sur Démarrer les envois dans Paramètres → Général.
 
-La compilation Windows est automatisée ; la première distribution et la validation sur un PC Windows restent les étapes de cette alpha. Les mises à jour se téléchargent depuis GitHub, pas encore directement depuis l’application.
+Depuis la 0.5.0, l’application recherche les mises à jour du dépôt officiel au démarrage et dans **Paramètres → Général → Version et mises à jour**. Sur confirmation, elle télécharge le nouvel exécutable, vérifie le digest SHA-256 publié par GitHub et redémarre. Une copie de secours de l’ancienne version est conservée. Le mécanisme ne constitue pas une signature de code ; ne téléchargez que depuis le dépôt officiel. Les versions antérieures à 0.5.0 doivent être remplacées manuellement une dernière fois.
 
 ## Diffuser automatiquement les articles
 

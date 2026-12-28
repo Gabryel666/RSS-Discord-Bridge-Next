@@ -20,7 +20,11 @@ export function formatDiscord(article,style={}){
  if(style.showDescription!==false&&article.description)embed.description=safe(article.description,1200);
  if(style.showSource!==false&&article.sourceName)embed.footer={text:safe(article.sourceName,200)};
  if(style.showDate!==false&&article.publishedAt&&!Number.isNaN(Date.parse(article.publishedAt)))embed.timestamp=new Date(article.publishedAt).toISOString();
- if(style.showImage!==false&&article.imageUrl&&/^https:\/\//i.test(article.imageUrl))embed.thumbnail={url:article.imageUrl};
+ if(style.showImage!==false&&article.imageUrl&&/^https:\/\//i.test(article.imageUrl)){
+   const image={url:article.imageUrl};
+   if(style.imageLayout==='top')return {...fields,embeds:[{image,color:embed.color},embed]};
+   embed[style.imageLayout==='thumbnail'?'thumbnail':'image']=image;
+ }
  return {...fields,embeds:[embed]};
 }
 export async function sendTest(raw,style={},send=fetch){

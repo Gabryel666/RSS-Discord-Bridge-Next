@@ -1,5 +1,6 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 use reqwest::{Client, Method};
+mod update;
 use serde::Serialize;
 use tauri_plugin_opener::OpenerExt;
 
@@ -19,7 +20,7 @@ fn entry(repo: &str) -> Result<keyring::Entry, String> {
 fn allowed(method: &str, path: &str) -> bool {
     match (method, path) {
         ("GET", "/contents/config/live.json?ref=main" | "/contents/status.json?ref=runtime" | "/actions/secrets/public-key") => true,
-        ("PUT", "/contents/config/live.json") | ("POST", "/actions/workflows/test-destination.yml/dispatches") => true,
+        ("PUT", "/contents/config/live.json") | ("POST", "/actions/workflows/test-destination.yml/dispatches" | "/actions/workflows/collect.yml/dispatches") => true,
         ("GET", p) => p.strip_prefix("/actions/secrets?per_page=100&page=").and_then(|s| s.parse::<u8>().ok()).is_some_and(|n| (1..=10).contains(&n)),
         ("PUT", p) => p.strip_prefix("/actions/secrets/DISCORD_WEBHOOK_").is_some_and(|s| !s.is_empty() && s.len() <= 128 && s.bytes().all(|c| c.is_ascii_uppercase() || c.is_ascii_digit() || c == b'_')),
         _ => false,
@@ -70,9 +71,10 @@ fn open_link(app: tauri::AppHandle, url: String) -> Result<(), String> {
     app.opener().open_url(url, None::<&str>).map_err(|_| "Impossible d’ouvrir le lien.".into())
 }
 fn main() {
+    if update::apply_if_requested() { return; }
     let client = Client::builder().redirect(reqwest::redirect::Policy::none()).timeout(std::time::Duration::from_secs(30)).build().expect("HTTP client");
     tauri::Builder::default().manage(client).plugin(tauri_plugin_opener::init())
-        .invoke_handler(tauri::generate_handler![github_connect, github_has_token, github_disconnect, github_request, open_link])
+        .invoke_handler(tauri::generate_handler![github_connect, github_has_token, github_disconnect, github_request, open_link, update::check_update, update::install_update])
         .run(tauri::generate_context!()).expect("application startup");
 }
 #[cfg(test)]

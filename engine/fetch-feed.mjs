@@ -8,7 +8,7 @@ import {isOwnReleaseFeed,fetchOwnReleases} from './github-releases.mjs';
 
 const MAX_BYTES = 3 * 1024 * 1024;
 const parser = new Parser({
-  customFields: {item: [['media:thumbnail','thumbnail'],['media:content','media'],['media:group','mediaGroup'],['itunes:image','itunesImage'],['content:encoded','encoded']]},
+  customFields: {item: [['media:thumbnail','thumbnail'],['media:content','media'],['media:group','mediaGroup'],['itunes:image','itunesImage'],['content:encoded','encoded'],['image','image'],['description','rawDescription']]},
 });
 export function publicAddress(address) {
   try { return ipaddr.process(address).range() === 'unicast'; } catch { return false; }
@@ -76,18 +76,48 @@ export function imageUrl(item,base){
       for(const field of ['media:thumbnail','media:content','thumbnail'])if(value[field])gather(value[field],depth+1);
     }
   }
-  for(const v of [item.thumbnail,item.mediaGroup,item.media,item.itunesImage])gather(v);
+  for(const v of [item.media,item.mediaGroup,item.thumbnail,item.itunesImage,item.image]){if(typeof v==='string')values.push(v);else gather(v);}
   if(item.enclosure?.type?.startsWith('image/'))gather(item.enclosure);
-  const html=String(item.encoded||item.content||item.summary||'');
-  const match=html.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i);if(match)values.push(match[1].replace(/&amp;/g,'&'));
+  const html=[item.encoded,item.content,item.summary,item.rawDescription].filter(Boolean).join(' ');
+  for(const tag of html.matchAll(/<img\b[^>]*>/gi)){
+    const a=attributes(tag[0]);
+    if(Number(a.width)>0&&Number(a.width)<100||Number(a.height)>0&&Number(a.height)<80)continue;
+    values.push(a['data-src'],a['data-original'],a.src);
+  }
+  return chooseImage(values,base);
+}
+function chooseImage(values,base){
   for(const value of values){
+    if(typeof value!=='string'||!value.trim())continue;
     try{
-      const u=new URL(value,base), host=u.hostname.replace(/^\[|\]$/g,'').toLowerCase();
+      const u=new URL(value.replace(/&amp;/gi,'&'),base), host=u.hostname.replace(/^\[|\]$/g,'').toLowerCase();
       if(u.protocol!=='https:'||u.username||u.password||u.port||host==='localhost'||/\.(?:localhost|local|internal|test)$/.test(host)||!host.includes('.')||isIP(host)&&!publicAddress(host))continue;
+      if(host==='avatars.githubusercontent.com'||/(?:\b(?:pixel|spacer|tracking|avatar|favicon|logo)\b)/i.test(u.pathname))continue;
       if(u.href.length<=2048)return u.href;
     }catch{}
   }
   return null;
+}
+function attributes(tag){
+ const out={};for(const m of tag.matchAll(/([\w:-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g))out[m[1].toLowerCase()]=m[2]??m[3]??m[4];return out;
+}
+export function pageImage(html,base){
+ const values={};
+ for(const m of String(html).matchAll(/<meta\b[^>]*>/gi)){
+  const a=attributes(m[0]),key=(a.property||a.name||'').toLowerCase();
+  if(['og:image','og:image:secure_url','og:image:url','twitter:image','twitter:image:src'].includes(key)&&a.content&&!values[key])values[key]=a.content;
+ }
+ return chooseImage(['og:image:secure_url','og:image','og:image:url','twitter:image','twitter:image:src'].map(k=>values[k]),base);
+}
+export async function fetchPageImage(raw){
+ let u=checkUrl(raw);
+ for(let n=0;n<4;n++){
+  const r=await request(u,await resolvePublic(u),{Accept:'text/html, application/xhtml+xml'});
+  if([301,302,303,307,308].includes(r.status)&&r.headers.location){u=checkUrl(new URL(r.headers.location,u).href);continue;}
+  if(r.status!==200||!/(text\/html|application\/xhtml\+xml)/i.test(r.headers['content-type']||''))return null;
+  return pageImage(r.body,u.href);
+ }
+ return null;
 }
 export async function parseFeed(xml,base){
   if(/<!DOCTYPE|<!ENTITY/i.test(xml))throw Error('Déclaration XML DTD ou ENTITY interdite.');
@@ -95,7 +125,7 @@ export async function parseFeed(xml,base){
   const result=await parser.parseString(xml);
   const items=(result.items||[]).slice(0,200).map(x=>{
     const d=x.isoDate||x.pubDate;const time=d?Date.parse(d):NaN;
-    return {title:clean(x.title,400)||'Sans titre',link:x.link?link(x.link,base):'',guid:clean(x.guid||x.id,1000),imageUrl:imageUrl(x,base),description:clean(x.contentSnippet||x.summary||x.content,1200),publishedAt:Number.isFinite(time)?new Date(time).toISOString():null,categories:(x.categories||[]).filter(s=>typeof s==='string').slice(0,20).map(s=>clean(s,100))};
+    return {title:clean(x.title,400)||'Sans titre',link:x.link?link(x.link,base):'',guid:clean(x.guid||x.id,1000),imageUrl:imageUrl(x,x.link?link(x.link,base)||base:base),description:clean(x.contentSnippet||x.summary||x.content,1200),publishedAt:Number.isFinite(time)?new Date(time).toISOString():null,categories:(x.categories||[]).filter(s=>typeof s==='string').slice(0,20).map(s=>clean(s,100))};
   });
   return {title:clean(result.title,200),items};
 }
