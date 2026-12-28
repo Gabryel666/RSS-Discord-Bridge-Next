@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T16:18:33.688Z",
+  "updatedAt": "2026-12-28T18:05:33.818Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -1271,7 +1271,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T18:05:33.818Z"
+      }
     },
     {
       "title": "Musk : son IA pollue 20 fois plus",
@@ -2943,7 +2948,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T18:05:33.818Z"
+      }
     },
     {
       "title": "My Darkest Witch gratuit sur IndieGala",
@@ -2968,7 +2978,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T18:05:33.818Z"
+      }
     },
     {
       "title": "Mysterious House gratuit sur IndieGala",
@@ -2993,7 +3008,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T18:05:33.818Z"
+      }
     },
     {
       "title": "RSS Discord Bridge Next v0.6.2",
