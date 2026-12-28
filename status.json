@@ -1875,8 +1875,10 @@
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
-        "checkedAt": "2026-12-28T12:40:10.558Z"
-      }
+        "checkedAt": "2026-12-28T14:23:56.784Z"
+      },
+      "imageWidth": 150,
+      "imageHeight": 150
     },
     {
       "title": "World of Warcraft - DM's screen",
