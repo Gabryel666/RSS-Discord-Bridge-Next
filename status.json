@@ -1916,7 +1916,7 @@
       "title": "Arcana Unleashed Map Pack",
       "link": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
       "guid": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11578.jpg",
+      "imageUrl": "https://www.legrog.org/visuels/details/22488.jpg",
       "description": "Wizards of the Coast - D&D5. La magie au bout des doigts avec ce pack de cartes !",
       "publishedAt": "2026-12-27T20:17:00.000Z",
       "categories": [],
@@ -1935,7 +1935,14 @@
           "deliveryReason": "Message accepté par Discord."
         }
       ],
-      "imageSource": "feed"
+      "imageSource": "article",
+      "imageWidth": 350,
+      "imageHeight": 455,
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:25:02.025Z"
+      }
     },
     {
       "title": "L'École des Amachaqs",
