@@ -267,6 +267,12 @@
       "name": "#podcasts",
       "secretName": "DISCORD_WEBHOOK_PODCASTS",
       "enabled": true
+    },
+    {
+      "id": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+      "name": "🔹𝖮𝗎𝗍𝗂𝗅𝗌",
+      "secretName": "DISCORD_WEBHOOK_A98498D217D34FC98BF74BDB848A1BA6",
+      "enabled": true
     }
   ],
   "rules": [
