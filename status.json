@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:37:10.330Z",
+  "updatedAt": "2026-12-28T15:37:31.658Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -609,11 +609,11 @@
     "01a27a57-e2cf-47e1-88d7-d10e273dd126": {
       "name": "Renaud Dekode",
       "url": "https://www.youtube.com/@RenaudDekode",
-      "lastCheck": "2026-12-28T15:37:10.330Z",
+      "lastCheck": "2026-12-28T15:37:31.658Z",
       "status": "ok",
       "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOWu-2h4IpoEjhsRlTuesFg",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T15:37:10.330Z",
+      "lastSuccess": "2026-12-28T15:37:31.658Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
@@ -692,7 +692,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:37:31.658Z"
+      }
     },
     {
       "title": "Lyria 4 : l'IA édite vos chansons",
@@ -715,7 +720,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:37:31.658Z"
+      }
     },
     {
       "title": "Mistral 5 : le pari anti-Chine",
@@ -738,7 +748,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:37:31.658Z"
+      }
     },
     {
       "title": "Mistral 5 défie la Chine, les IA US dans la panade !",
@@ -761,7 +776,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:37:31.658Z"
+      }
     },
     {
       "title": "Mistral 5 défie la Chine, les IA US dans la panade ! + Noël sur Renaud Dékode",
@@ -9273,7 +9293,7 @@
   ],
   "summary": {
     "checked": 1,
-    "newArticles": 15,
+    "newArticles": 0,
     "stored": 303,
     "active": 17,
     "errors": 0
