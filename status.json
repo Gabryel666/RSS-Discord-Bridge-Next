@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:36:04.566Z",
+  "updatedAt": "2026-12-28T15:37:10.330Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -605,9 +605,394 @@
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.1"
       ],
       "imageCount": 10
+    },
+    "01a27a57-e2cf-47e1-88d7-d10e273dd126": {
+      "name": "Renaud Dekode",
+      "url": "https://www.youtube.com/@RenaudDekode",
+      "lastCheck": "2026-12-28T15:37:10.330Z",
+      "status": "ok",
+      "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOWu-2h4IpoEjhsRlTuesFg",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T15:37:10.330Z",
+      "error": null,
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "etag": null,
+      "lastModified": null,
+      "feedTitle": "Renaud Dékode",
+      "itemCount": 15,
+      "lastArticleAt": "2026-12-23T12:58:21.000Z",
+      "feedKeys": [
+        "url:https://www.youtube.com/shorts/LCUyyGUd3BU",
+        "url:https://www.youtube.com/shorts/xX-O_3LyP5A",
+        "url:https://www.youtube.com/shorts/5n2wb6I4Umc",
+        "url:https://www.youtube.com/shorts/ctPDqswpv94",
+        "url:https://www.youtube.com/watch?v=_Q7FWlzGvDY",
+        "url:https://www.youtube.com/watch?v=X7pLgk1Guzw",
+        "url:https://www.youtube.com/shorts/AVvRAJAvFAc",
+        "url:https://www.youtube.com/watch?v=syzZXsfLRUk",
+        "url:https://www.youtube.com/shorts/TAFX0F7Kedg",
+        "url:https://www.youtube.com/shorts/PLtaLHJSWvk",
+        "url:https://www.youtube.com/watch?v=4Ml95Jq5GJc",
+        "url:https://www.youtube.com/watch?v=offS93rtUR0",
+        "url:https://www.youtube.com/shorts/hcwYgoAQ78k",
+        "url:https://www.youtube.com/shorts/uwlJ_aBY7k8",
+        "url:https://www.youtube.com/shorts/THW3Fd0HKl4"
+      ],
+      "imageCount": 15
     }
   },
   "articles": [
+    {
+      "title": "4 États défient l’IA en justice",
+      "link": "https://www.youtube.com/shorts/LCUyyGUd3BU",
+      "guid": "yt:video:LCUyyGUd3BU",
+      "imageUrl": "https://i1.ytimg.com/vi/LCUyyGUd3BU/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-23T12:58:21.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/LCUyyGUd3BU",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:37:10.330Z"
+      }
+    },
+    {
+      "title": "Meta crée 30 s de vidéo IA et plie le game",
+      "link": "https://www.youtube.com/shorts/xX-O_3LyP5A",
+      "guid": "yt:video:xX-O_3LyP5A",
+      "imageUrl": "https://i1.ytimg.com/vi/xX-O_3LyP5A/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-22T12:05:28.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/xX-O_3LyP5A",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Lyria 4 : l'IA édite vos chansons",
+      "link": "https://www.youtube.com/shorts/5n2wb6I4Umc",
+      "guid": "yt:video:5n2wb6I4Umc",
+      "imageUrl": "https://i2.ytimg.com/vi/5n2wb6I4Umc/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-21T12:50:53.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/5n2wb6I4Umc",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Mistral 5 : le pari anti-Chine",
+      "link": "https://www.youtube.com/shorts/ctPDqswpv94",
+      "guid": "yt:video:ctPDqswpv94",
+      "imageUrl": "https://i4.ytimg.com/vi/ctPDqswpv94/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-19T13:27:40.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/ctPDqswpv94",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Mistral 5 défie la Chine, les IA US dans la panade !",
+      "link": "https://www.youtube.com/watch?v=_Q7FWlzGvDY",
+      "guid": "yt:video:_Q7FWlzGvDY",
+      "imageUrl": "https://i4.ytimg.com/vi/_Q7FWlzGvDY/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-18T15:41:59.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=_Q7FWlzGvDY",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Mistral 5 défie la Chine, les IA US dans la panade ! + Noël sur Renaud Dékode",
+      "link": "https://www.youtube.com/watch?v=X7pLgk1Guzw",
+      "guid": "yt:video:X7pLgk1Guzw",
+      "imageUrl": "https://i1.ytimg.com/vi/X7pLgk1Guzw/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-18T14:48:57.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=X7pLgk1Guzw",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Tesla : feu vert sous conditions",
+      "link": "https://www.youtube.com/shorts/AVvRAJAvFAc",
+      "guid": "yt:video:AVvRAJAvFAc",
+      "imageUrl": "https://i2.ytimg.com/vi/AVvRAJAvFAc/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-18T00:18:26.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/AVvRAJAvFAc",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "IA et recherche médicale : ce qui change vraiment, vu de l'Inserm",
+      "link": "https://www.youtube.com/watch?v=syzZXsfLRUk",
+      "guid": "yt:video:syzZXsfLRUk",
+      "imageUrl": "https://i4.ytimg.com/vi/syzZXsfLRUk/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-17T16:00:11.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=syzZXsfLRUk",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "JEPA : un doctorant défie LeCun",
+      "link": "https://www.youtube.com/shorts/TAFX0F7Kedg",
+      "guid": "yt:video:TAFX0F7Kedg",
+      "imageUrl": "https://i1.ytimg.com/vi/TAFX0F7Kedg/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-17T10:32:13.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/TAFX0F7Kedg",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "ChatGPT pilote votre Mac à la voix",
+      "link": "https://www.youtube.com/shorts/PLtaLHJSWvk",
+      "guid": "yt:video:PLtaLHJSWvk",
+      "imageUrl": "https://i1.ytimg.com/vi/PLtaLHJSWvk/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-16T22:50:32.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/PLtaLHJSWvk",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI TUE la souris et Tetris piège des IA, ouf",
+      "link": "https://www.youtube.com/watch?v=4Ml95Jq5GJc",
+      "guid": "yt:video:4Ml95Jq5GJc",
+      "imageUrl": "https://i1.ytimg.com/vi/4Ml95Jq5GJc/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-16T14:24:33.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=4Ml95Jq5GJc",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI TUE la souris et Tetris piège des IA, ouf + IA et recherche médicale",
+      "link": "https://www.youtube.com/watch?v=offS93rtUR0",
+      "guid": "yt:video:offS93rtUR0",
+      "imageUrl": "https://i4.ytimg.com/vi/offS93rtUR0/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-16T14:11:52.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=offS93rtUR0",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Musk : son IA pollue 20 fois plus",
+      "link": "https://www.youtube.com/shorts/hcwYgoAQ78k",
+      "guid": "yt:video:hcwYgoAQ78k",
+      "imageUrl": "https://i1.ytimg.com/vi/hcwYgoAQ78k/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-16T10:10:34.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/hcwYgoAQ78k",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia traque ses propres puces",
+      "link": "https://www.youtube.com/shorts/uwlJ_aBY7k8",
+      "guid": "yt:video:uwlJ_aBY7k8",
+      "imageUrl": "https://i2.ytimg.com/vi/uwlJ_aBY7k8/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-16T00:06:30.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/uwlJ_aBY7k8",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "IA : Musk avait prévenu Obama",
+      "link": "https://www.youtube.com/shorts/THW3Fd0HKl4",
+      "guid": "yt:video:THW3Fd0HKl4",
+      "imageUrl": "https://i1.ytimg.com/vi/THW3Fd0HKl4/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-15T10:49:40.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/shorts/THW3Fd0HKl4",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:37:10.330Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
     {
       "title": "RSS Discord Bridge Next v0.6.4",
       "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.4",
@@ -2029,7 +2414,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:37:10.330Z"
+      }
     },
     {
       "title": "Labyrinthine Dreams gratuit sur itch.io",
@@ -7648,7 +8038,12 @@
         }
       ],
       "imageWidth": 350,
-      "imageHeight": 516
+      "imageHeight": 516,
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:37:10.330Z"
+      }
     },
     {
       "title": "Gauthier Redon",
@@ -8001,7 +8396,12 @@
         }
       ],
       "imageWidth": 350,
-      "imageHeight": 449
+      "imageHeight": 449,
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:37:10.330Z"
+      }
     },
     {
       "title": "Dit des Cieux (Le)",
@@ -8873,9 +9273,9 @@
   ],
   "summary": {
     "checked": 1,
-    "newArticles": 0,
-    "stored": 288,
-    "active": 16,
+    "newArticles": 15,
+    "stored": 303,
+    "active": 17,
     "errors": 0
   }
 }
