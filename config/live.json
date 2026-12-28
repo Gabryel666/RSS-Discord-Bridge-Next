@@ -14,17 +14,17 @@
         "format": "components",
         "color": "#dcb038",
         "prefix": "",
-        "showSource": true,
+        "showSource": false,
         "showDescription": true,
-        "showDate": true,
+        "showDate": false,
         "showImage": true,
         "imageLayout": "wide",
         "sourcePlacement": "footer",
         "footerText": "",
         "descriptionLimit": 800,
-        "linkTitle": true,
+        "linkTitle": false,
         "showCategories": false,
-        "headerText": " {{source}} - Actualités JDR",
+        "headerText": " {{source}} - Actualités JDR - {{date}}",
         "webhookName": "Watchtower",
         "webhookAvatar": "",
         "authorIcon": "",
@@ -318,7 +318,7 @@
       "publishSince": "2026-12-24T10:55:42.125Z"
     },
     {
-      "id": "1d6582a5-f550-48eb-ae29-0cb63b92248f",
+      "id": "10324d0f-6801-487b-bc18-4f30ca0002af",
       "name": "Jeux de rôle → #actualites-jdr",
       "collectionIds": [
         "jdr"
