@@ -14,6 +14,35 @@ export function discordRequest(url,payload){
 }
 export function sendPayload(send,url,payload){const r=discordRequest(url,payload);return send(r.url,r.options);}
 
+// Fetch a missing illustration at delivery time, then prefer an attachment.
+export async function sendArticle({send=fetch,url,article,style={},source,imageLoader,imageLookup}){
+ const enabled=style.showImage!==false&&style.format!=='compact';
+ if(enabled&&send===fetch&&(!imageLoader||!imageLookup)){const m=await import('./fetch-feed.mjs');imageLoader??=m.downloadImage;imageLookup??=m.fetchPageImage;}
+ if(enabled&&!article.imageUrl&&article.link&&source?.enrichImages!==false&&imageLookup){
+  article.imageLookupAt=new Date().toISOString();
+  try{const found=await imageLookup(article.link);article.imageLookupStatus=found?'found':'not-found';if(found){article.imageUrl=found;article.imageSource='article';}}catch{article.imageLookupStatus='unavailable';}
+ }
+ const payload=formatDiscord(article,style);
+ let imageDelivery=enabled?(article.imageUrl?'remote':'missing'):'disabled';
+ if(enabled&&article.imageUrl&&imageLoader&&style.imageDeliveryMode!=='remote'&&(payload.embeds?.some(e=>e.image?.url===article.imageUrl||e.thumbnail?.url===article.imageUrl)||payload.components?.[0]?.type===17&&JSON.stringify(payload.components).includes(JSON.stringify(article.imageUrl)))){
+  let file;try{file=await imageLoader(article.imageUrl);}catch{}
+  if(file?.bytes?.length){
+   const attached=structuredClone(payload),original=new URL(article.imageUrl).href;
+   function replace(v){if(!v||typeof v!=='object')return;for(const k of Object.keys(v)){if(['image','thumbnail','media'].includes(k)&&v[k]?.url===original)v[k].url='attachment://'+file.filename;else replace(v[k]);}}
+   replace(attached);
+   attached.attachments=[{id:0,filename:file.filename}];
+   const form=new FormData();form.append('payload_json',JSON.stringify(attached));form.append('files[0]',new Blob([file.bytes],{type:file.type}),file.filename);
+   const request=discordRequest(url,attached);request.options.body=form;delete request.options.headers['Content-Type'];
+   const response=await send(request.url,request.options);
+   if(response.ok)return {response,imageDelivery:'attached'};
+   // A definite rejection permits one remote-URL fallback; ambiguous errors never retry.
+   if(![400,413].includes(response.status))return {response,imageDelivery:'attachment-rejected'};
+  }
+  imageDelivery='remote-fallback';
+ }
+ return {response:await sendPayload(send,url,payload),imageDelivery};
+}
+
 export async function sendTest(raw,style={},send=fetch){
  const url=webhookUrl(raw);url.searchParams.set('wait','true');
  const message=formatDiscord({title:'Test de connexion réussi',sourceName:'RSS Discord Bridge Next',description:'Ce message confirme que votre destination Discord est configurée. Aucun article RSS n’a été envoyé.',publishedAt:new Date().toISOString()},style);

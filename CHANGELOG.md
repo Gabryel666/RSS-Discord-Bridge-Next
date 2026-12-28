@@ -1,3 +1,11 @@
+## 0.6.1 — Envois fiables et illustrations
+
+- File d’attente GitHub conservée : une nouvelle action ne remplace plus un envoi manuel en attente.
+- Suivi des envois et vérifications dans les publications, avec accès à l’action GitHub.
+- Budget dédié aux nouveaux articles, récupération au moment de publier, utilisation du journal à jour.
+- Transmission de l’illustration en pièce jointe si disponible (3 Mio maximum), avec retour au lien distant en cas de refus explicite.
+- Champs personnalisés facultatifs avec choix de données et aperçu des tailles de titre.
+
 ## 0.6.0 — Collections et cartes Discord modernes
 
 - Les collections regroupent la fréquence de collecte, les salons Discord, les filtres et la présentation. Leurs flux héritent des règles ; les configurations individuelles identiques sont consolidées sans modifier les envois. Les flux sans collection conservent leurs réglages.

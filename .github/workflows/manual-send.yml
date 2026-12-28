@@ -1,4 +1,5 @@
 name: Send one article to Discord
+run-name: Envoi manuel ${{ inputs.request_id }}
 on:
   workflow_dispatch:
     inputs:
@@ -19,6 +20,7 @@ permissions:
 concurrency:
   group: feed-collector
   cancel-in-progress: false
+  queue: max
 jobs:
   send:
     if: github.ref == 'refs/heads/main' && github.run_attempt == 1
@@ -36,6 +38,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - run: npm ci --ignore-scripts
       - name: Read current article and validate destination
         id: prepare
         run: |

@@ -21,6 +21,7 @@ permissions:
 concurrency:
   group: feed-collector
   cancel-in-progress: false
+  queue: max
 jobs:
   collect:
     runs-on: ubuntu-slim
@@ -79,6 +80,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - run: npm ci --ignore-scripts
       - name: Restore persisted queue
         run: |
           set -euo pipefail

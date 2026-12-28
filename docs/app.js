@@ -15,7 +15,7 @@ let revision=0,saveTimer=null;
 const authState=()=>token?'connected':'guest';
 async function nativeResponse(name,args){try{const r=await invoke(name,args);return {ok:r.status>=200&&r.status<300,status:r.status,json:async()=>JSON.parse(r.body)}}catch(e){throw Error(String(e))}}
 const dateFormat=v=>v&&!Number.isNaN(Date.parse(v))?new Date(v).toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short'}):'—';
-const defaults={format:'embed',color:'#41634f',prefix:'',showSource:true,showDescription:true,showDate:true,showImage:true,imageLayout:'wide',sourcePlacement:'footer',footerText:'',descriptionLimit:1200,linkTitle:true,showCategories:false,headerText:'',webhookName:'',webhookAvatar:'',authorIcon:'',footerIcon:'',thumbnailUrl:'',showButton:false,buttonLabel:'Lire l’article',separator:true,separatorSpacing:'small',imageSpoiler:false,silent:false,titleSize:'normal',customFields:[]};
+const defaults={format:'embed',color:'#41634f',prefix:'',showSource:true,showDescription:true,showDate:true,showImage:true,imageLayout:'wide',imageDeliveryMode:'attachment',sourcePlacement:'footer',footerText:'',descriptionLimit:1200,linkTitle:true,showCategories:false,headerText:'',webhookName:'',webhookAvatar:'',authorIcon:'',footerIcon:'',thumbnailUrl:'',showButton:false,buttonLabel:'Lire l’article',separator:true,separatorSpacing:'small',imageSpoiler:false,silent:false,titleSize:'normal',customFields:[]};
 const styleOf=c=>({...defaults,...c?.style});
 const nav=[['overview','◫','Vue d’ensemble'],['sources','◉','Flux RSS'],['publications','▤','Publications'],['settings','⚙','Paramètres']];
 let sourceCollection='',sourceHealth='',publicationCollection='',publicationQuery='',publicationMode='cards';
@@ -172,24 +172,24 @@ function preview(style,sample=sampleArticle){
   const blocks=(payload.embeds||[]).map(embed=>{
    const inner=el('div',{class:'discord-message embedded'});inner.style.borderLeftColor='#'+embed.color.toString(16).padStart(6,'0');
    const body=el('div',{class:'embed-body'}),copy=el('div',{class:'embed-copy'});
-   if(embed.author)copy.append(el('small',{class:'embed-source'},embed.author.name));
+   if(embed.author)copy.append(el('small',{class:'embed-source'},embed.author.icon_url?el('img',{src:embed.author.icon_url,alt:'',class:'embed-icon'}):'',embed.author.name));
    if(embed.title)copy.append(el('strong',{class:embed.url?'embed-link':'embed-heading'},embed.title));
    if(embed.description)copy.append(el('p',{},embed.description));
-   for(const f of embed.fields||[])copy.append(el('strong',{class:'embed-field-name'},f.name),el('p',{},f.value));
+   if(embed.fields?.length)copy.append(el('div',{class:'embed-fields'},...embed.fields.map(f=>el('div',{class:'embed-field'+(f.inline?' inline':'')},el('strong',{class:'embed-field-name'},f.name),el('p',{},f.value)))));
    if(copy.childNodes.length)body.append(copy);
    if(embed.thumbnail)body.append(image(embed.thumbnail.url,'mini'));
    if(body.childNodes.length)inner.append(body);
    if(embed.image)inner.append(image(embed.image.url,'wide'));
-   if(embed.footer||embed.timestamp)inner.append(el('small',{},[embed.footer?.text,embed.timestamp?dateFormat(embed.timestamp):''].filter(Boolean).join(' · ')));
+   if(embed.footer||embed.timestamp)inner.append(el('small',{},embed.footer?.icon_url?el('img',{src:embed.footer.icon_url,alt:'',class:'embed-icon'}):'',[embed.footer?.text,embed.timestamp?dateFormat(embed.timestamp):''].filter(Boolean).join(' · ')));
    return inner;
   });
   const renderComponent=c=>{
    if(c.type===17){const container=el('div',{class:'discord-message embedded modern-card'},...c.components.map(renderComponent));container.style.borderLeftColor='#'+c.accent_color.toString(16).padStart(6,'0');return container;}
-   if(c.type===12)return el('div',{class:'modern-gallery'},...c.items.map(i=>image(i.media.url,'wide')));
-   if(c.type===9)return el('div',{class:'embed-body'},el('div',{class:'embed-copy'},...c.components.map(renderComponent)),image(c.accessory.media.url,'mini'));
+   if(c.type===12)return el('div',{class:'modern-gallery'},...c.items.map(i=>el('div',{class:i.spoiler?'preview-spoiler':''},image(i.media.url,'wide'),i.spoiler?el('span',{},'SPOILER'):'')));
+   if(c.type===9)return el('div',{class:'embed-body'},el('div',{class:'embed-copy'},...c.components.map(renderComponent)),el('div',{class:c.accessory.spoiler?'preview-spoiler':''},image(c.accessory.media.url,'mini'),c.accessory.spoiler?el('span',{},'SPOILER'):''));
    if(c.type===14)return el('div',{class:'modern-divider '+(c.spacing===2?'large':'')});
    if(c.type===1)return el('div',{class:'modern-buttons'},...c.components.map(b=>el('span',{class:'modern-link-button'},b.label+' ↗')));
-   if(c.type===10){const raw=c.content,heading=raw.match(/^#{1,3} /),small=raw.startsWith('-# ');return el(heading?'strong':small?'small':'div',{class:heading?'modern-title':small?'modern-meta':'modern-text'},raw.replace(/^#{1,3} |^-# /,'').replace(/\*\*/g,'').replace(/\\([\`*_~|\[\]<>])/g,'$1').replace(/<t:(\d+):f>/g,(_,n)=>dateFormat(new Date(Number(n)*1000).toISOString())));}
+   if(c.type===10){const raw=c.content,heading=raw.match(/^#{1,3} /),small=raw.startsWith('-# ');return el(heading?'strong':small?'small':'div',{class:heading?'modern-title heading-'+heading[0].trim().length:small?'modern-meta':'modern-text'},raw.replace(/^#{1,3} |^-# /,'').replace(/\*\*/g,'').replace(/\\([\`*_~|\[\]<>])/g,'$1').replace(/<t:(\d+):f>/g,(_,n)=>dateFormat(new Date(Number(n)*1000).toISOString())));}
    return el('span',{});
   };
   if(payload.flags&32768)blocks.splice(0,blocks.length,...payload.components.map(renderComponent));else if(payload.components)blocks.push(...payload.components.map(renderComponent));
@@ -198,19 +198,39 @@ function preview(style,sample=sampleArticle){
  };
  render();return {content,render,setArticle(a){article=a||sampleArticle;render()}}
 }
+const customPresets=[['','Texte libre'],['{{source}}','Nom de la source'],['{{categories}}','Catégories'],['{{date}}','Date de publication'],['{{title}}','Titre de l’article'],['{{link}}','Lien de l’article']];
+function customField(f,i){
+ const name=field('customName'+i,'Libellé affiché','text',f?.name||'',{maxlength:'80',placeholder:'Ex. Origine'});
+ const value=field('customValue'+i,'Valeur affichée','text',f?.value||'',{maxlength:'200',placeholder:'Ex. Veille JDR'});
+ const preset=select('customPreset'+i,customPresets,customPresets.some(([v])=>v===f?.value)?f.value:'');
+ preset.addEventListener('change',()=>{if(preset.value){value.querySelector('input').value=preset.value;if(!name.querySelector('input').value)name.querySelector('input').value=customPresets.find(([v])=>v===preset.value)[1];}value.querySelector('input').dispatchEvent(new Event('input',{bubbles:true}));});
+ return el('div',{class:'custom-field'},el('label',{},'Information du champ '+(i+1),preset),name,value,check('customInline'+i,'Sur une ligne (embed classique)',f?.inline));
+}
 function editCollection(collection){
  const c=collection||{},style=collection?styleOf(c):{...styleOf(c),format:'components',imageLayout:'top',showButton:true},articles=collectionArticles(c),p=preview(style,articles[0]||sampleArticle),assigned=new Map(cfg.rules.filter(r=>r.collectionIds.includes(c.id)).map(r=>[r.destinationId,r]));
  const sampleSelect=select('previewArticle',[['example','Article fictif'],...articles.map((a,i)=>[String(i),a.title.slice(0,100)+(a.imageUrl?' · image':'')])],articles.length?'0':'example');
  const controls=el('div',{class:'embed-controls'},
   field('name','Nom de la collection','text',c.name||'',{required:'',maxlength:'100'}),
   el('section',{class:'editor-section'},el('h3',{},'Collecte et destinations'),dropdown('collectionInterval','Fréquence des flux',[['','Fréquences historiques'],...intervalChoices],String(c.intervalMinutes??(collection?'':30))),el('p',{class:'sub'},'Les flux de cette collection héritent des salons et de la fréquence.'),...routeFields(assigned)),
-  el('section',{class:'editor-section'},el('h3',{},'Format et identité'),dropdown('format','Format',[['components','Carte moderne (Components V2)'],['embed','Embed classique'],['compact','Texte compact']],style.format),field('color','Couleur de la bordure','color',style.color),field('webhookName','Nom du bot affiché (facultatif)','text',style.webhookName,{maxlength:'80'}),field('webhookAvatar','URL de son avatar (HTTPS)','url',style.webhookAvatar),field('headerText','Texte au-dessus du titre','text',style.headerText,{maxlength:'200'}),field('prefix','Préfixe du titre','text',style.prefix,{maxlength:'80',placeholder:'Ex. Nouvelle version'}),field('footerText','Texte de pied de page','text',style.footerText,{maxlength:'150',placeholder:'Ex. Ma veille JDR'}),check('linkTitle','Lien vers l’article',style.linkTitle),check('showButton','Bouton de lecture',style.showButton),field('buttonLabel','Libellé du bouton','text',style.buttonLabel,{maxlength:'80'}),check('silent','Ne pas envoyer de notification sonore',style.silent)),
+  el('section',{class:'editor-section'},el('h3',{},'Format et identité'),dropdown('format','Format',[['components','Carte moderne (Components V2)'],['embed','Embed classique'],['compact','Texte compact']],style.format),field('color','Couleur de la bordure','color',style.color),field('webhookName','Nom du bot affiché (facultatif)','text',style.webhookName,{maxlength:'80'}),field('webhookAvatar','URL de son avatar (HTTPS)','url',style.webhookAvatar),field('headerText','Texte au-dessus du titre','text',style.headerText,{maxlength:'200'}),field('prefix','Préfixe du titre','text',style.prefix,{maxlength:'80',placeholder:'Ex. Nouvelle version'}),field('footerText','Texte de pied de page','text',style.footerText,{maxlength:'150',placeholder:'Ex. Ma veille JDR'}),check('linkTitle','Lien vers l’article (si aucun bouton)',style.linkTitle),check('showButton','Bouton de lecture',style.showButton),field('buttonLabel','Libellé du bouton','text',style.buttonLabel,{maxlength:'80'}),check('silent','Ne pas envoyer de notification sonore',style.silent)),
   el('section',{class:'editor-section'},el('h3',{},'Informations'),check('showSource','Afficher la source',style.showSource),dropdown('sourcePlacement','Position de la source',[['author','En haut (auteur)'],['footer','En bas (pied de page)']],style.sourcePlacement),check('showDescription','Afficher le résumé',style.showDescription),dropdown('descriptionLimit','Longueur maximale du résumé',[['200','200 caractères'],['500','500 caractères'],['800','800 caractères'],['1200','1 200 caractères'],['1600','1 600 caractères'],['2000','2 000 caractères'],['3000','3 000 caractères (embed classique)']],String(style.descriptionLimit)),check('showDate','Afficher la date',style.showDate),check('showCategories','Afficher les catégories du flux',style.showCategories),dropdown('titleSize','Taille du titre (carte moderne)',[['small','Petite'],['normal','Normale'],['large','Grande']],style.titleSize),check('separator','Séparer les informations et le bouton (carte moderne)',style.separator),dropdown('separatorSpacing','Espacement du séparateur',[['small','Compact'],['large','Aéré']],style.separatorSpacing)),
-  el('section',{class:'editor-section'},el('h3',{},'Champs personnalisés'),el('p',{class:'sub'},'Variables disponibles : {{title}}, {{source}}, {{categories}}, {{date}}, {{link}}.'),...Array.from({length:4},(_,i)=>el('div',{class:'custom-field'},field('customName'+i,'Libellé '+(i+1),'text',style.customFields?.[i]?.name||'',{maxlength:'80'}),field('customValue'+i,'Valeur','text',style.customFields?.[i]?.value||'',{maxlength:'200'}),check('customInline'+i,'Sur une ligne (embed classique)',style.customFields?.[i]?.inline)))), 
+  el('details',{class:'editor-section',open:style.customFields?.length?'':null},el('summary',{},'Informations supplémentaires (facultatif)'),el('p',{class:'sub'},'Ajoutez jusqu’à quatre informations. Choisissez une donnée de l’article ou saisissez un texte libre. Les champs laissés vides ne sont pas affichés.'),...Array.from({length:4},(_,i)=>customField(style.customFields?.[i],i))),
   el('details',{class:'editor-section'},el('summary',{},'Icônes et miniature complémentaires (embed classique)'),field('authorIcon','URL de l’icône auteur (HTTPS)','url',style.authorIcon),field('footerIcon','URL de l’icône du pied de page (HTTPS)','url',style.footerIcon),field('thumbnailUrl','URL de miniature supplémentaire (HTTPS)','url',style.thumbnailUrl)),
-  el('section',{class:'editor-section'},el('h3',{},'Illustration'),check('showImage','Afficher une illustration',style.showImage),dropdown('imageLayout','Disposition',[['top','Image en premier'],['wide','Grande image sous le texte'],['thumbnail','Petite miniature à droite']],style.imageLayout),check('imageSpoiler','Masquer l’image derrière un spoiler (carte moderne)',style.imageSpoiler)));
+  el('section',{class:'editor-section'},el('h3',{},'Illustration'),check('showImage','Afficher une illustration',style.showImage),dropdown('imageLayout','Disposition',[['top','Image en premier'],['wide','Grande image sous le texte'],['thumbnail','Petite miniature à droite']],style.imageLayout),dropdown('imageDeliveryMode','Transmission de l’illustration',[['attachment','Joindre le fichier à Discord (recommandé)'],['remote','Utiliser uniquement le lien distant']],style.imageDeliveryMode),check('imageSpoiler','Masquer l’image derrière un spoiler (carte moderne)',style.imageSpoiler)));
+ function contextControls(){
+  const modern=style.format==='components',compact=style.format==='compact';
+  const hide=(names,hidden)=>{for(const n of names){const node=controls.querySelector('[name="'+n+'"]');if(node)node.closest('label').hidden=hidden;}};
+  hide(['titleSize','separator','separatorSpacing','imageSpoiler'],!modern);
+  hide(['color','sourcePlacement','showDate','showButton','buttonLabel','showImage','imageLayout','imageDeliveryMode'],compact);
+  hide(['separatorSpacing'],!modern||!style.separator);
+  hide(['imageLayout','imageDeliveryMode'],compact||!style.showImage);
+  hide(['buttonLabel'],compact||!style.showButton);
+  for(const d of controls.querySelectorAll('details')){if(d.querySelector('[name="authorIcon"]'))d.hidden=style.format!=='embed';if(d.querySelector('[name="customName0"]'))d.hidden=compact;}
+  for(const node of controls.querySelectorAll('[name^=customInline]'))node.closest('label').hidden=modern;
+ }
+ contextControls();
  const panel=el('div',{class:'embed-live'},el('h3',{},'Aperçu Discord'),el('label',{},'Article de démonstration',sampleSelect),p.content,el('p',{class:'sub'},'Aperçu construit avec le même format que le message envoyé. Discord adapte la largeur à l’écran. La carte moderne affiche l’image en premier dans un seul conteneur ; l’embed classique utilise deux blocs.'));
- const readStyle=f=>{for(const k of ['format','color','prefix','imageLayout','sourcePlacement','footerText','headerText','webhookName','webhookAvatar','authorIcon','footerIcon','thumbnailUrl','buttonLabel','separatorSpacing','titleSize'])style[k]=f.get(k);style.descriptionLimit=Number(f.get('descriptionLimit'));for(const k of ['showSource','showDescription','showDate','showImage','showCategories','linkTitle','showButton','separator','imageSpoiler','silent'])style[k]=f.has(k);style.customFields=Array.from({length:4},(_,i)=>({name:f.get('customName'+i),value:f.get('customValue'+i),inline:f.has('customInline'+i)})).filter(x=>x.name&&x.value)};
+ const readStyle=f=>{for(const k of ['format','color','prefix','imageLayout','imageDeliveryMode','sourcePlacement','footerText','headerText','webhookName','webhookAvatar','authorIcon','footerIcon','thumbnailUrl','buttonLabel','separatorSpacing','titleSize'])style[k]=f.get(k);style.descriptionLimit=Number(f.get('descriptionLimit'));for(const k of ['showSource','showDescription','showDate','showImage','showCategories','linkTitle','showButton','separator','imageSpoiler','silent'])style[k]=f.has(k);style.customFields=Array.from({length:4},(_,i)=>({name:f.get('customName'+i),value:f.get('customValue'+i),inline:f.has('customInline'+i)})).filter(x=>x.name&&x.value)};
  openEditor(collection?'Personnaliser l’embed · '+c.name:'Nouvelle collection',[el('div',{class:'embed-workbench'},controls,panel)],async f=>{
   const name=String(f.get('name')).trim();if(!name)throw Error('Le nom est obligatoire.');
   readStyle(f);RDBDelivery.beforeChangingDestinations(cfg);
@@ -222,7 +242,7 @@ function editCollection(collection){
  });
  $('#editor').classList.add('wide-editor');
  $('#editor-fields').addEventListener('input',()=>{
-  const f=new FormData($('#editor-form'));if(!f.has('format'))return;readStyle(f);p.setArticle(f.get('previewArticle')==='example'?sampleArticle:articles[Number(f.get('previewArticle'))]);controls.classList.toggle('compact-settings',style.format==='compact');
+  const f=new FormData($('#editor-form'));if(!f.has('format'))return;readStyle(f);p.setArticle(f.get('previewArticle')==='example'?sampleArticle:articles[Number(f.get('previewArticle'))]);controls.classList.toggle('compact-settings',style.format==='compact');contextControls();
  },{signal:editorSignal()});
 }
 let activeEditorController=null;
@@ -275,7 +295,7 @@ function deliverySettings(){
  const summary=state.configured?'Les nouveaux articles sont destinés aux salons cochés dans vos flux.':'Aucun salon n’est encore choisi dans vos flux. Ajoutez un salon Discord, puis cochez-le dans les réglages du flux.';
  return el('section',{class:'card form-section'},el('h2',{},'Envoi des articles vers Discord'),pill(label,!state.started),el('p',{class:'sub'},summary),el('p',{class:'sub'},'Les envois fonctionnent même lorsque votre ordinateur est éteint. Mettre les envois en pause ne stoppe pas la collecte des flux.'),el('div',{class:'actions'},button(state.started?'Mettre les envois en pause':'Démarrer les envois',toggleDelivery,'primary',!token||(!state.started&&!state.configured)),state.partial?button('Mettre les envois en pause',()=>{if(confirm('Suspendre tous les envois vers Discord ?')){RDBDelivery.pause(cfg);markChanged();draw()}}):'',el('a',{href:'https://github.com/'+repo+'/actions/workflows/collect.yml',target:'_blank',rel:'noopener noreferrer'},'Voir l’activité sur GitHub ↗')));
 }
-const APP_VERSION='0.6.0';
+const APP_VERSION='0.6.1';
 let updateInfo=null,updateChecked=null,updateBusy=false,updateError='';
 const updateAvailable=()=>updateInfo?.status==='available';
 const updateLabel=()=>({available:'Nouvelle version disponible',current:'Application à jour',unavailable:'Aucune release accessible sur GitHub',incomplete:'Release publiée, exécutable vérifiable indisponible'}[updateInfo?.status]||'Pas encore vérifié');
@@ -337,6 +357,35 @@ function sourceTable(v){
  v.append(heading('Flux RSS','Choisissez les sites que vous suivez et les salons qui recevront leurs articles.',button('Ajouter un flux',()=>openSource(),'primary')),panel(el('div',{class:'panel-head filter-bar'},search,collectionFilter,healthFilter,el('span',{class:'muted'},cfg.sources.length+' sources')),el('div',{class:'table-wrap'},el('table',{},el('thead',{},el('tr',{},...['Flux','Collection','Salons Discord','Dernier article','Fréquence','État',''].map(x=>el('th',{},x)))),tbody))))
 }
 const manualPending=new Map();
+const imagePending=new Map(), requestResults=new Map();
+const runStates={queued:'En file d’attente GitHub',requested:'Demandé à GitHub',waiting:'En attente',pending:'En attente',in_progress:'Action GitHub en cours',cancelled:'Action annulée',failure:'Action en échec',success:'Action terminée',timed_out:'Action expirée',unknown:'Suivi indisponible'};
+const requestLabel=e=>runStates[e?.status]||'Demande envoyée';
+async function trackRequest({workflow,runName,key,pending,request,article,resultField}){
+ const targetRepo=repo;
+ for(let count=0;count<45;count++){
+  await new Promise(resolve=>setTimeout(resolve,count?8000:2500));if(repo!==targetRepo||!token){pending.delete(key);return}
+  let run;
+  try{
+   const response=await github('/actions/workflows/'+workflow+'/runs?event=workflow_dispatch&per_page=30');
+   run=(await response.json()).workflow_runs?.find(x=>x.display_title===runName);
+   if(run){request.status=run.status==='completed'?run.conclusion:run.status;request.runId=run.id;}
+  }catch{request.status='unknown';}
+  await loadRuntime();
+  const a=runtime?.articles?.find(x=>x.sourceId===article.sourceId&&x.key===article.key);
+  const latest=resultField==='manual'?a?.manualDeliveries?.find(e=>e.requestId===request.requestId&&e.status!=='sending'):a?.imageValidation?.checkedAt&&a.imageValidation.checkedAt!==article.imageValidation?.checkedAt?a.imageValidation:null;
+  if(latest||run?.status==='completed'){
+   pending.delete(key);requestResults.set(resultField+'|'+key,{...request,status:latest?(latest.status==='sent'||latest.status==='verified'?'success':latest.status==='failed'?'failure':run?.conclusion||'success'):request.status,reason:latest?.reason||requestLabel(request)});
+   notify(latest?.reason||requestLabel(request));if(!$('#editor').open)draw();return;
+  }
+ }
+ pending.delete(key);requestResults.set(resultField+'|'+key,{...request,status:'unknown',reason:'Résultat non confirmé : consultez GitHub avant de relancer.'});if(!$('#editor').open)draw();
+}
+function requestBadge(resultField,key,pending){
+ const r=pending.get(key)||requestResults.get(resultField+'|'+key);if(!r)return '';
+ return el('span',{class:'request-state'},pill(r.reason||requestLabel(r),!['success','in_progress','queued','requested'].includes(r.status)),r.runId?el('a',{href:'https://github.com/'+repo+'/actions/runs/'+r.runId,target:'_blank',rel:'noopener noreferrer'},'Voir l’action ↗'):'');
+}
+function imageDeliveryLabel(v){return ({attached:'Image jointe au message',remote:'Image par lien', 'remote-fallback':'Image par lien (fichier non joint)',missing:'Aucune image lors de l’envoi', 'attachment-rejected':'Fichier refusé'})[v]||'';}
+
 function manualDestinations(a){
  const source=cfg.sources.find(s=>s.id===a.sourceId);return source?cfg.destinations.filter(d=>d.enabled!==false&&routingFor(source).some(r=>r.destinationId===d.id)):[];
 }
@@ -353,23 +402,22 @@ function manualDialog(a){
   if(dirty||remoteBusy)throw Error('Enregistrement en cours. Réessayez.');
   const id=String(f.get('destination')),requestId=crypto.randomUUID();
   await github('/actions/workflows/manual-send.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main',inputs:{source_id:a.sourceId,article_key:a.key,destination_id:id,request_id:requestId}})});
-  const pendingKey=a.sourceId+'|'+a.key;manualPending.set(pendingKey,{requestId,at:Date.now()});notify('Envoi demandé à GitHub. Le journal sera actualisé.');
-  let count=0;const timer=setInterval(async()=>{if(++count>12){clearInterval(timer);manualPending.delete(pendingKey);if(!$('#editor').open)draw();return;}await loadRuntime();const latest=runtime?.articles?.find(x=>x.sourceId===a.sourceId&&x.key===a.key)?.manualDeliveries?.find(e=>e.requestId===requestId);if(latest&&latest.status!=='sending'){clearInterval(timer);manualPending.delete(pendingKey);notify(latest.reason||'Envoi manuel terminé.');if(!$('#editor').open)draw();}},10000);
+  const pendingKey=a.sourceId+'|'+a.key,request={requestId,status:'requested'};manualPending.set(pendingKey,request);notify('Envoi demandé à GitHub. Suivez son état dans l’article.');
+  void trackRequest({workflow:'manual-send.yml',runName:'Envoi manuel '+requestId,key:pendingKey,pending:manualPending,request,article:a,resultField:'manual'});
  },'Confirmer l’envoi');
 }
 function manualBadges(a){
  const last=new Map();for(const e of a.manualDeliveries||[])last.set(e.destinationId,e);
- return [...last.values()].map(e=>pill((cfg.destinations.find(d=>d.id===e.destinationId)?.name||e.destinationId)+' · '+({sent:'Envoyé manuellement',sending:'Envoi réservé',uncertain:'Envoi à vérifier',failed:'Envoi refusé'}[e.status]||e.status)+' · '+dateFormat(e.updatedAt),e.status!=='sent'));
+ return [...last.values()].map(e=>pill((cfg.destinations.find(d=>d.id===e.destinationId)?.name||e.destinationId)+' · '+({sent:'Envoyé manuellement',sending:'Envoi réservé',uncertain:'Envoi à vérifier',failed:'Envoi refusé'}[e.status]||e.status)+' · '+dateFormat(e.updatedAt)+(imageDeliveryLabel(e.imageDelivery)?' · '+imageDeliveryLabel(e.imageDelivery):''),e.status!=='sent'));
 }
-const imagePending=new Set();
 async function verifyImage(a){
  if(!token||!a.key)return;
  const key=a.sourceId+'|'+a.key;if(imagePending.has(key))return;
- imagePending.add(key);draw();
+ const requestId=crypto.randomUUID(),request={requestId,status:'requested'};imagePending.set(key,request);draw();
  try{
-  await github('/actions/workflows/image-check.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main',inputs:{source_id:a.sourceId,article_key:a.key}})});
+  await github('/actions/workflows/image-check.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main',inputs:{source_id:a.sourceId,article_key:a.key,request_id:requestId}})});
   notify('Vérification de l’illustration demandée. Aucun envoi Discord.');
-  let count=0;const timer=setInterval(async()=>{await loadRuntime();const latest=runtime?.articles?.find(x=>x.sourceId===a.sourceId&&x.key===a.key)?.imageValidation;if(latest?.checkedAt&&latest.checkedAt!==a.imageValidation?.checkedAt||++count>=12){clearInterval(timer);imagePending.delete(key);if(!$('#editor').open)draw();notify(latest?.checkedAt!==a.imageValidation?.checkedAt?latest?.reason||'Vérification terminée':'Résultat en attente, actualisez le journal.');}},10000);
+  void trackRequest({workflow:'image-check.yml',runName:'Vérification image '+requestId,key,pending:imagePending,request,article:a,resultField:'image'});
  }catch(e){imagePending.delete(key);notify(e.message);draw()}
 }
 function displayPublications(v){
@@ -380,7 +428,7 @@ function displayPublications(v){
    const s=cfg.sources.find(s=>s.id===a.sourceId),c=cfg.collections.find(c=>s?.collectionIds.includes(c.id));let href;try{const u=new URL(a.link);if(['http:','https:'].includes(u.protocol))href=u.href}catch{}
    const card=el('article',{class:'entry article'},el('div',{class:'article-copy'},el('div',{class:'article-meta'},el('span',{},a.sourceName+' · '+dateFormat(a.publishedAt||a.observedAt)),c?pill(c.name):'',pill(a.baseline?'Article déjà présent':'Nouvel article'),a.imageSource==='article'?pill('Image trouvée sur le site'):a.imageUrl?pill('Image du flux'):pill('Sans illustration',true)),href?el('a',{href,target:'_blank',rel:'noopener noreferrer',class:'article-title'},a.title):el('strong',{},a.title),el('p',{},a.description||''),el('div',{class:'actions'},...(a.routes||[]).map(r=>pill((cfg.destinations.find(d=>d.id===r.destinationId)?.name||r.destinationId)+' · '+(r.status==='filtered'?'Ignoré par le filtre':({pending:'En attente d’envoi',sending:'Envoi en cours',sent:'Publié',retry:'Nouvel essai prévu',uncertain:'À vérifier dans Discord',failed:'Échec d’envoi',cancelled:'Envoi annulé'}[r.deliveryStatus]||'Non envoyé'))+(r.deliveryReason?' · '+r.deliveryReason:''),r.status==='filtered'||['uncertain','failed'].includes(r.deliveryStatus))))));
    const pending=manualPending.has(a.sourceId+'|'+a.key);
-   card.querySelector('.article-copy').append(el('div',{class:'actions article-manual'},...manualBadges(a),a.imageValidation?pill((a.imageValidation.status==='verified'?'Image vérifiée':'Image non confirmée')+' · '+a.imageValidation.reason,a.imageValidation.status!=='verified'):'',button(imagePending.has(a.sourceId+'|'+a.key)?'Vérification…':'Vérifier l’image',()=>verifyImage(a),'secondary small',!token||imagePending.has(a.sourceId+'|'+a.key)),button(pending?'Envoi demandé…':'Envoyer sur Discord',()=>manualDialog(a),'secondary small',pending||!token||dirty||remoteBusy||!manualDestinations(a).length)));
+   card.querySelector('.article-copy').append(el('div',{class:'actions article-manual'},...manualBadges(a),requestBadge('manual',a.sourceId+'|'+a.key,manualPending),requestBadge('image',a.sourceId+'|'+a.key,imagePending),...(a.routes||[]).filter(r=>r.imageDelivery&&imageDeliveryLabel(r.imageDelivery)).map(r=>pill(imageDeliveryLabel(r.imageDelivery),r.imageDelivery==='missing')),a.imageValidation?pill((a.imageValidation.status==='verified'?'Image vérifiée':'Image non confirmée')+' · '+a.imageValidation.reason,a.imageValidation.status!=='verified'):'',button(imagePending.has(a.sourceId+'|'+a.key)?'Vérification…':'Vérifier l’image',()=>verifyImage(a),'secondary small',!token||imagePending.has(a.sourceId+'|'+a.key)),button(pending?'Envoi demandé…':'Envoyer sur Discord',()=>manualDialog(a),'secondary small',pending||!token||dirty||remoteBusy||!manualDestinations(a).length)));
    if(c)card.style.borderLeft='3px solid '+(/^#[0-9a-f]{6}$/i.test(styleOf(c).color)?styleOf(c).color:defaults.color);
    if(a.imageUrl&&/^https:\/\//i.test(a.imageUrl)&&!/^https:\/\/avatars\.githubusercontent\.com\//i.test(a.imageUrl)){
     const img=el('img',{src:a.imageUrl,alt:'',loading:'lazy',referrerpolicy:'no-referrer',class:'article-thumb',onerror:()=>img.replaceWith(el('div',{class:'article-thumb image-unavailable'},'Image inaccessible'))});card.append(img)

@@ -10,7 +10,7 @@ function safeError(e){
   if(e?.code==='ENOTFOUND'||e?.code==='EAI_AGAIN')return 'Résolution DNS impossible';
   return 'Flux indisponible ou XML invalide';
 }
-export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false,onArticle=()=>{},imageFetcher=fetcher===fetchFeed?fetchPageImage:null,imageBudget=12,imageProbe=fetcher===fetchFeed?probeImage:null,verificationBudget=4}={}){
+export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false,onArticle=()=>{},imageFetcher=fetcher===fetchFeed?fetchPageImage:null,imageBudget=12,newImageBudget=40,imageProbe=fetcher===fetchFeed?probeImage:null,verificationBudget=4}={}){
   const errors=validate(config);if(errors.length)throw Error(errors.join('; '));
   if(!previous||previous.schemaVersion!==1||!Array.isArray(previous.articles)||!previous.sources)throw Error('État incompatible.');
   const state=structuredClone(previous), date=now.toISOString(), bySource=new Map(config.sources.map(s=>[s.id,s]));
@@ -20,7 +20,7 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
   const queue=config.sources.filter(s=>s.enabled!==false&&(force||!state.sources[s.id]?.lastCheck||state.sources[s.id]?.url!==s.url||now-Date.parse(state.sources[s.id].lastCheck)>=collectionInterval(config,s)*60000));
   queue.sort((a,b)=>String(state.sources[a.id]?.lastImageLookup||'').localeCompare(String(state.sources[b.id]?.lastImageLookup||'')));
   const results=[];
-  let remainingImages=imageBudget;
+  let remainingImages=imageBudget, remainingNewImages=newImageBudget;
   const existing=new Map(state.articles.map(a=>[JSON.stringify([a.sourceId,a.key]),a]));
   for(let offset=0;offset<queue.length;offset+=6)results.push(...await Promise.all(queue.slice(offset,offset+6).map(async(s)=>{
     const old=state.sources[s.id]||{};
@@ -43,9 +43,9 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
         let attempts=0;const attempted=new Set();
         for(const a of candidates){
           const key=articleKey(s.id,a), oldArticle=existing.get(JSON.stringify([s.id,key]));
-          if(attempts>=4||remainingImages<=0)break;
+          if(oldArticle?(attempts>=4||remainingImages<=0):remainingNewImages<=0)continue;
           if(!key||!a.link||a.imageUrl||oldArticle?.imageUrl||attempted.has(key)||Date.parse(oldArticle?.imageLookupAt||a.imageLookupAt)>+now-7*86400000)continue;
-          attempted.add(key);attempts++;remainingImages--;a.imageLookupAt=date;next.lastImageLookup=date;
+          attempted.add(key);if(oldArticle){attempts++;remainingImages--;}else remainingNewImages--;a.imageLookupAt=date;next.lastImageLookup=date;
           if(oldArticle)oldArticle.imageLookupAt=date;
           try{a.imageUrl=await imageFetcher(a.link)||null;a.imageLookupStatus=a.imageUrl?'found':'not-found';if(a.imageUrl){a.imageSource='article';if(oldArticle){oldArticle.imageUrl=a.imageUrl;oldArticle.imageSource='article';}}}catch{a.imageLookupStatus='unavailable';}
           if(oldArticle)oldArticle.imageLookupStatus=a.imageLookupStatus;

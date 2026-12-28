@@ -26,7 +26,7 @@ async function resolvePublic(u) {
   if (!results.length || results.some(x=>!publicAddress(x.address))) throw new Error('Adresse réseau privée ou réservée interdite.');
   return results[0];
 }
-function request(u,ip,headers,{probe=false}={}){
+function request(u,ip,headers,{probe=false,binary=false}={}){
   return new Promise((resolve,reject)=>{
     const lib=u.protocol==='https:'?https:http;
     const req=lib.get(u,{headers:{'User-Agent':'RSS-Discord-Bridge-Next/0.2 (+https://github.com/Gabryel666/RSS-Discord-Bridge-Next)','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, */*;q=0.1','Accept-Encoding':'identity',...headers},autoSelectFamily:false,lookup:(_host,options,cb)=>options.all?cb(null,[ip]):cb(null,ip.address,ip.family)},res=>{
@@ -35,7 +35,7 @@ function request(u,ip,headers,{probe=false}={}){
       if (res.headers['content-encoding'] && res.headers['content-encoding']!=='identity'){res.destroy();reject(new Error('Encodage de réponse non pris en charge.'));return;}
       let size=0; const chunks=[];
       res.on('data',chunk=>{size+=chunk.length;if(probe){chunks.push(chunk.subarray(0,64));if(size>=32){resolve({status,headers:res.headers,bytes:Buffer.concat(chunks).subarray(0,64)});res.destroy();}return;}if(size>MAX_BYTES){req.destroy(new Error('Flux trop volumineux (3 Mio maximum).'));return;}chunks.push(chunk)});
-      res.on('error',reject);res.on('end',()=>resolve({status,headers:res.headers,...(probe?{bytes:Buffer.concat(chunks).subarray(0,64)}:{body:Buffer.concat(chunks).toString('utf8')})}));
+      res.on('error',reject);res.on('end',()=>resolve({status,headers:res.headers,...(probe?{bytes:Buffer.concat(chunks).subarray(0,64)}:binary?{bytes:Buffer.concat(chunks)}:{body:Buffer.concat(chunks).toString('utf8')})}));
     });
     const timer=setTimeout(()=>req.destroy(new Error('Délai de téléchargement dépassé.')),12000);
     req.on('error',reject); req.on('close',()=>clearTimeout(timer));
@@ -107,7 +107,13 @@ export function pageImage(html,base){
   const a=attributes(m[0]),key=(a.property||a.name||'').toLowerCase();
   if(['og:image','og:image:secure_url','og:image:url','twitter:image','twitter:image:src'].includes(key)&&a.content&&!values[key])values[key]=a.content;
  }
- return chooseImage(['og:image:secure_url','og:image','og:image:url','twitter:image','twitter:image:src'].map(k=>values[k]),base);
+ const metadata=chooseImage(['og:image:secure_url','og:image','og:image:url','twitter:image','twitter:image:src'].map(k=>values[k]),base);if(metadata)return metadata;
+ const candidates=[];
+ function structured(v,depth=0){if(!v||depth>8)return;if(Array.isArray(v)){v.slice(0,30).forEach(x=>structured(x,depth+1));return;}if(typeof v!=='object')return;for(const k of ['image','thumbnailUrl']){const a=Array.isArray(v[k])?v[k]:[v[k]];for(const x of a)if(typeof x==='string')candidates.push(x);else if(x&&typeof x==='object')candidates.push(x.contentUrl,x.url);}for(const k of ['@graph','mainEntity','mainEntityOfPage'])structured(v[k],depth+1);}
+ for(const m of String(html).matchAll(/<script\b[^>]*type\s*=\s*["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){try{structured(JSON.parse(m[1]))}catch{}}
+ const rich=chooseImage(candidates,base);if(rich)return rich;
+ for(const m of String(html).matchAll(/<(article|main)\b[^>]*>([\s\S]*?)<\/\1>/gi))for(const tag of m[2].matchAll(/<img\b[^>]*>/gi)){const a=attributes(tag[0]);if(Number(a.width)>0&&Number(a.width)<160||Number(a.height)>0&&Number(a.height)<100)continue;candidates.push(a['data-src'],a['data-original'],a.src);}
+ return chooseImage(candidates,base);
 }
 export async function fetchPageImage(raw){
  let u=checkUrl(raw);
@@ -124,6 +130,18 @@ export function isImageBytes(bytes){
  return b.length>=12&&(b[0]===0xff&&b[1]===0xd8&&b[2]===0xff||b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||
   ['GIF87a','GIF89a'].includes(b.subarray(0,6).toString('ascii'))||b.subarray(0,4).toString('ascii')==='RIFF'&&b.subarray(8,12).toString('ascii')==='WEBP'||
   b.subarray(4,8).toString('ascii')==='ftyp'&&['avif','avis'].includes(b.subarray(8,12).toString('ascii')));
+}
+// Same public-address pinning and size bound as feed downloads.
+export async function downloadImage(raw){
+ let u=checkUrl(raw);if(u.protocol!=='https:')return null;
+ for(let n=0;n<4;n++){
+  const r=await request(u,await resolvePublic(u),{Accept:'image/webp,image/png,image/jpeg,image/gif,image/avif'},{binary:true});
+  if([301,302,303,307,308].includes(r.status)&&r.headers.location){u=checkUrl(new URL(r.headers.location,u).href);if(u.protocol!=='https:')return null;continue;}
+  const b=r.bytes;if(r.status!==200||!isImageBytes(b))return null;
+  const ext=b[0]===255?'jpg':b[0]===137?'png':b.subarray(0,3).toString()==='GIF'?'gif':b.subarray(0,4).toString()==='RIFF'?'webp':'avif';
+  return {bytes:b,type:'image/'+(ext==='jpg'?'jpeg':ext),filename:'article.'+ext};
+ }
+ return null;
 }
 export async function probeImage(raw){
  let u=checkUrl(raw);if(u.protocol!=='https:')throw Error('Illustration HTTPS requise.');

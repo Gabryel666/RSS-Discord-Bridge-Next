@@ -4,7 +4,7 @@ import {execFileSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
 import {articleKey,validate} from './core.mjs';
 import {assertLedger,deliveryId,annotateStatus} from './delivery.mjs';
-import {formatDiscord,webhookUrl,sendPayload} from './discord.mjs';
+import {webhookUrl,sendArticle} from './discord.mjs';
 
 export function manualTarget(config,state,{sourceId,key,destinationId,requestId}){
  if(validate(config).length||!state||!Array.isArray(state.articles))throw Error('Configuration ou journal invalide.');
@@ -16,11 +16,11 @@ export function manualTarget(config,state,{sourceId,key,destinationId,requestId}
  const rule=config.rules.find(r=>r.enabled!==false&&r.destinationId===dest.id&&(r.sourceIds.includes(source.id)||source.collectionIds.some(id=>r.collectionIds.includes(id))));
  if(!rule)throw Error('Ce salon n’est pas affecté à ce flux.');
  const collection=config.collections.find(c=>source.collectionIds.includes(c.id)&&rule.collectionIds.includes(c.id))||config.collections.find(c=>source.collectionIds.includes(c.id));
- return {article,dest,style:collection?.style||{}};
+ return {article,dest,source,style:collection?.style||{}};
 }
-export async function manualSend({config,state,ledger,input,secretName,webhook,checkpoint,send=fetch,now=()=>Date.now()}){
+export async function manualSend({config,state,ledger,input,secretName,webhook,checkpoint,imageLoader,imageLookup,send=fetch,now=()=>Date.now()}){
  assertLedger(ledger);
- const {article,dest,style}=manualTarget(config,state,input);
+ const {article,dest,source,style}=manualTarget(config,state,input);
  if(secretName!==dest.secretName)throw Error('Secret du salon incorrect.');
  let url;try{url=webhookUrl(webhook);url.searchParams.set('wait','true');}catch{}
  const history=article.manualDeliveries||=[];
@@ -33,13 +33,13 @@ export async function manualSend({config,state,ledger,input,secretName,webhook,c
  if(previous){auto.status='sending';auto.reason='Envoi manuel réservé.';auto.updatedAt=entry.updatedAt;}
  await checkpoint({beforeSend:true});
  let response;
- try{response=await sendPayload(send,url,formatDiscord(article,style))}catch{}
+ try{const result=await sendArticle({send,url,article,style,source,imageLoader,imageLookup});response=result.response;entry.imageDelivery=result.imageDelivery;}catch{}
  entry.status=response?.ok?'sent':!response||response.status===408||response.status>=500?'uncertain':'failed';
  entry.reason=entry.status==='sent'?'Article envoyé manuellement.':entry.status==='uncertain'?'Réponse inconnue, vérifiez Discord avant de renvoyer.':'Discord a refusé le message (HTTP '+response.status+').';
  entry.updatedAt=new Date(now()).toISOString();
  if(previous){
   if(entry.status==='failed')Object.assign(auto,previous);
-  else{auto.status=entry.status;auto.reason=entry.reason;auto.updatedAt=entry.updatedAt;delete auto.article;}
+  else{auto.status=entry.status;auto.imageDelivery=entry.imageDelivery;auto.reason=entry.reason;auto.updatedAt=entry.updatedAt;delete auto.article;}
  }
  await checkpoint();
  return entry;

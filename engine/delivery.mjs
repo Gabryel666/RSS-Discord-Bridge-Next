@@ -1,6 +1,6 @@
 import {createHash} from 'node:crypto';
 import {articleKey, plan, validate} from './core.mjs';
-import {formatDiscord, webhookUrl, sendPayload} from './discord.mjs';
+import {webhookUrl, sendArticle} from './discord.mjs';
 
 export const emptyDelivery = () => ({schemaVersion:1, entries:{}});
 export const deliveryId = (key,destId) => createHash('sha256').update(JSON.stringify([key,destId])).digest('hex');
@@ -20,7 +20,7 @@ function route(config, article, destId){
  if(!found)return null;
  const source=config.sources.find(s=>s.id===article.sourceId), rule=config.rules.find(r=>r.id===found.ruleId);
  const collection=config.collections.find(c=>source.collectionIds.includes(c.id)&&rule.collectionIds.includes(c.id))||config.collections.find(c=>source.collectionIds.includes(c.id));
- return {found,style:collection?.style||{}};
+ return {found,source,style:collection?.style||{}};
 }
 export function enqueue(config,ledger,article){
  assertLedger(ledger);
@@ -41,7 +41,7 @@ function setStatus(entry,status,reason,now){
  entry.status=status;entry.reason=reason;entry.updatedAt=new Date(now).toISOString();
  if(['sent','cancelled','uncertain','failed'].includes(status))delete entry.article;
 }
-export async function publishDestination({config,ledger,destinationId,secretName,webhook,checkpoint,send=fetch,now=()=>Date.now(),limit=10}){
+export async function publishDestination({config,ledger,destinationId,secretName,webhook,checkpoint,state,imageLoader,imageLookup,send=fetch,now=()=>Date.now(),limit=10}){
  assertLedger(ledger);
  const errors=validate(config);if(errors.length)throw Error(errors.join('; '));
  if(activeSince(config)===null)return;
@@ -62,7 +62,7 @@ export async function publishDestination({config,ledger,destinationId,secretName
   // Persist the reservation BEFORE sending. Ambiguous results never auto-retry.
   e.attempts++;setStatus(e,'sending','Envoi réservé.',time);await checkpoint({beforeSend:true});
   let response;
-  try{response=await sendPayload(send,url,formatDiscord(e.article,target.style))}
+  try{const article=state?.articles?.find(a=>a.sourceId===e.article.sourceId&&a.key===e.articleKey)||e.article;const result=await sendArticle({send,url,article,style:target.style,source:target.source,imageLoader,imageLookup});response=result.response;e.imageDelivery=result.imageDelivery;}
   catch{setStatus(e,'uncertain','Réponse Discord inconnue, vérifier le salon avant toute reprise.',now());await checkpoint();continue}
   if(response.ok){setStatus(e,'sent','Message accepté par Discord.',now());await checkpoint();continue}
   if(response.status===429){
@@ -83,6 +83,6 @@ export async function publishDestination({config,ledger,destinationId,secretName
 export function annotateStatus(state,ledger){
  for(const a of state.articles)for(const r of a.routes||[]){
   const e=ledger.entries[deliveryId(a.key,r.destinationId)];
-  if(e&&r.status!=='filtered'){r.deliveryStatus=e.status;r.deliveryReason=e.reason||''}
+  if(e&&r.status!=='filtered'){r.deliveryStatus=e.status;r.deliveryReason=e.reason||'';if(e.imageDelivery)r.imageDelivery=e.imageDelivery}
  }
 }

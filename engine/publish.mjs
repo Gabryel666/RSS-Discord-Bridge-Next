@@ -25,6 +25,6 @@ async function checkpoint({beforeSend=false}={}){
  git('push','origin','HEAD:runtime');
 }
 try{
- await publishDestination({config,ledger,destinationId:process.env.DEST_ID,secretName:process.env.SECRET_NAME,webhook:process.env.WEBHOOK_URL,checkpoint});
+ await publishDestination({config,ledger,state,destinationId:process.env.DEST_ID,secretName:process.env.SECRET_NAME,webhook:process.env.WEBHOOK_URL,checkpoint});
  console.log('Journal de diffusion mis à jour.');
 }catch{console.error('Diffusion interrompue : vérifier le journal GitHub ; aucune reprise aveugle.');process.exitCode=1}
