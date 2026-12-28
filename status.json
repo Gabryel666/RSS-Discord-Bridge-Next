@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T11:04:51.523Z",
+  "updatedAt": "2026-12-28T11:17:27.491Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -34,9 +34,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -93,9 +93,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -127,9 +127,9 @@
     "csb": {
       "name": "Custom System Builder",
       "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"f43b473b7cfe544f0461514bac6fb515\"",
       "lastModified": null,
@@ -241,16 +241,16 @@
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.2",
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.1"
       ],
-      "imageCount": 34,
-      "lastImageLookup": "2026-12-28T10:45:52.958Z"
+      "imageCount": 38,
+      "lastImageLookup": "2026-12-28T11:17:27.491Z"
     },
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -276,10 +276,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -300,10 +300,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -330,10 +330,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -355,10 +355,10 @@
     "fvt-systeme-vampire-5ed": {
       "name": "Système Vampire 5ed",
       "url": "https://github.com/WoD5E-Developers/wod5e/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"0ed70f890612f940e656283ecbfa19dc\"",
       "lastModified": null,
@@ -385,10 +385,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -479,15 +479,15 @@
         "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.7.7"
       ],
       "imageCount": 0,
-      "lastImageLookup": "2026-12-28T11:04:51.523Z"
+      "lastImageLookup": "2026-12-28T11:17:27.491Z"
     },
     "fvt-systeme-shadowrun-6": {
       "name": "Système Shadowrun 6",
       "url": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"e5700f4b8c1d4013dc69745ba5611d43\"",
       "lastModified": null,
@@ -514,10 +514,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -544,10 +544,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -568,16 +568,16 @@
         "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.5",
         "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.4"
       ],
-      "imageCount": 5,
-      "lastImageLookup": "2026-12-28T11:04:51.523Z"
+      "imageCount": 7,
+      "lastImageLookup": "2026-12-28T11:17:27.491Z"
     },
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -598,16 +598,16 @@
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.0",
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.2.0"
       ],
-      "imageCount": 4,
-      "lastImageLookup": "2026-12-28T10:45:52.958Z"
+      "imageCount": 8,
+      "lastImageLookup": "2026-12-28T11:17:27.491Z"
     },
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -638,12 +638,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T11:04:51.523Z",
+      "lastCheck": "2026-12-28T11:17:27.491Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:04:51.523Z",
+      "lastSuccess": "2026-12-28T11:17:27.491Z",
       "error": null,
-      "etag": "W/\"2b51956580513fb784050dc6125c8c0e2db0da8e586d155bc9e2fea1950247ce\"",
+      "etag": "W/\"cbd16a237fb6722c10221da1d31e629623386cd525759499bb78241bae36e859\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 3,
@@ -1208,7 +1208,7 @@
       "title": "Shadowrun Anarchy 2 v14.4.0",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.4.0",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.4.0",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/2d7f10f193af5e7b94ced336ea9fab0c236a67cdce6a791e57f664bd0a879e47/VincentVk9373/sra2/releases/tag/v14.4.0",
       "description": "Shadowrun Anarchy 2 - v14.4.0 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed feat: reroll action (same roll, single use, keeps first complication … by @l34ndr3-web in #141 fix(types): resolve the 88 TypeScript errors (tsc --noEmit) by @dbyzero in #153 feat: NPC roll mode (fixed success threshold instead of dice roll) by @l34ndr3-web in #142 fix(npc-generator): show dialog labels in the active language by @kenken-trpg in #148 test: define the Foundry globals the test suite needs at import time by @kenken-trpg in #149 feat(i18n): add complete German (de) localization by @headcrash2k in #151 Performed some cleanup on the Character Sheet template & styles by @Kyle-B in #152 New Contributors @l34ndr3-web made their first contribution in #141 @dbyzero made their first contribution in #153 @kenken-trpg made their first contribution in #148 @headcrash2k made their first contribution in #151 @Kyle-B made their first contribution in #152 Full Changelog: v14.3.3...v14.4.0",
       "publishedAt": "2026-11-24T08:32:07.000Z",
       "categories": [],
@@ -1225,7 +1225,9 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageLookupStatus": "found"
     },
     {
       "title": "Présentation du module Phones & Computers sur Foundry VTT",
@@ -1747,7 +1749,7 @@
       "title": "Shadowrun Anarchy 2 v14.3.3",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.3.3",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.3.3",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/42c5501ae87669432b692aea9b8c1c312029aa5112bb8653128ae9e2f2db08ef/VincentVk9373/sra2/releases/tag/v14.3.3",
       "description": "Shadowrun Anarchy 2 - v14.3.3 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 Full Changelog: v14.3.2...v14.3.3",
       "publishedAt": "2026-09-02T17:57:00.000Z",
       "categories": [],
@@ -1764,13 +1766,15 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageLookupStatus": "found"
     },
     {
       "title": "Shadowrun Anarchy 2 v14.3.2",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.3.2",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.3.2",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/e966b2abdf363a4094e8e7025f61a0bace9a59cf199c8d3189937b8e5c668b61/VincentVk9373/sra2/releases/tag/v14.3.2",
       "description": "Shadowrun Anarchy 2 - v14.3.2 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed fix: run migrations sequentially and stamp the version after they finish by @badaz in #139 Full Changelog: v14.3.1...v14.3.2",
       "publishedAt": "2026-09-01T18:41:28.000Z",
       "categories": [],
@@ -1787,13 +1791,15 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageLookupStatus": "found"
     },
     {
       "title": "Shadowrun Anarchy 2 v14.3.1",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.3.1",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.3.1",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/e5864f4b686026412a17ba789ed03406f7d9a138df1ab60a10d08f8cfdb4d1e9/VincentVk9373/sra2/releases/tag/v14.3.1",
       "description": "Shadowrun Anarchy 2 - v14.3.1 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed fix(packs): name the FR Ork metatype \"Ork\" so the NPC generator finds it by @badaz in #136 fix(ui): keep section tabs usable on read-only sheets by @badaz in #137 fix(style): apply theme variables without requiring a core theme class by @badaz in #138 New Contributors @badaz made their first contribution in #136 Full Changelog: v14.3.0...v14.3.1",
       "publishedAt": "2026-09-01T15:59:57.000Z",
       "categories": [],
@@ -1810,7 +1816,9 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageLookupStatus": "found"
     },
     {
       "title": "5.3.27 Release",
@@ -2421,7 +2429,7 @@
       "title": "v14.2.8 — Settings groupés sous leurs sections + fix layout chat",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.8",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.2.8",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/1dc0ec46a2639e35304a4a119e39dd472b3bb956704bb234e995edf45ccf40a4/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.8",
       "description": "v14.2.8 — Settings groupés sous leurs sections + fix layout chat 🔧 Settings : regroupement sous les sections Foundry trie les settings par ordre alphabétique des clés — les settings étaient dispersés, pas sous leurs sections. Solution : le hook renderSettingsConfig réordonne maintenant le DOM en déplaçant chaque setting après son séparateur de section. Les settings sont physiquement groupés sous leur titre. 🔧 Chat : layout cassé sur les autres onglets Le CSS #chat { display: flex } s'appliquait globalement et cassait le layout quand on était sur un autre onglet (ex: Actors avec le chat visible en dessous). Solution : supprimé le display:flex sur #chat. Le déplacement des contrôles se fait uniquement par JS DOM move (inchangé), sans toucher au layout du parent. Architecture settings-org.js findExact() — match par label exact pour les sections findByText() / findAllByText() — match par texte pour les settings KEY_LABEL map — chaque clé a son texte français unique pour le match anchor.after(el) — déplace chaque setting sous sa section dans le DOM Bouton collapse dans CACHER avec protection anti-duplication",
       "publishedAt": "2026-07-30T20:42:33.000Z",
       "categories": [],
@@ -2438,13 +2446,15 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageLookupStatus": "found"
     },
     {
       "title": "v14.2.7 — Sélecteurs par label (compat v14 garantie)",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.7",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.2.7",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/a4ccaa7600d3c7f0449e4c8003894a76219814a5afadadf97da4e1a6d33c2c7c/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.7",
       "description": "v14.2.7 — Sélecteurs par label (compat v14 garantie) 🔧 Fix : bouton CACHER ne s'affichait pas La cause : Foundry v14 a changé le format HTML du formulaire de settings. Les data attributes (data-setting-id, data-key) ne sont pas fiables d'une version à l'autre. Solution : Ne plus utiliser de data attributes. Chercher les sections et les toggles par leur texte de label exact ($('.form-group').filter(lbl.text() === '💰 ÉCONOMIE')). Ça marche dans toutes les versions de Foundry, même si le HTML change — tant que le label est visible, le sélecteur fonctionne. Changements findGroupByLabel(html, labelText) — match exact du texte findGroupByPartialLabel(html, partialText) — match partiel (pour les toggles CACHER) Plus de warning si section non trouvée (utile pour debug) Création d'un .form-fields si absent (fallback DOM) Protection anti-duplication du bouton",
       "publishedAt": "2026-07-30T20:39:20.000Z",
       "categories": [],
@@ -2461,7 +2471,9 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageLookupStatus": "found"
     },
     {
       "title": "v14.2.6 — Multi-sélecteurs settings + robustesse",
@@ -2722,7 +2734,9 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageLookupStatus": "not-found"
     },
     {
       "title": "L5R4 2.5.15",
@@ -2744,7 +2758,9 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageLookupStatus": "not-found"
     },
     {
       "title": "L5R4 2.5.14",
@@ -5208,7 +5224,12 @@
         }
       ],
       "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11569.jpg",
-      "imageSource": "feed"
+      "imageSource": "feed",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T11:17:27.491Z"
+      }
     },
     {
       "title": "André Meister",
@@ -5331,7 +5352,12 @@
         }
       ],
       "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/IMG_20261130_105339.jpg",
-      "imageSource": "feed"
+      "imageSource": "feed",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T11:17:27.491Z"
+      }
     },
     {
       "title": "Fondu au Noir vous escorte en Al-Namrod",
@@ -5835,7 +5861,12 @@
         }
       ],
       "imageUrl": "https://i3.ytimg.com/vi/r47PytsI_S0/hqdefault.jpg",
-      "imageSource": "feed"
+      "imageSource": "feed",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T11:17:27.491Z"
+      }
     },
     {
       "title": "Marielle Sarran",
@@ -6644,7 +6675,12 @@
       ],
       "imageLookupAt": "2026-12-28T09:41:15.283Z",
       "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
-      "imageSource": "article"
+      "imageSource": "article",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T11:17:27.491Z"
+      }
     },
     {
       "title": "Podcast \"Bonus\" N°29 : A quels jeux de société a-t-on joué cet été ?",
@@ -7530,7 +7566,11 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageLookupStatus": "found",
+      "imageSource": "article"
     },
     {
       "title": "4.3.2",
@@ -7551,7 +7591,11 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageLookupStatus": "found",
+      "imageSource": "article"
     },
     {
       "title": "4.3.1",
@@ -7572,7 +7616,11 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageLookupStatus": "found",
+      "imageSource": "article"
     },
     {
       "title": "4.3.0",
@@ -7593,7 +7641,11 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:17:27.491Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageLookupStatus": "found",
+      "imageSource": "article"
     },
     {
       "title": "4.2.0",
@@ -8900,7 +8952,7 @@
   ],
   "summary": {
     "checked": 16,
-    "newArticles": 1,
+    "newArticles": 0,
     "stored": 354,
     "active": 16,
     "errors": 0
