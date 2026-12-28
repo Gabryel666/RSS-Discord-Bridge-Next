@@ -5,6 +5,7 @@ import {isIP} from 'node:net';
 import ipaddr from 'ipaddr.js';
 import Parser from 'rss-parser';
 import {isOwnReleaseFeed,fetchOwnReleases} from './github-releases.mjs';
+import '../docs/feed-url.js';
 
 const MAX_BYTES = 3 * 1024 * 1024;
 const parser = new Parser({
@@ -41,8 +42,22 @@ function request(u,ip,headers,{probe=false,binary=false}={}){
     req.on('error',reject); req.on('close',()=>clearTimeout(timer));
   });
 }
+export async function resolveFeedUrl(raw){
+ const normalized=globalThis.RDBFeedUrl.normalize(raw);
+ if(!normalized.resolve)return normalized.url;
+ let u=checkUrl(normalized.url);
+ for(let n=0;n<4;n++){
+  if(u.protocol!=='https:'||!['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname))throw Error('Résolution YouTube impossible : utilisez le lien /channel/UC…');
+  const r=await request(u,await resolvePublic(u),{Accept:'text/html, application/xhtml+xml'});
+  if([301,302,303,307,308].includes(r.status)&&r.headers.location){u=checkUrl(new URL(r.headers.location,u).href);continue;}
+  if(r.status===200){const feed=globalThis.RDBFeedUrl.youtubeFeedFromHtml(r.body);if(feed)return feed;}
+  break;
+ }
+ throw Error('Résolution YouTube impossible : utilisez le lien /channel/UC…');
+}
 export async function fetchFeed(raw,conditional={}){
-  if(process.env.RSS_RELEASES_TOKEN&&isOwnReleaseFeed(raw,process.env.GITHUB_REPOSITORY))return fetchOwnReleases(raw,conditional);
+  raw=await resolveFeedUrl(raw);
+  if(process.env.RSS_RELEASES_TOKEN&&isOwnReleaseFeed(raw,process.env.GITHUB_REPOSITORY))return {...await fetchOwnReleases(raw,conditional),resolvedUrl:raw};
   let u=checkUrl(raw);let headers={};
   if(conditional.etag)headers['If-None-Match']=conditional.etag;
   if(conditional.lastModified)headers['If-Modified-Since']=conditional.lastModified;
@@ -55,10 +70,10 @@ export async function fetchFeed(raw,conditional={}){
       if(next.origin!==u.origin)headers={};
       u=next;continue;
     }
-    if(r.status===304)return {notModified:true,etag:r.headers.etag||conditional.etag,lastModified:r.headers['last-modified']||conditional.lastModified};
+    if(r.status===304)return {resolvedUrl:raw,notModified:true,etag:r.headers.etag||conditional.etag,lastModified:r.headers['last-modified']||conditional.lastModified};
     if(r.status!==200)throw Error('HTTP '+r.status);
     const feed=await parseFeed(r.body,u.href);
-    return {...feed,etag:r.headers.etag,lastModified:r.headers['last-modified']};
+    return {...feed,resolvedUrl:raw,etag:r.headers.etag,lastModified:r.headers['last-modified']};
   }
   throw Error('Trop de redirections.');
 }
@@ -92,7 +107,7 @@ export function chooseImage(values,base){
     try{
       const u=new URL(value.replace(/&amp;/gi,'&'),base), host=u.hostname.replace(/^\[|\]$/g,'').toLowerCase();
       if(u.protocol!=='https:'||u.username||u.password||u.port||host==='localhost'||/\.(?:localhost|local|internal|test)$/.test(host)||!host.includes('.')||isIP(host)&&!publicAddress(host))continue;
-      if(host==='avatars.githubusercontent.com'||/(?:\b(?:pixel|spacer|tracking|avatar|favicon|logo)\b)/i.test(u.pathname))continue;
+      if(host==='avatars.githubusercontent.com'||/(?:\b(?:pixel|spacer|tracking|avatar|favicon|logo)\b)/i.test(u.pathname)||/^(?:logo|favicon|avatar|spacer|tracking|pixel)/i.test(u.pathname.split('/').at(-1)))continue;
       if(u.href.length<=2048)return u.href;
     }catch{}
   }
@@ -131,6 +146,29 @@ export function isImageBytes(bytes){
   ['GIF87a','GIF89a'].includes(b.subarray(0,6).toString('ascii'))||b.subarray(0,4).toString('ascii')==='RIFF'&&b.subarray(8,12).toString('ascii')==='WEBP'||
   b.subarray(4,8).toString('ascii')==='ftyp'&&['avif','avis'].includes(b.subarray(8,12).toString('ascii')));
 }
+// Read dimensions from actual bytes, never from untrusted URL names.
+export function imageDimensions(bytes){
+ const b=Buffer.from(bytes||[]);
+ if(!isImageBytes(b))return null;
+ const dims=(width,height)=>width>0&&height>0&&width<=30000&&height<=30000?{width,height}:null;
+ if(b[0]===137&&b.length>=24)return dims(b.readUInt32BE(16),b.readUInt32BE(20));
+ if(b.subarray(0,3).toString()==='GIF')return dims(b.readUInt16LE(6),b.readUInt16LE(8));
+ if(b[0]===255){
+  for(let p=2;p+8<b.length;){
+   if(b[p++]!==255)return null;while(b[p]===255)p++;const marker=b[p++];
+   if(marker===216||marker===217||marker===1||(marker>=208&&marker<=215))continue;
+   if(p+2>b.length)return null;const length=b.readUInt16BE(p);if(length<2||p+length>b.length)return null;
+   if([192,193,194,195,197,198,199,201,202,203,205,206,207].includes(marker)&&length>=7)return dims(b.readUInt16BE(p+5),b.readUInt16BE(p+3));
+   p+=length;
+  }
+ }
+ if(b.length>=30&&b.subarray(0,4).toString()==='RIFF'&&b.subarray(8,12).toString()==='WEBP'){
+  if(b.subarray(12,16).toString()==='VP8X')return dims(1+b.readUIntLE(24,3),1+b.readUIntLE(27,3));
+  if(b.subarray(12,16).toString()==='VP8L')return dims(1+((b[21]|b[22]<<8)&0x3fff),1+((b[22]>>6|b[23]<<2|b[24]<<10)&0x3fff));
+  if(b.subarray(12,16).toString()==='VP8 '&&b[23]===157&&b[24]===1&&b[25]===42)return dims(b.readUInt16LE(26)&0x3fff,b.readUInt16LE(28)&0x3fff);
+ }
+ return null;
+}
 // Same public-address pinning and size bound as feed downloads.
 export async function downloadImage(raw){
  let u=checkUrl(raw);if(u.protocol!=='https:')return null;
@@ -139,7 +177,7 @@ export async function downloadImage(raw){
   if([301,302,303,307,308].includes(r.status)&&r.headers.location){u=checkUrl(new URL(r.headers.location,u).href);if(u.protocol!=='https:')return null;continue;}
   const b=r.bytes;if(r.status!==200||!isImageBytes(b))return null;
   const ext=b[0]===255?'jpg':b[0]===137?'png':b.subarray(0,3).toString()==='GIF'?'gif':b.subarray(0,4).toString()==='RIFF'?'webp':'avif';
-  return {bytes:b,type:'image/'+(ext==='jpg'?'jpeg':ext),filename:'article.'+ext};
+  return {bytes:b,type:'image/'+(ext==='jpg'?'jpeg':ext),filename:'article.'+ext,dimensions:imageDimensions(b)};
  }
  return null;
 }

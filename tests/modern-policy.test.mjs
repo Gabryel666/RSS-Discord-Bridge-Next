@@ -49,3 +49,28 @@ test('modern card title links to the article independently of the read button',(
  const invalid=formatDiscord({...a,link:'javascript:alert(1)'},{format:'components',linkTitle:true}).components[0].components;
  assert.ok(!JSON.stringify(invalid).includes('javascript:'));
 });
+
+test('French article dates use DD/MM/YYYY in variables and both Discord formats',()=>{
+ const a={title:'Actualités',sourceName:'Le Grog',publishedAt:'2026-02-03T10:00:00Z',link:'https://example.org/a'};
+ const style={headerText:'Publication du {{date}}',footerText:'Archive {{date}}',showDate:true,showSource:false};
+ const modern=formatDiscord(a,{...style,format:'components'}).components[0].components;
+ assert.ok(modern.some(c=>c.content==='**Publication du 03/02/2026**'));
+ assert.ok(modern.some(c=>c.content?.includes('Archive 03/02/2026 · 03/02/2026')));
+ const classic=formatDiscord(a,style);
+ assert.equal(classic.content,'Publication du 03/02/2026');
+ assert.equal(classic.embeds[0].footer.text,'Archive 03/02/2026 · 03/02/2026');
+ assert.equal(classic.embeds[0].timestamp,undefined);
+ const hidden=formatDiscord(a,{format:'components',showDate:false,showSource:false});
+ assert.ok(!JSON.stringify(hidden).includes('03/02/2026'));
+ const invalid=formatDiscord({...a,publishedAt:'invalid'},style);
+ assert.ok(!JSON.stringify(invalid).includes('Invalid Date'));
+});
+
+test('optional media link uses the article URL, never the asset URL; YouTube label is explicit',()=>{
+ const a={title:'Video',link:'https://www.youtube.com/watch?v=abcdefghijk',imageUrl:'https://example.org/frame.jpg'};
+ const p=formatDiscord(a,{format:'components',showMediaLink:true,imageLayout:'wide'});
+ assert.ok(p.components[0].components.some(c=>c.type===10&&c.content.includes('[Voir la vidéo ↗](https://www.youtube.com/watch?v=abcdefghijk)')));
+ const classic=formatDiscord(a,{format:'embed',showMediaLink:true});
+ assert.equal(classic.components[0].components[0].url,a.link);
+ const disabled=formatDiscord(a,{format:'components',showMediaLink:false});assert.ok(!JSON.stringify(disabled).includes('Voir la vidéo'));
+});

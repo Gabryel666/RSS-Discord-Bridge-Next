@@ -31,3 +31,18 @@ test('respect disabled image and direct URL preference',async()=>{
   const r=await sendArticle({url,article:a,style,imageLoader:async()=>assert.fail('download disabled'),send:async(_,o)=>{assert.equal(typeof o.body,'string');return {ok:true,status:200}}});assert.ok(r.response.ok);
  }
 });
+
+test('small RSS thumbnail is replaced by a larger page image without distorting it',async()=>{
+ const a={...article(),imageUrl:'https://example.org/thumb.jpg'};
+ const r=await sendArticle({url,article:a,style:{format:'components',imageLayout:'adaptive'},imageLookup:async()=> 'https://example.org/cover.jpg',imageLoader:async u=>({...file,dimensions:u.endsWith('thumb.jpg')?{width:150,height:150}:{width:600,height:900}}),send:async(_,opts)=>{
+  const p=JSON.parse(opts.body.get('payload_json'));const section=p.components[0].components.find(c=>c.type===9);
+  assert.equal(section.accessory.media.url,'attachment://article.png');return {ok:true,status:200};
+ }});
+ assert.equal(r.imageDelivery,'attached');assert.equal(a.imageUrl,'https://example.org/cover.jpg');assert.equal(a.imageWidth,600);assert.equal(a.imageHeight,900);
+});
+test('adaptive layout preserves wide landscape images and never replaces an existing high-resolution image',async()=>{
+ const a={...article(),imageUrl:'https://example.org/hero.png'};
+ await sendArticle({url,article:a,style:{format:'components',imageLayout:'adaptive'},imageLookup:async()=>assert.fail('large image does not need page lookup'),imageLoader:async()=>({...file,dimensions:{width:1200,height:630}}),send:async(_,opts)=>{
+  const p=JSON.parse(opts.body.get('payload_json'));assert.ok(p.components[0].components.some(c=>c.type===12));return {ok:true,status:200};
+ }});
+});

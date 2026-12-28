@@ -1,3 +1,12 @@
+## 0.6.3 — Flux intelligents et illustrations améliorées
+
+- Conversion automatique des dépôts GitHub et GitLab en flux de releases, et des chaînes YouTube en flux de vidéos.
+- Récupération des images de tous les articles déjà collectés, par flux ou globalement, sans aucun renvoi sur Discord.
+- Recherche des illustrations originales lorsque le flux ne fournit qu’une petite vignette ; disposition adaptative pour les images carrées ou verticales.
+- Liens d’article sur les illustrations dans l’application et option de lien de lecture sous le média dans Discord.
+- Dates au format JJ/MM/AAAA ; indication claire des collections sans flux.
+- Tests réels sur le Grog, Korben, YouTube, GitHub et GitLab.
+
 ## 0.6.2 — Titre cliquable des cartes Discord V2
 
 - L’option « Titre cliquable vers l’article » ouvre directement l’article, avec ou sans bouton de lecture.
