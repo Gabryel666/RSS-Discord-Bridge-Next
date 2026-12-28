@@ -341,6 +341,18 @@
       "enabled": true,
       "firstSync": "future",
       "enrichImages": true
+    },
+    {
+      "id": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "name": "Korben",
+      "url": "https://korben.info/categories/intelligence-artificielle/feed",
+      "collectionIds": [
+        "7628a863-5464-4c12-a06d-04675d88d486"
+      ],
+      "intervalMinutes": 720,
+      "enabled": true,
+      "firstSync": "future",
+      "enrichImages": true
     }
   ],
   "destinations": [
