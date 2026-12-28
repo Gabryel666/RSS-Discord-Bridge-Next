@@ -273,6 +273,12 @@
       "name": "🔹𝖮𝗎𝗍𝗂𝗅𝗌",
       "secretName": "DISCORD_WEBHOOK_A98498D217D34FC98BF74BDB848A1BA6",
       "enabled": true
+    },
+    {
+      "id": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+      "name": "🔹𝖠𝖨",
+      "secretName": "DISCORD_WEBHOOK_5B7842D7C91A408C93CF6C3841DF0509",
+      "enabled": true
     }
   ],
   "rules": [
