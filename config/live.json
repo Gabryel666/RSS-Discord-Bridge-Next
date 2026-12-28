@@ -130,7 +130,7 @@
         "descriptionLimit": 1200,
         "linkTitle": true,
         "showCategories": false,
-        "headerText": "Jeux Gratuits - {{date}}",
+        "headerText": "",
         "webhookName": "",
         "webhookAvatar": "",
         "authorIcon": "",
@@ -388,7 +388,7 @@
       "match": "any"
     },
     {
-      "id": "ccaf5e25-7809-4907-8360-f1ffb61b8b1d",
+      "id": "5e9796da-4c01-4e33-a5ae-98ffa4474af4",
       "name": "Jeux gratuits → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
       "sourceIds": [],
       "collectionIds": [
