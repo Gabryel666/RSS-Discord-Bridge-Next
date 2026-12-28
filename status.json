@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T11:20:13.642Z",
+  "updatedAt": "2026-12-28T11:25:47.058Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -34,9 +34,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -93,9 +93,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -127,9 +127,9 @@
     "csb": {
       "name": "Custom System Builder",
       "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"f43b473b7cfe544f0461514bac6fb515\"",
       "lastModified": null,
@@ -241,16 +241,16 @@
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.2",
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.1"
       ],
-      "imageCount": 41,
-      "lastImageLookup": "2026-12-28T11:20:13.642Z"
+      "imageCount": 45,
+      "lastImageLookup": "2026-12-28T11:25:47.058Z"
     },
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -276,10 +276,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -300,10 +300,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -330,10 +330,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -355,10 +355,10 @@
     "fvt-systeme-vampire-5ed": {
       "name": "Système Vampire 5ed",
       "url": "https://github.com/WoD5E-Developers/wod5e/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"0ed70f890612f940e656283ecbfa19dc\"",
       "lastModified": null,
@@ -385,10 +385,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -479,15 +479,15 @@
         "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.7.7"
       ],
       "imageCount": 0,
-      "lastImageLookup": "2026-12-28T11:20:13.642Z"
+      "lastImageLookup": "2026-12-28T11:25:47.058Z"
     },
     "fvt-systeme-shadowrun-6": {
       "name": "Système Shadowrun 6",
       "url": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"e5700f4b8c1d4013dc69745ba5611d43\"",
       "lastModified": null,
@@ -514,10 +514,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -544,10 +544,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -574,10 +574,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -604,10 +604,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -638,28 +638,58 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T11:20:13.642Z",
+      "lastCheck": "2026-12-28T11:25:47.058Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T11:20:13.642Z",
+      "lastSuccess": "2026-12-28T11:25:47.058Z",
       "error": null,
-      "etag": "W/\"987adab2b82f0d41ed7b0ff3703eabce3050706cdeb6e1ad80c65efe8baf42b5\"",
+      "etag": "W/\"a3648b428d810b5688b923cf6f89c3033456d890279a6c8246be2a424590c666\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
-      "itemCount": 3,
-      "lastArticleAt": "2026-12-28T10:52:46.000Z",
+      "itemCount": 4,
+      "lastArticleAt": "2026-12-28T11:23:16.000Z",
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "feedKeys": [
+        "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.1",
         "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.0",
         "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.5.1",
         "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.5.0"
       ],
-      "imageCount": 3,
-      "lastImageLookup": "2026-12-28T10:45:52.958Z"
+      "imageCount": 4,
+      "lastImageLookup": "2026-12-28T11:25:47.058Z"
     }
   },
   "articles": [
+    {
+      "title": "RSS Discord Bridge Next v0.6.1",
+      "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.1",
+      "guid": "github-release:500760740",
+      "imageUrl": "https://opengraph.githubassets.com/090ca246ceeff54b5ef807dc798cbd8c47e20b94d97e628fce1c38f8a1c03e7b/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.1",
+      "description": "Nouvelle version de RSS-Discord-Bridge-Next : v0.6.1.",
+      "publishedAt": "2026-12-28T11:23:16.000Z",
+      "categories": [
+        "version"
+      ],
+      "imageLookupAt": "2026-12-28T11:25:47.058Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.1",
+      "sourceId": "rss-discord-bridge-next-releases",
+      "sourceName": "RSS Discord Bridge Next : nouvelles versions",
+      "observedAt": "2026-12-28T11:25:47.058Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "9fda910b-cbcc-472d-a881-0671aa71dba5",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ]
+    },
     {
       "title": "RSS Discord Bridge Next v0.6.0",
       "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.0",
@@ -2888,7 +2918,9 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:25:47.058Z",
+      "imageLookupStatus": "not-found"
     },
     {
       "title": "L5R4 2.5.9",
@@ -2910,7 +2942,9 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:25:47.058Z",
+      "imageLookupStatus": "not-found"
     },
     {
       "title": "L5R4 2.5.8",
@@ -2932,7 +2966,9 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:25:47.058Z",
+      "imageLookupStatus": "not-found"
     },
     {
       "title": "L5R4 2.5.7",
@@ -2954,7 +2990,9 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:25:47.058Z",
+      "imageLookupStatus": "not-found"
     },
     {
       "title": "L5R4 2.5.6",
@@ -5298,7 +5336,12 @@
         }
       ],
       "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11571.jpg",
-      "imageSource": "feed"
+      "imageSource": "feed",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T11:25:47.058Z"
+      }
     },
     {
       "title": "Participafix du samedi 19 décembre 2026",
@@ -5477,7 +5520,12 @@
         }
       ],
       "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/star-trek-especes.jpg",
-      "imageSource": "feed"
+      "imageSource": "feed",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T11:25:47.058Z"
+      }
     },
     {
       "title": "Giovanni Calore",
@@ -5978,7 +6026,12 @@
         }
       ],
       "imageUrl": "https://i4.ytimg.com/vi/7f-78SqebqM/hqdefault.jpg",
-      "imageSource": "feed"
+      "imageSource": "feed",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T11:25:47.058Z"
+      }
     },
     {
       "title": "Hebdo du 7 décembre 2026",
@@ -6891,7 +6944,12 @@
       ],
       "imageLookupAt": "2026-12-28T09:43:17.746Z",
       "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
-      "imageSource": "article"
+      "imageSource": "article",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T11:25:47.058Z"
+      }
     },
     {
       "title": "6.0.0",
@@ -7789,7 +7847,11 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:25:47.058Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageLookupStatus": "found",
+      "imageSource": "article"
     },
     {
       "title": "4.0.0",
@@ -7810,7 +7872,11 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:25:47.058Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageLookupStatus": "found",
+      "imageSource": "article"
     },
     {
       "title": "3.2.5",
@@ -7831,7 +7897,11 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:25:47.058Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageLookupStatus": "found",
+      "imageSource": "article"
     },
     {
       "title": "3.2.4",
@@ -7852,7 +7922,11 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T11:25:47.058Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageLookupStatus": "found",
+      "imageSource": "article"
     },
     {
       "title": "3.2.3",
@@ -9012,8 +9086,8 @@
   ],
   "summary": {
     "checked": 16,
-    "newArticles": 0,
-    "stored": 354,
+    "newArticles": 1,
+    "stored": 355,
     "active": 16,
     "errors": 0
   }

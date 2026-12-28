@@ -88,6 +88,41 @@
       "attempts": 1,
       "reason": "Message accepté par Discord.",
       "updatedAt": "2026-12-28T11:05:23.286Z"
+    },
+    "21970b7f083225e7d4bae7400da4c30eb5b97884a61b85f5cf50b470d40e045a": {
+      "destinationId": "news",
+      "articleKey": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.1",
+      "article": {
+        "title": "RSS Discord Bridge Next v0.6.1",
+        "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.1",
+        "guid": "github-release:500760740",
+        "imageUrl": "https://opengraph.githubassets.com/090ca246ceeff54b5ef807dc798cbd8c47e20b94d97e628fce1c38f8a1c03e7b/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.1",
+        "description": "Nouvelle version de RSS-Discord-Bridge-Next : v0.6.1.",
+        "publishedAt": "2026-12-28T11:23:16.000Z",
+        "categories": [
+          "version"
+        ],
+        "imageLookupAt": "2026-12-28T11:25:47.058Z",
+        "imageLookupStatus": "found",
+        "imageSource": "article",
+        "key": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.1",
+        "sourceId": "rss-discord-bridge-next-releases",
+        "sourceName": "RSS Discord Bridge Next : nouvelles versions",
+        "observedAt": "2026-12-28T11:25:47.058Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "9fda910b-cbcc-472d-a881-0671aa71dba5",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
     }
   }
 }
