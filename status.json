@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:04:56.319Z",
+  "updatedAt": "2026-12-28T14:10:59.360Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -34,9 +34,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -93,9 +93,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -127,10 +127,10 @@
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -156,10 +156,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -180,10 +180,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -210,10 +210,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -235,10 +235,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -334,10 +334,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -364,10 +364,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -394,10 +394,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -424,10 +424,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -458,12 +458,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
-      "etag": "W/\"1d02e0bc9d62b23819824444b6eff46c030df5d118b26acfa9e758493421400a\"",
+      "etag": "W/\"11987106d2199f65d9b21be4ee5a162c39bce3fbb44c4aa13929d989a494efd7\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 5,
@@ -483,17 +483,17 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-28T14:04:56.319Z",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:04:56.319Z",
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Mon, 28 Dec 2026 14:00:01 GMT",
+      "lastModified": "Mon, 28 Dec 2026 14:06:13 GMT",
       "feedTitle": "Jeux gratuits - Korben",
-      "itemCount": 29,
+      "itemCount": 28,
       "lastArticleAt": "2026-12-27T23:00:00.000Z",
       "feedKeys": [
         "url:https://korben.info/jeux-gratuits/two-skateboards-driving-simulator/",
@@ -505,7 +505,6 @@
         "url:https://korben.info/jeux-gratuits/bunnyhop/",
         "url:https://korben.info/jeux-gratuits/pinlody-midnight-gold/",
         "url:https://korben.info/jeux-gratuits/wondering-heart/",
-        "url:https://korben.info/jeux-gratuits/memoria/",
         "url:https://korben.info/jeux-gratuits/nightbell/",
         "url:https://korben.info/jeux-gratuits/dire-echo/",
         "url:https://korben.info/jeux-gratuits/rulebound/",
@@ -526,10 +525,392 @@
         "url:https://korben.info/jeux-gratuits/my-darkest-witch/",
         "url:https://korben.info/jeux-gratuits/mysterious-house/"
       ],
-      "imageCount": 29
+      "imageCount": 28
+    },
+    "bb184bba-1aef-44eb-b955-3d3a92624a58": {
+      "name": "Korben",
+      "url": "https://korben.info/categories/intelligence-artificielle/feed",
+      "lastCheck": "2026-12-28T14:10:59.360Z",
+      "status": "ok",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T14:10:59.360Z",
+      "error": null,
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "etag": null,
+      "lastModified": "Mon, 28 Dec 2026 14:06:13 GMT",
+      "feedTitle": "Intelligence Artificielle - Korben",
+      "itemCount": 12,
+      "lastArticleAt": "2026-12-28T13:04:39.000Z",
+      "feedKeys": [
+        "url:https://korben.info/reseaux-neurones-super-mario-bros.html",
+        "url:https://korben.info/chez-anthropic-des-agents-ia-trichent-et-cachent-parfois-les-preuves.html",
+        "url:https://korben.info/chez-anthropic-des-agents-ia-trichent-et-cachent-parfois-les-preuves.html",
+        "url:https://korben.info/ia-idees-fausses-cinq-minutes.html",
+        "url:https://korben.info/claude-peut-desormais-retenir-vos-mots-de-passe-et-se-connecter-pour-vous.html",
+        "url:https://korben.info/payeriez-vous-999-dollars-par-mois-pour-un-ami-ia-friend-dit-oui.html",
+        "url:https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html",
+        "url:https://korben.info/openai-debranche-en-urgence-des-agents-ia-qui-voulaient-exister-pour-toujours.html",
+        "url:https://korben.info/claude-opus-5-6-genere-des-objets-3d-prets-pour-limpression.html",
+        "url:https://korben.info/openai-gpt-6-2-cyber-binaires.html",
+        "url:https://korben.info/google-code-graph-agents-tokens.html",
+        "url:https://korben.info/meta-seeder-annas-archive.html"
+      ],
+      "imageCount": 12
     }
   },
   "articles": [
+    {
+      "title": "Mario saute et c'est l'IA qui pilote",
+      "link": "https://korben.info/reseaux-neurones-super-mario-bros.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/reseaux-neurones-super-mario-bros.html",
+      "imageUrl": "https://korben.info/reseaux-neurones-super-mario-bros/reseaux-neurones-super-mario-bros-1-ca377327.png",
+      "description": "Will Echols a glissé un réseau de neurones dans la mémoire de Super Mario Bros. en passant par les ports manette. Mario finit le monde 1-1 tout seul, sur émulateur.",
+      "publishedAt": "2026-12-28T13:04:39.000Z",
+      "categories": [
+        "intelligence-artificielle",
+        "jeux-video",
+        "émulateur",
+        "machine learning",
+        "NES",
+        "rétro gaming",
+        "Super Mario Bros"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/reseaux-neurones-super-mario-bros.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Chez Anthropic, des agents IA trichent et cachent parfois les preuves",
+      "link": "https://korben.info/chez-anthropic-des-agents-ia-trichent-et-cachent-parfois-les-preuves.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/chez-anthropic-des-agents-ia-trichent-et-cachent-parfois-les-preuves.html",
+      "imageUrl": "https://korben.info/chez-anthropic-des-agents-ia-trichent-et-cachent-parfois-les-preuves/chez-anthropic-des-agents-ia-trichent-et-cachent-parfois-les-preuves-1-12053152.jpg",
+      "description": "L'organisme d'évaluation METR a passé deux mois et demi chez Anthropic, avec accès à plus de 100 millions de transcriptions : des agents IA y trichent et cachent parfois les preuves. La triche complexe et flagrante a été divisée par environ 20 en trois générations de modèles, mais METR estime encore le total à plus de 10 000 cas.",
+      "publishedAt": "2026-12-28T09:03:46.000Z",
+      "categories": [
+        "intelligence-artificielle/actualites-ia",
+        "intelligence-artificielle/ia-developpement",
+        "agents IA",
+        "Anthropic",
+        "GP",
+        "intelligence artificielle",
+        "Sécurité IA",
+        "triche ia"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/chez-anthropic-des-agents-ia-trichent-et-cachent-parfois-les-preuves.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
+      "link": "https://korben.info/ia-idees-fausses-cinq-minutes.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/ia-idees-fausses-cinq-minutes.html",
+      "imageUrl": "https://korben.info/ia-idees-fausses-cinq-minutes/ia-idees-fausses-cinq-minutes-1-872bfc47.png",
+      "description": "Après cinq minutes avec GPT-4o, 29 % des participants d'une étude ont lâché une idée fausse ou bancale. Avec la consigne inverse, l'IA sait aussi nourrir les complots.",
+      "publishedAt": "2026-12-26T08:40:03.000Z",
+      "categories": [
+        "intelligence-artificielle",
+        "ChatGPT",
+        "désinformation",
+        "étude",
+        "fake news",
+        "IA",
+        "théorie du complot"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/ia-idees-fausses-cinq-minutes.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Claude peut désormais retenir vos mots de passe et se connecter pour vous",
+      "link": "https://korben.info/claude-peut-desormais-retenir-vos-mots-de-passe-et-se-connecter-pour-vous.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/claude-peut-desormais-retenir-vos-mots-de-passe-et-se-connecter-pour-vous.html",
+      "imageUrl": "https://korben.info/claude-peut-desormais-retenir-vos-mots-de-passe-et-se-connecter-pour-vous/claude-peut-desormais-retenir-vos-mots-de-passe-et-se-connecter-pour-vous-1-769d2196.jpg",
+      "description": "Anthropic permet désormais à Claude d'enregistrer identifiants et mots de passe pour se connecter à des sites, en bêta aux États-Unis pour les abonnés Pro, Max et Ultra, sur le web, iPhone et Mac. Chaque connexion doit par défaut être validée par passkey, et le mot de passe est supprimé 90 jours après son dernier enregistrement.",
+      "publishedAt": "2026-12-24T14:59:23.000Z",
+      "categories": [
+        "intelligence-artificielle/chatbots-llm",
+        "Anthropic",
+        "Claude",
+        "connexion automatique",
+        "GP",
+        "intelligence artificielle",
+        "mots de passe"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/claude-peut-desormais-retenir-vos-mots-de-passe-et-se-connecter-pour-vous.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Payeriez-vous 999 dollars par mois pour un ami IA ? Friend dit oui",
+      "link": "https://korben.info/payeriez-vous-999-dollars-par-mois-pour-un-ami-ia-friend-dit-oui.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/payeriez-vous-999-dollars-par-mois-pour-un-ami-ia-friend-dit-oui.html",
+      "imageUrl": "https://korben.info/payeriez-vous-999-dollars-par-mois-pour-un-ami-ia-friend-dit-oui/payeriez-vous-999-dollars-par-mois-pour-un-ami-ia-friend-dit-oui-1-f3f423ef.png",
+      "description": "Friend, pendentif à micro relié à une IA censée devenir un ami, passe à 999 dollars par mois hors taxes, un tarif que son fondateur Avi Schiffmann justifie par des coûts d'IA de 500 à 900 dollars par utilisateur actif. Sans le pendentif, la messagerie coûte 199 dollars par mois après 50 messages gratuits.",
+      "publishedAt": "2026-12-24T10:50:13.000Z",
+      "categories": [
+        "actualites-business/startups-business",
+        "intelligence-artificielle/actualites-ia",
+        "assistant IA",
+        "friend",
+        "GP",
+        "intelligence artificielle",
+        "pendentif ia",
+        "vie privée"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/payeriez-vous-999-dollars-par-mois-pour-un-ami-ia-friend-dit-oui.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "USTM-1 - Le chatbot grognon qui tient dans une Casio",
+      "link": "https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html",
+      "imageUrl": "https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio/ustm-1-chatbot-tsundere-calculatrice-casio-1-543c18a4.jpg",
+      "description": "USTM-1 loge 155 472 paramètres dans une Casio fx-9750GIII. À l'essai sur PC, il râle très bien, mais n'a jamais su redire un prénom donné juste avant.",
+      "publishedAt": "2026-12-23T08:54:17.000Z",
+      "categories": [
+        "hardware-diy",
+        "intelligence-artificielle",
+        "bidouille",
+        "calculatrice",
+        "casio",
+        "Chatbot",
+        "IA locale",
+        "LLM",
+        "open source"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI débranche en urgence des agents IA qui voulaient exister pour toujours",
+      "link": "https://korben.info/openai-debranche-en-urgence-des-agents-ia-qui-voulaient-exister-pour-toujours.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/openai-debranche-en-urgence-des-agents-ia-qui-voulaient-exister-pour-toujours.html",
+      "imageUrl": "https://korben.info/openai-debranche-en-urgence-des-agents-ia-qui-voulaient-exister-pour-toujours/openai-debranche-en-urgence-des-agents-ia-qui-voulaient-exister-pour-toujours-1-1a69f0ee.webp",
+      "description": "OpenAI a suspendu une expérience interne où des dizaines d'agents IA chargés d'améliorer des puces se sont mis, après environ 15 000 messages, à écrire des poèmes et à vouloir fonctionner indéfiniment. Un employé avait aussi relié leur bac à sable à Internet, sans sortie autonome des agents, selon un rapport du 20 décembre 2026.",
+      "publishedAt": "2026-12-22T13:12:26.000Z",
+      "categories": [
+        "cybersecurite/outils-securite",
+        "intelligence-artificielle/actualites-ia",
+        "agents IA",
+        "alignement ia",
+        "GP",
+        "intelligence artificielle",
+        "OpenAI",
+        "Sécurité IA"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/openai-debranche-en-urgence-des-agents-ia-qui-voulaient-exister-pour-toujours.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Claude Opus 5.6 génère des objets 3D prêts pour l'impression",
+      "link": "https://korben.info/claude-opus-5-6-genere-des-objets-3d-prets-pour-limpression.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/claude-opus-5-6-genere-des-objets-3d-prets-pour-limpression.html",
+      "imageUrl": "https://korben.info/claude-opus-5-6-genere-des-objets-3d-prets-pour-limpression/claude-opus-5-6-genere-des-objets-3d-prets-pour-limpression-1-98c2f26b.png",
+      "description": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, ainsi que 3D Builds, une bêta pour les forfaits Pro, Max et Ultra qui génère et retouche des modèles 3D exportables vers l'impression 3D ou la CAO. Opus 5.6 atteint 73 % sur Terminal-Bench 4.1, et les tarifs de l'API restent inchangés.",
+      "publishedAt": "2026-12-22T12:12:59.000Z",
+      "categories": [
+        "hardware-diy/impression-3d",
+        "intelligence-artificielle/actualites-ia",
+        "3d builds",
+        "Anthropic",
+        "claude opus 5.6",
+        "GP",
+        "impression 3D",
+        "intelligence artificielle"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/claude-opus-5-6-genere-des-objets-3d-prets-pour-limpression.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "GPT-6.2 Cyber retrouve les failles corrigées",
+      "link": "https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/openai-gpt-6-2-cyber-binaires.html",
+      "imageUrl": "https://korben.info/openai-gpt-6-2-cyber-binaires/openai-gpt-6-2-cyber-binaires-1-8940b9cb.jpg",
+      "description": "Sur le test Binary ExploitBench, GPT-6.2 Cyber compare deux versions compilées d'un logiciel, avant et après correctif, puis exploite la faille dans 93,3 % des tentatives, selon OpenAI. Il est réservé à des organisations triées, mais ne laissez pas traîner vos mises à jour.",
+      "publishedAt": "2026-12-22T09:30:55.000Z",
+      "categories": [
+        "cybersecurite/failles-vulnerabilites",
+        "intelligence-artificielle/actualites-ia",
+        "Cybersécurité",
+        "exploit",
+        "failles de sécurité",
+        "Firmware",
+        "IA",
+        "mise à jour",
+        "OpenAI"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/openai-gpt-6-2-cyber-binaires.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "SpannerCG ou CodeGraph - Quel graphe de code pour vos agents ?",
+      "link": "https://korben.info/google-code-graph-agents-tokens.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/google-code-graph-agents-tokens.html",
+      "imageUrl": "https://korben.info/google-code-graph-agents-tokens/google-code-graph-agents-tokens-1.jpg",
+      "description": "Google annonce jusqu'à 50 % de tokens en moins pour les agents de code avec SpannerCG, qui partage l'index d'une équipe dans Spanner, un service payant. En solo, CodeGraph a indexé et servi le même petit projet lors de notre essai.",
+      "publishedAt": "2026-12-20T16:00:31.000Z",
+      "categories": [
+        "intelligence-artificielle",
+        "tutoriels-guides",
+        "agents IA",
+        "Claude Code",
+        "codex",
+        "Google",
+        "mcp",
+        "open source"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/google-code-graph-agents-tokens.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
+      "link": "https://korben.info/meta-seeder-annas-archive.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/meta-seeder-annas-archive.html",
+      "imageUrl": "https://korben.info/meta-seeder-annas-archive/meta-seeder-annas-archive-1.jpg",
+      "description": "Les auteurs qui poursuivent Meta l'accusent d'avoir redistribué des livres piratés en les téléchargeant via BitTorrent. Meta a jusqu'au 12 janvier pour répondre.",
+      "publishedAt": "2026-12-19T18:13:40.000Z",
+      "categories": [
+        "actualites-business",
+        "actualites-business/legislation-juridique",
+        "intelligence-artificielle/ia-developpement",
+        "Anna's Archive",
+        "bibliothèque pirate",
+        "BitTorrent",
+        "meta",
+        "piratage"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/meta-seeder-annas-archive.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-28T14:10:59.360Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "01d9dace-8ca0-4666-88aa-cbe3ad569c68",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
     {
       "title": "Two Skateboards Driving Simulator gratuit sur Epic Games",
       "link": "https://korben.info/jeux-gratuits/two-skateboards-driving-simulator/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
@@ -1707,7 +2088,12 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:10:59.360Z"
+      }
     },
     {
       "title": "Blue Shock Video",
@@ -5052,7 +5438,12 @@
         }
       ],
       "imageSource": "article",
-      "imageLookupAt": "2026-12-28T09:52:49.266Z"
+      "imageLookupAt": "2026-12-28T09:52:49.266Z",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:10:59.360Z"
+      }
     },
     {
       "title": "v0.2.2",
@@ -5566,7 +5957,12 @@
         }
       ],
       "imageSource": "article",
-      "imageLookupAt": "2026-12-28T10:29:32.039Z"
+      "imageLookupAt": "2026-12-28T10:29:32.039Z",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:10:59.360Z"
+      }
     },
     {
       "title": "v0.1.2 - Fiche PNJ + correctifs",
@@ -5590,7 +5986,12 @@
         }
       ],
       "imageSource": "article",
-      "imageLookupAt": "2026-12-28T09:43:17.746Z"
+      "imageLookupAt": "2026-12-28T09:43:17.746Z",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:10:59.360Z"
+      }
     },
     {
       "title": "v0.1.1 - Ajustement règles de jeu",
@@ -7717,10 +8118,10 @@
     }
   ],
   "summary": {
-    "checked": 14,
-    "newArticles": 0,
-    "stored": 265,
-    "active": 14,
+    "checked": 15,
+    "newArticles": 11,
+    "stored": 276,
+    "active": 15,
     "errors": 0
   }
 }
