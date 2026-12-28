@@ -2009,8 +2009,10 @@
         {
           "requestId": "71697c7b-4ad4-466f-b9e0-8cd24ede7700",
           "destinationId": "news",
-          "status": "sending",
-          "updatedAt": "2026-12-28T14:29:48.596Z"
+          "status": "sent",
+          "updatedAt": "2026-12-28T14:29:52.501Z",
+          "imageDelivery": "attached",
+          "reason": "Article envoyé manuellement."
         }
       ]
     },
