@@ -486,5 +486,8 @@
       "field": "title",
       "match": "any"
     }
+  ],
+  "blockedArticles": [
+    "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-1ere-ed-limitee-en"
   ]
 }
