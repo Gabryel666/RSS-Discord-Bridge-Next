@@ -356,6 +356,18 @@
       "enabled": true,
       "firstSync": "future",
       "enrichImages": true
+    },
+    {
+      "id": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "name": "Hermes Agent",
+      "url": "https://github.com/nousresearch/hermes-agent/releases.atom",
+      "collectionIds": [
+        "8d8215e3-df8e-485f-a6a9-6c19417846ab"
+      ],
+      "intervalMinutes": 720,
+      "enabled": true,
+      "firstSync": "future",
+      "enrichImages": true
     }
   ],
   "destinations": [
