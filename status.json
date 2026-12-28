@@ -8106,7 +8106,15 @@
         "status": "unavailable",
         "reason": "HTTP 404",
         "checkedAt": "2026-12-28T13:35:28.810Z"
-      }
+      },
+      "manualDeliveries": [
+        {
+          "requestId": "a9067464-3138-4d15-907e-f54b04c31ed1",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T15:34:12.798Z"
+        }
+      ]
     },
     {
       "title": "LiveTwitch n°35 : La Foi dans mes Jeux de Rôle ? Est-ce vraiment de la Foi ?",
