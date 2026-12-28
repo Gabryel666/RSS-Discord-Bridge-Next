@@ -1,0 +1,52 @@
+name: Send one article to Discord
+on:
+  workflow_dispatch:
+    inputs:
+      source_id:
+        required: true
+        type: string
+      article_key:
+        required: true
+        type: string
+      destination_id:
+        required: true
+        type: string
+      request_id:
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: feed-collector
+  cancel-in-progress: false
+jobs:
+  send:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    env:
+      SOURCE_ID: ${{ inputs.source_id }}
+      ARTICLE_KEY: ${{ inputs.article_key }}
+      DEST_ID: ${{ inputs.destination_id }}
+      REQUEST_ID: ${{ inputs.request_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Read current article and validate destination
+        id: prepare
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin refs/heads/runtime:refs/remotes/origin/runtime
+          git worktree add --detach "$RUNNER_TEMP/rdb-runtime" origin/runtime
+          node engine/manual.mjs "$RUNNER_TEMP/rdb-runtime" --prepare
+      - name: Send exactly one article
+        env:
+          SECRET_NAME: ${{ steps.prepare.outputs.secret_name }}
+          WEBHOOK_URL: ${{ secrets[steps.prepare.outputs.secret_name] }}
+        run: node engine/manual.mjs "$RUNNER_TEMP/rdb-runtime"

@@ -1,10 +1,9 @@
-## 0.5.0 — Une veille plus lisible
+## 0.5.1 — L’atelier Discord
 
-- Mise à jour Windows depuis les paramètres : recherche, téléchargement, vérification SHA-256, remplacement et redémarrage de l’exécutable portable.
-- Les futures versions publiées sont disponibles dans GitHub Releases, avec exécutable et somme de contrôle.
-- Diagnostic par flux : dernière vérification, dernier succès, dernier article, nombre d'articles illustrés, erreurs consécutives, relance de collecte.
-- Recherche d’illustrations dans le flux et, si nécessaire, les métadonnées publiques des articles ; budget réseau limité, désactivation par flux.
-- Présentation Discord configurable par collection : grande image, image au-dessus du texte (deux embeds), miniature ou sans image.
-- Filtres de diffusion directement dans chaque salon du flux, avec estimation sur les articles déjà collectés.
+- **Personnaliser l’embed** depuis les collections, avec aperçu sur les articles réellement collectés et moteur de formatage partagé avec les envois Discord.
+- Image en premier (deux embeds), grande illustration sous le texte ou miniature, couleur, préfixe du titre, longueur du résumé, source en auteur ou en pied de page, pied de page personnalisé, catégories, date et lien du titre.
+- **Envoyer sur Discord** depuis chaque publication : sélection d’un salon associé, aperçu, confirmation et résultat dans le journal. Envoi ponctuel même en pause ou si l’article avait déjà été publié ; aucun changement des règles automatiques.
+- Écran de mise à jour plus clair : version installée, dernière release GitHub, date de vérification et état distinct si la release est indisponible.
+- Indication de l’origine des images et signalement des illustrations inaccessibles.
 
-Première installation depuis GitHub Releases ; les versions précédentes ne possèdent pas encore le système de mise à jour. Aucun changement de jeton, de webhook ni de configuration n’est nécessaire.
+Mise à jour depuis la 0.5.0 : Paramètres → Général → Rechercher une mise à jour. Le dossier de l’application doit être accessible en écriture. Configuration et secrets conservés.

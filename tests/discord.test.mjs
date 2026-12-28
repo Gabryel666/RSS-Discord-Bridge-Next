@@ -9,3 +9,8 @@ test('test message posts only to validated URL and does not follow redirects',as
 test('libsodium sealed box encryption roundtrip',async()=>{await sodium.ready;const pair=sodium.crypto_box_keypair();const ciphertext=sodium.crypto_box_seal(hook,pair.publicKey);const plain=sodium.crypto_box_seal_open(ciphertext,pair.publicKey,pair.privateKey);assert.equal(sodium.to_string(plain),hook);assert.notEqual(sodium.to_base64(ciphertext,sodium.base64_variants.ORIGINAL),hook)});
 
 test('image layouts: top separate embed, wide default, thumbnail and hidden',()=>{const a={title:'T',imageUrl:'https://example.org/a.png'};assert.equal(formatDiscord(a,{imageLayout:'top'}).embeds[0].image.url,a.imageUrl);assert.equal(formatDiscord(a,{imageLayout:'top'}).embeds[1].title,'T');assert.equal(formatDiscord(a,{imageLayout:'thumbnail'}).embeds[0].thumbnail.url,a.imageUrl);assert.equal(formatDiscord(a,{showImage:false}).embeds[0].image,undefined)});
+test('shared embed layout supports author, custom footer, categories, limit and non-clickable title',()=>{
+ const a={title:'News',sourceName:'Feed',description:'x'.repeat(500),categories:['JDR'],link:'https://example.org/a'};
+ const p=formatDiscord(a,{sourcePlacement:'author',footerText:'Ma veille',descriptionLimit:200,showCategories:true,linkTitle:false});
+ assert.equal(p.embeds[0].author.name,'Feed');assert.equal(p.embeds[0].footer.text,'Ma veille');assert.equal(p.embeds[0].description.length,200);assert.equal(p.embeds[0].fields[0].value,'JDR');assert.equal(p.embeds[0].url,undefined);
+});

@@ -13,7 +13,7 @@ struct Release { tag_name: String, draft: bool, prerelease: bool, body: Option<S
 #[derive(Deserialize)]
 struct Asset { id: u64, name: String, size: usize, digest: Option<String> }
 #[derive(Serialize)]
-pub struct Update { version: String, notes: String }
+pub struct Update { current: String, latest: Option<String>, status: String, notes: String }
 
 fn auth(request: reqwest::RequestBuilder, token: Option<&str>) -> reqwest::RequestBuilder {
     match token { Some(t) => request.bearer_auth(t), None => request }
@@ -26,27 +26,40 @@ fn valid_digest(digest: &str) -> bool {
 fn eligible(release: &Release, current: &Version) -> bool {
     !release.draft && !release.prerelease && version(&release.tag_name).is_some_and(|v| v > *current)
 }
-async fn find(client: &Client) -> Result<Option<(Release, Asset)>, String> {
+async fn latest_release(client: &Client) -> Result<Option<Release>, String> {
     let token = credential();
     let url = format!("https://api.github.com/repos/{REPO}/releases/latest");
-    let r = auth(client.get(url).header("Accept", "application/vnd.github+json").header("User-Agent","RSS-Discord-Bridge-Next"), token.as_deref())
-        .send().await.map_err(|_| "Impossible de joindre GitHub.")?;
+    let request = || client.get(&url).header("Accept", "application/vnd.github+json").header("User-Agent","RSS-Discord-Bridge-Next");
+    let mut r = auth(request(),token.as_deref()).send().await.map_err(|_| "Impossible de joindre GitHub.")?;
+    if token.is_some() && matches!(r.status().as_u16(),401|403|404) {
+        r=request().send().await.map_err(|_| "Impossible de joindre GitHub.")?;
+    }
     if r.status().as_u16() == 404 { return Ok(None); }
     if !r.status().is_success() { return Err(format!("GitHub : HTTP {}",r.status().as_u16())); }
     if r.content_length().is_some_and(|n| n > 1024*1024) { return Err("Réponse de version trop volumineuse.".into()); }
-    let bytes = r.bytes().await.map_err(|_| "Réponse GitHub interrompue.")?;
-    if bytes.len() > 1024*1024 { return Err("Réponse de version trop volumineuse.".into()); }
-    let mut release: Release = serde_json::from_slice(&bytes).map_err(|_| "Version GitHub invalide.")?;
-    let current = Version::parse(env!("CARGO_PKG_VERSION")).map_err(|_| "Version locale invalide.")?;
-    if !eligible(&release,&current) { return Ok(None); }
-    let index = release.assets.iter().position(|a| a.name == ASSET && a.size > 0 && a.size <= LIMIT && a.digest.as_deref().is_some_and(valid_digest))
-        .ok_or("La nouvelle version ne dispose pas encore d’un exécutable Windows vérifiable.")?;
-    let asset = release.assets.swap_remove(index);
-    Ok(Some((release,asset)))
+    let mut bytes=Vec::new();
+    while let Some(chunk)=r.chunk().await.map_err(|_|"Réponse GitHub interrompue.")? {
+        if bytes.len()+chunk.len()>1024*1024{return Err("Réponse de version trop volumineuse.".into());}
+        bytes.extend_from_slice(&chunk);
+    }
+    serde_json::from_slice(&bytes).map(Some).map_err(|_| "Version GitHub invalide.".into())
+}
+fn asset_index(release: &Release)->Option<usize>{
+    release.assets.iter().position(|a| a.name == ASSET && a.size > 0 && a.size <= LIMIT && a.digest.as_deref().is_some_and(valid_digest))
+}
+async fn find(client: &Client) -> Result<Option<(Release, Asset)>, String> {
+    let Some(mut release)=latest_release(client).await? else{return Ok(None)};
+    let current=Version::parse(env!("CARGO_PKG_VERSION")).map_err(|_|"Version locale invalide.")?;
+    if !eligible(&release,&current){return Ok(None);}
+    let index=asset_index(&release).ok_or("La nouvelle version ne dispose pas encore d’un exécutable Windows vérifiable.")?;
+    let asset=release.assets.swap_remove(index);Ok(Some((release,asset)))
 }
 #[tauri::command]
-pub async fn check_update(client: tauri::State<'_, Client>) -> Result<Option<Update>,String> {
-    Ok(find(&client).await?.map(|(r,_)| Update{version:r.tag_name,notes:r.body.unwrap_or_default().chars().take(5000).collect()}))
+pub async fn check_update(client: tauri::State<'_, Client>) -> Result<Update,String> {
+    let current=Version::parse(env!("CARGO_PKG_VERSION")).map_err(|_|"Version locale invalide.")?;
+    let Some(r)=latest_release(&client).await? else{return Ok(Update{current:current.to_string(),latest:None,status:"unavailable".into(),notes:String::new()})};
+    let status=if eligible(&r,&current) {if asset_index(&r).is_some(){"available"}else{"incomplete"}}else{"current"};
+    Ok(Update{current:current.to_string(),latest:Some(r.tag_name),status:status.into(),notes:r.body.unwrap_or_default().chars().take(5000).collect()})
 }
 fn allowed_redirect(u: &reqwest::Url) -> bool {
     u.scheme()=="https" && u.port().is_none() && u.username().is_empty() && u.password().is_none()
@@ -54,9 +67,10 @@ fn allowed_redirect(u: &reqwest::Url) -> bool {
 }
 async fn download(client: &Client, asset: &Asset) -> Result<Vec<u8>,String> {
     let token=credential();
-    let mut r=auth(client.get(format!("https://api.github.com/repos/{REPO}/releases/assets/{}",asset.id))
-        .header("Accept","application/octet-stream").header("User-Agent","RSS-Discord-Bridge-Next"),token.as_deref())
-        .send().await.map_err(|_|"Téléchargement impossible.")?;
+    let url=format!("https://api.github.com/repos/{REPO}/releases/assets/{}",asset.id);
+    let request=||client.get(&url).header("Accept","application/octet-stream").header("User-Agent","RSS-Discord-Bridge-Next");
+    let mut r=auth(request(),token.as_deref()).send().await.map_err(|_|"Téléchargement impossible.")?;
+    if token.is_some()&&matches!(r.status().as_u16(),401|403|404){r=request().send().await.map_err(|_|"Téléchargement impossible.")?;}
     if r.status().is_redirection() {
         let u=reqwest::Url::parse(r.headers().get("location").and_then(|v|v.to_str().ok()).ok_or("Redirection invalide.")?).map_err(|_|"Redirection invalide.")?;
         if !allowed_redirect(&u){return Err("Destination de téléchargement non autorisée.".into());}

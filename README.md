@@ -10,7 +10,7 @@
 
 [![Aperçu web](https://img.shields.io/badge/APER%C3%87U_WEB-24352b?style=flat-square&logo=rss)](https://gabryel666.github.io/RSS-Discord-Bridge-Next/)
 
-[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.5.0-41634f)
+[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.5.1-41634f)
 
 [**Consulter l’aperçu web**](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) · [Documentation et code](https://github.com/Gabryel666/RSS-Discord-Bridge-Next) · [English ↓](#english)
 
@@ -19,7 +19,7 @@
 ---
 
 > [!NOTE]
-> **Version 0.5.0.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
+> **Version 0.5.1.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
 
 ## Votre veille, simplement
 
@@ -29,7 +29,8 @@
 
 - Sources actives, date du dernier article et diagnostic de collecte : dernier succès, erreurs consécutives, nombre d’articles illustrés et relance manuelle.
 - Illustrations : récupération RSS/Atom puis métadonnées publiques des pages (12 recherches supplémentaires maximum par collecte, désactivable par flux). Les sites protégés ne sont pas contournés.
-- Habillage Discord par collection : couleur, présentation compacte ou enrichie, source, miniature, grande image ou image au-dessus du texte (deux embeds), et date.
+- Atelier d’embed par collection : aperçu avec un article réel, couleur, préfixe, source en haut ou en bas, pied de page, longueur de résumé, catégories, date et disposition de l’illustration.
+- Envoi ponctuel d’un article vers un salon affecté, même si les envois automatiques sont désactivés : confirmation et journal de résultat.
 - Filtres de diffusion facultatifs par salon dans chaque flux (mots inclus/exclus, champ recherché, aperçu sur les articles connus).
 - Application Windows portable Tauri ; aperçu web disponible séparément.
 - Aucune IA, aucun serveur à maintenir pour la collecte.

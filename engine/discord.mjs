@@ -6,27 +6,8 @@ export function webhookUrl(value){
  if(url.protocol!=='https:'||url.hostname!=='discord.com'||url.port||url.username||url.password||url.search||url.hash||!/^\/api\/(?:v\d+\/)?webhooks\/\d{16,22}\/[\w-]{30,200}$/.test(url.pathname))throw Error('URL de webhook Discord non valide.');
  return url;
 }
-export function formatDiscord(article,style={}){
- const safe=(v,n)=>String(v??'').slice(0,n);
- const title=safe((style.prefix?style.prefix+' · ':'')+(article.title||'Sans titre'),256);
- const url=article.link&&/^https?:\/\//i.test(article.link)?article.link:undefined;
- const fields={allowed_mentions:{parse:[]}};
- if(style.format==='compact'){
-   fields.content=[title,url,style.showSource!==false?article.sourceName:null,style.showDescription?safe(article.description,800):null].filter(Boolean).join('\n').slice(0,2000);
-   return fields;
- }
- const embed={title,color:/^#[0-9a-f]{6}$/i.test(style.color||'')?parseInt(style.color.slice(1),16):0x41634f};
- if(url)embed.url=url;
- if(style.showDescription!==false&&article.description)embed.description=safe(article.description,1200);
- if(style.showSource!==false&&article.sourceName)embed.footer={text:safe(article.sourceName,200)};
- if(style.showDate!==false&&article.publishedAt&&!Number.isNaN(Date.parse(article.publishedAt)))embed.timestamp=new Date(article.publishedAt).toISOString();
- if(style.showImage!==false&&article.imageUrl&&/^https:\/\//i.test(article.imageUrl)){
-   const image={url:article.imageUrl};
-   if(style.imageLayout==='top')return {...fields,embeds:[{image,color:embed.color},embed]};
-   embed[style.imageLayout==='thumbnail'?'thumbnail':'image']=image;
- }
- return {...fields,embeds:[embed]};
-}
+import '../docs/discord-format.js';
+export const formatDiscord=globalThis.RDBDiscord.formatDiscord;
 export async function sendTest(raw,style={},send=fetch){
  const url=webhookUrl(raw);url.searchParams.set('wait','true');
  const message=formatDiscord({title:'Test de connexion réussi',sourceName:'RSS Discord Bridge Next',description:'Ce message confirme que votre destination Discord est configurée. Aucun article RSS n’a été envoyé.',publishedAt:new Date().toISOString()},style);
