@@ -778,6 +778,14 @@
           "status": "preview",
           "mode": "auto"
         }
+      ],
+      "manualDeliveries": [
+        {
+          "requestId": "be5a9534-dbad-4fba-bfe3-c706b051b709",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T13:53:43.325Z"
+        }
       ]
     },
     {
