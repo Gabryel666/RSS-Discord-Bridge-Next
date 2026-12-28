@@ -71,3 +71,12 @@ test('secret mismatch refuses to send, with no attempt',async()=>{
  await publishDestination(opts(c,q,{secretName:'DISCORD_WEBHOOK_FOUNDRY',send:async()=>assert.fail('wrong destination')}));
  assert.equal(get(q).attempts,0);
 });
+
+test('blocking a queued article cancels it before the webhook; URL exclusions prevent queueing',async()=>{
+ const c=config(),q=emptyDelivery();enqueue(c,q,article());
+ c.blockedArticles=['url:https://example.org/a'];
+ await publishDestination(opts(c,q,{send:async()=>assert.fail('blocked article was sent')}));
+ assert.equal(get(q).status,'cancelled');
+ c.blockedArticles=[];c.sources.find(s=>s.id==='fix').excludeUrl=['/biographies/'];const other=emptyDelivery();
+ enqueue(c,other,article({link:'https://example.org/biographies/person'}));assert.equal(Object.keys(other.entries).length,0);
+});
