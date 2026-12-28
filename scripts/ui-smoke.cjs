@@ -28,6 +28,7 @@ const fs=require('fs'),path=require('path'),assert=require('node:assert/strict')
  assert.equal(await page.locator('textarea[name=excludeCategories]').inputValue(),'Personnes');
  await page.locator('select[name=detectedCategory]').selectOption('Actualités');await page.getByRole('button',{name:'Inclure',exact:true}).click();
  assert.equal(await page.locator('textarea[name=includeCategories]').inputValue(),'Actualités');
+ const footer=await page.locator('#editor-save').boundingBox(),dialog=await page.locator('#editor').boundingBox();assert.ok(footer.y+footer.height<=dialog.y+dialog.height);
  await page.screenshot({path:'artifacts/rdb065-source.png'});
  await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
  await page.getByRole('button',{name:'Paramètres',exact:false}).first().click();
@@ -35,6 +36,7 @@ const fs=require('fs'),path=require('path'),assert=require('node:assert/strict')
  await page.getByRole('button',{name:'Configurer la collection',exact:true}).first().click();
  await page.getByRole('tab',{name:'Diffusion'}).click();assert.equal(await page.locator('input[name="exc:news"]').inputValue(),'canary');
  await page.getByRole('tab',{name:'Présentation Discord'}).click();assert.equal(await page.locator('.embed-live').isVisible(),true);await page.screenshot({path:'artifacts/rdb065-collection.png'});
+ const buttonBox=await page.locator('#editor-save').boundingBox(),editorBox=await page.locator('#editor').boundingBox();assert.ok(buttonBox.y+buttonBox.height<=editorBox.y+editorBox.height);
  await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
  assert.equal(await page.locator('#editor').isVisible(),false);
  assert.deepEqual(errors,[]);console.log('UI OK : catégories, gris, filtres, onglets, sauvegarde et aperçu');
