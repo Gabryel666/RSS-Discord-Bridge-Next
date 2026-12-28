@@ -1948,7 +1948,7 @@
       "title": "L'École des Amachaqs",
       "link": "https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
       "guid": "https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11579.jpg",
+      "imageUrl": "https://www.legrog.org/visuels/details/22491.jpg",
       "description": "Odonata éditions - Sapa Inca. Huit scénarios viennent enrichir l'éventail des possibles... et des destinations, dans l'Empire inca et en Amazonie.",
       "publishedAt": "2026-12-27T20:15:00.000Z",
       "categories": [],
@@ -1967,7 +1967,14 @@
           "deliveryReason": "Message accepté par Discord."
         }
       ],
-      "imageSource": "feed"
+      "imageSource": "article",
+      "imageWidth": 350,
+      "imageHeight": 446,
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:25:24.802Z"
+      }
     },
     {
       "title": "Compagnon",
