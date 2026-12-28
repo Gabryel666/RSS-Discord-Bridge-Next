@@ -13,7 +13,7 @@
       "style": {
         "format": "components",
         "color": "#dcb038",
-        "prefix": "",
+        "prefix": " {{link}}",
         "showSource": false,
         "showDescription": true,
         "showDate": false,
@@ -318,7 +318,7 @@
       "publishSince": "2026-12-24T10:55:42.125Z"
     },
     {
-      "id": "10324d0f-6801-487b-bc18-4f30ca0002af",
+      "id": "a85ef298-053d-494e-8229-56340ac204b8",
       "name": "Jeux de rôle → #actualites-jdr",
       "collectionIds": [
         "jdr"
