@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T13:45:57.850Z",
+  "updatedAt": "2026-12-28T13:50:06.194Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -34,9 +34,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -93,9 +93,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -127,10 +127,10 @@
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -156,10 +156,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -180,10 +180,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -210,10 +210,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -235,10 +235,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -334,10 +334,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -364,10 +364,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -394,10 +394,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -424,10 +424,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -458,12 +458,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T13:45:57.850Z",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T13:45:57.850Z",
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
       "error": null,
-      "etag": "W/\"c9d49aaa848095452c6449c4c016c24deb53e07001ab20812d04bb5a88339df2\"",
+      "etag": "W/\"80a4db4f34320d8f32ef44b692e7be3c5a5c6f25c781b6468604c74409d1801e\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 5,
@@ -479,9 +479,782 @@
       ],
       "imageCount": 5,
       "lastImageLookup": "2026-12-28T12:43:25.427Z"
+    },
+    "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
+      "name": "Jeux gratuits",
+      "url": "https://korben.info/jeux-gratuits/feed",
+      "lastCheck": "2026-12-28T13:50:06.194Z",
+      "status": "ok",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T13:50:06.194Z",
+      "error": null,
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "etag": null,
+      "lastModified": "Mon, 28 Dec 2026 13:46:20 GMT",
+      "feedTitle": "Jeux gratuits - Korben",
+      "itemCount": 29,
+      "lastArticleAt": "2026-12-27T23:00:00.000Z",
+      "feedKeys": [
+        "url:https://korben.info/jeux-gratuits/two-skateboards-driving-simulator/",
+        "url:https://korben.info/jeux-gratuits/monument-valley-3/",
+        "url:https://korben.info/jeux-gratuits/together-after-dark/",
+        "url:https://korben.info/jeux-gratuits/the-seven-enchantments/",
+        "url:https://korben.info/jeux-gratuits/calico/",
+        "url:https://korben.info/jeux-gratuits/courier-of-the-dead/",
+        "url:https://korben.info/jeux-gratuits/bunnyhop/",
+        "url:https://korben.info/jeux-gratuits/pinlody-midnight-gold/",
+        "url:https://korben.info/jeux-gratuits/wondering-heart/",
+        "url:https://korben.info/jeux-gratuits/memoria/",
+        "url:https://korben.info/jeux-gratuits/nightbell/",
+        "url:https://korben.info/jeux-gratuits/dire-echo/",
+        "url:https://korben.info/jeux-gratuits/rulebound/",
+        "url:https://korben.info/jeux-gratuits/hotdog-killer-full-game/",
+        "url:https://korben.info/jeux-gratuits/liminal-lane/",
+        "url:https://korben.info/jeux-gratuits/sleep-demon/",
+        "url:https://korben.info/jeux-gratuits/liminal-space-holiday/",
+        "url:https://korben.info/jeux-gratuits/the-lost-painter/",
+        "url:https://korben.info/jeux-gratuits/assassin-at-crimson-keep/",
+        "url:https://korben.info/jeux-gratuits/will-glow-the-wisp/",
+        "url:https://korben.info/jeux-gratuits/easy-as-pi/",
+        "url:https://korben.info/jeux-gratuits/labyrinthine-dreams/",
+        "url:https://korben.info/jeux-gratuits/maze-burrow/",
+        "url:https://korben.info/jeux-gratuits/what-happened-to-squad-7/",
+        "url:https://korben.info/jeux-gratuits/madness-inside/",
+        "url:https://korben.info/jeux-gratuits/exit-limbo-opening/",
+        "url:https://korben.info/jeux-gratuits/gigabash/",
+        "url:https://korben.info/jeux-gratuits/my-darkest-witch/",
+        "url:https://korben.info/jeux-gratuits/mysterious-house/"
+      ],
+      "imageCount": 29
     }
   },
   "articles": [
+    {
+      "title": "Two Skateboards Driving Simulator gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/two-skateboards-driving-simulator/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-two-skateboards-driving-simulator-20261227",
+      "imageUrl": "https://korben.info/img/jeux/epic-two-skateboards-driving-simulator-large-fa22c053_hu_346b0586a748f2fd.jpg",
+      "description": "Welcome to the right path where you will convince yourself once again that movement is life. Gratuit jusqu’au dimanche 10 janvier à minuit, heure de Paris (1,79 € d’habitude)",
+      "publishedAt": "2026-12-27T23:00:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/two-skateboards-driving-simulator/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Monument Valley 3 gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/monument-valley-3/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-monument-valley-3-20261227",
+      "imageUrl": "https://korben.info/img/jeux/epic-monument-valley-3-large-e743491c_hu_da38c05b896f0aa5.jpg",
+      "description": "Embarquez pour une aventure qui change le monde dans Monument Valley 3. Parviendrez-vous à percer les secrets de ce monde mystérieux et à découvrir la signification de la Lumière sacrée ? Gratuit jusqu’au lundi 28 décembre à 17 h, heure de Paris (13,49 € d’habitude)",
+      "publishedAt": "2026-12-27T16:00:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/monument-valley-3/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Together After Dark gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/together-after-dark/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-together-after-dark-20261226",
+      "imageUrl": "https://korben.info/img/jeux/epic-together-after-dark-large-9a2f61cc_hu_e7743260e67fc162.jpg",
+      "description": "Together After Dark est un jeu d’horreur psychologique en coopération avec une touche de survie pour 1 à 4 joueurs. Quatre adolescents sont coincés dans la forêt et doivent trouver une issue, mais ils ne sont pas seuls. Gratuit jusqu’au samedi 2 janvier à 4 h 03, heure de Paris (2,69 € d’habitude)",
+      "publishedAt": "2026-12-26T02:04:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/together-after-dark/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "The Seven Enchantments gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/the-seven-enchantments/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-the-seven-enchantments-20261225",
+      "imageUrl": "https://korben.info/img/jeux/epic-the-seven-enchantments-large-96cd4058_hu_e829849fdb2a93ec.jpg",
+      "description": "A first-person folk horror story about a scammer exorcist priest trapped in a cursed 19th-century village. Investigate the seven deadly sins by day and survive the forest spirits that hunt you at night. Gratuit jusqu’au mardi 29 décembre à 21 h 02, heure de Paris (8,99 € d’habitude)",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/the-seven-enchantments/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Calico gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/calico/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-mobile-calico-20261224",
+      "imageUrl": "https://korben.info/img/jeux/epic-mobile-calico-large-8bd9c637_hu_4e7648909de8ed5a.jpg",
+      "description": "Vous reconstruisez le café à chats de la ville, puis vous le remplissez de meubles mignons, de décorations, de pâtisseries et d’animaux. Gratuit jusqu’au jeudi 31 décembre à 17 h, heure de Paris (4,49 € d’habitude)",
+      "publishedAt": "2026-12-24T16:00:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/calico/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Messager des morts gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/courier-of-the-dead/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-courier-of-the-dead-20261215",
+      "imageUrl": "https://korben.info/img/jeux/epic-courier-of-the-dead-large-a5e13457_hu_714162e2e6840cb0.jpg",
+      "description": "Vous portez les messages des morts dans un village maudit, avec des énigmes à résoudre et des créatures à éviter. Gratuit jusqu’au dimanche 3 janvier à minuit, heure de Paris (6,29 € d’habitude)",
+      "publishedAt": "2026-12-15T23:00:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/courier-of-the-dead/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Bunnyhop gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/bunnyhop/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-bunnyhop-20261214",
+      "imageUrl": "https://korben.info/img/jeux/epic-bunnyhop-large-359c8690_hu_85e51b25bbabbfd7.jpg",
+      "description": "Un petit jeu de plateforme tout mignon, où votre lapin ramasse des légumes et ramène ses copains au terrier. Gratuit jusqu’au jeudi 31 décembre à 23 h, heure de Paris (4,49 € d’habitude)",
+      "publishedAt": "2026-12-14T20:05:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/bunnyhop/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Pinlody Midnight Gold gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/pinlody-midnight-gold/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-pinlody-midnight-gold-20261210",
+      "imageUrl": "https://korben.info/img/jeux/epic-pinlody-midnight-gold-large-f66fec29_hu_eb000c789e4c1188.jpg",
+      "description": "Un flipper musical, avec des jackpots à décrocher et des personnages dessinés à rencontrer. Gratuit jusqu’au samedi 9 janvier à 2 h 28, heure de Paris (4,49 € d’habitude)",
+      "publishedAt": "2026-12-10T01:28:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/pinlody-midnight-gold/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Wondering Heart gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/wondering-heart/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-wondering-heart-20261210",
+      "imageUrl": "https://korben.info/img/jeux/epic-wondering-heart-large-f95b3b28_hu_891e5f223b851f12.jpg",
+      "description": "Vingt et un puzzles à faire à votre rythme, sans chrono, avec des images du Japon et d’ailleurs qui s’animent à la fin. Gratuit jusqu’au samedi 9 janvier à 2 h 27, heure de Paris (4,49 € d’habitude)",
+      "publishedAt": "2026-12-10T01:27:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/wondering-heart/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Memoria gratuit sur GOG",
+      "link": "https://korben.info/jeux-gratuits/memoria/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-gog-memoria",
+      "imageUrl": "https://korben.info/img/jeux/gog-memoria-large-9dc27c98_hu_48102292624f5d44.jpg",
+      "description": "Un jeu d’aventure à l’ancienne, en pointant et en cliquant : deux héros, deux époques séparées par des siècles, et des énigmes à résoudre avec un peu de magie. Gratuit jusqu’au lundi 28 décembre à 15 h, heure de Paris (19,99 € d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "GOG"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/memoria/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "NIGHTBELL gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/nightbell/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-truegamesstudio-nightbell",
+      "imageUrl": "https://korben.info/img/jeux/itchio-truegamesstudio-nightbell-large-140387de_hu_10475c90df2313b0.jpg",
+      "description": "Nightbell is a first-person Christmas Eve horror. Gratuit jusqu’au jeudi 31 décembre à 15 h 57, heure de Paris (3,99 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/nightbell/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "DIRE ECHO gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/dire-echo/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-truegamesstudio-dire-echo",
+      "imageUrl": "https://korben.info/img/jeux/itchio-truegamesstudio-dire-echo-large-84070105_hu_30256cbde8ebaa70.jpg",
+      "description": "First-person sci-fi horror Gratuit jusqu’au jeudi 31 décembre à 15 h 57, heure de Paris (4,99 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/dire-echo/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Rulebound gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/rulebound/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-garagemonke-rulebound",
+      "imageUrl": "https://korben.info/img/jeux/itchio-garagemonke-rulebound-large-e79b8e2e_hu_bb6bcc5e9aea35c3.jpg",
+      "description": "Vous êtes coincé devant une vieille télé où il faut fusionner des disques, tout en surveillant ce qui bouge dans l’ombre. Gratuit jusqu’au jeudi 31 décembre à 18 h, heure de Paris (1,00 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/rulebound/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Hotdog Killer [Full Game] gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/hotdog-killer-full-game/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-imranaziz-hotdogkiller",
+      "imageUrl": "https://korben.info/img/jeux/itchio-imranaziz-hotdogkiller-large-8c19ca85_hu_8af04ac981a6558e.jpg",
+      "description": "Hotdog Killer – You run a late-night fast food stall, serving customers while a serial killer hides among them. Gratuit jusqu’au vendredi 1er janvier à 20 h 52, heure de Paris (3,50 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/hotdog-killer-full-game/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Liminal Lane gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/liminal-lane/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-ravenhome-liminal-lane",
+      "imageUrl": "https://korben.info/img/jeux/itchio-ravenhome-liminal-lane-large-2f443980_hu_330f1381b4160fdf.jpg",
+      "description": "Welcome to Liminal Lane. A short, single player, first person, atmospheric walking simulator Gratuit jusqu’au vendredi 1er janvier à 22 h 14, heure de Paris (1,00 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/liminal-lane/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Sleep Demon gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/sleep-demon/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-ravenhome-sleep-demon",
+      "imageUrl": "https://korben.info/img/jeux/itchio-ravenhome-sleep-demon-large-1a711afc_hu_5e8a5d438627502d.jpg",
+      "description": "Gratuit jusqu’au vendredi 1er janvier à 22 h 14, heure de Paris (2,00 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/sleep-demon/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Liminal Space Holiday gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/liminal-space-holiday/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-ravenhome-liminal-space-holiday",
+      "imageUrl": "https://korben.info/img/jeux/itchio-ravenhome-liminal-space-holiday-large-e0b8c8b8_hu_4f58240d5503c3ed.jpg",
+      "description": "Gratuit jusqu’au vendredi 1er janvier à 22 h 14, heure de Paris (3,00 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/liminal-space-holiday/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "The Lost Painter gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/the-lost-painter/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-ravenhome-the-lost-painter",
+      "imageUrl": "https://korben.info/img/jeux/itchio-ravenhome-the-lost-painter-large-d818c8db_hu_8c85fef8b4d4d2dc.jpg",
+      "description": "Gratuit jusqu’au vendredi 1er janvier à 22 h 14, heure de Paris (2,00 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/the-lost-painter/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Assassin at Crimson Keep gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/assassin-at-crimson-keep/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-shadowglass-assassin-at-crimson-keep",
+      "imageUrl": "https://korben.info/img/jeux/itchio-shadowglass-assassin-at-crimson-keep-large-ef5a16bf_hu_8e11d820d12a92ff.jpg",
+      "description": "Assassinate the King, save the Princess, or do neither! Gratuit jusqu’au mardi 5 janvier à 19 h, heure de Paris (4,99 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/assassin-at-crimson-keep/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Will Glow the Wisp gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/will-glow-the-wisp/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-parttimeindie-will-glow-the-wisp",
+      "imageUrl": "https://korben.info/img/jeux/itchio-parttimeindie-will-glow-the-wisp-large-ee27be78_hu_7a75746e0a9d015c.jpg",
+      "description": "Des labyrinthes psychédéliques à traverser sur de la musique électronique, avec beaucoup de tirs à l’écran. Gratuit jusqu’au mardi 5 janvier à 19 h, heure de Paris (2,99 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/will-glow-the-wisp/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Easy as Pi gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/easy-as-pi/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-snugpig-easy-as-pi",
+      "imageUrl": "https://korben.info/img/jeux/itchio-snugpig-easy-as-pi-large-7cd36750_hu_e4340bf724be4913.jpg",
+      "description": "A challenging speedrunning game with 3.14 seconds to beat each level! Gratuit jusqu’au mardi 5 janvier à 19 h, heure de Paris (3,14 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/easy-as-pi/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Labyrinthine Dreams gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/labyrinthine-dreams/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-artbane-labyrinthine-dreams",
+      "imageUrl": "https://korben.info/img/jeux/itchio-artbane-labyrinthine-dreams-large-3117818e_hu_b95111ee60bf9ac4.jpg",
+      "description": "A short puzzle game about overcoming the scars of the past and following the right path. Gratuit jusqu’au mardi 5 janvier à 19 h, heure de Paris (5,00 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/labyrinthine-dreams/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Maze Burrow gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/maze-burrow/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-kimimaru-maze-burrow",
+      "imageUrl": "https://korben.info/img/jeux/itchio-kimimaru-maze-burrow-large-246ead05_hu_fdfd420f406a7d2e.jpg",
+      "description": "Help the echidna escape its burrow in this Sokoban-inspired puzzler! Gratuit jusqu’au mardi 5 janvier à 19 h, heure de Paris (2,99 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/maze-burrow/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "What Happened to Squad 7 gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/what-happened-to-squad-7/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-bluescarfgames-what-happened-to-squad-7",
+      "imageUrl": "https://korben.info/img/jeux/itchio-bluescarfgames-what-happened-to-squad-7-large-9f499f36_hu_472a51bcfdef021c.jpg",
+      "description": "\"What Happened to Squad 7\" the Mystery Military Visual Novel Gratuit jusqu’au mardi 5 janvier à 19 h, heure de Paris (1,99 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/what-happened-to-squad-7/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Madness Inside gratuit sur itch.io",
+      "link": "https://korben.info/jeux-gratuits/madness-inside/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-itchio-zv-games-madness-inside",
+      "imageUrl": "https://korben.info/img/jeux/itchio-zv-games-madness-inside-large-39db2cd5_hu_f2cfa5d2c660a972.jpg",
+      "description": "Madness Inside takes you to an abandoned psych hospital, where Lt. Voight, chasing a criminal, uncovers dark secrets. Gratuit jusqu’au vendredi 31 décembre à 14 h 08, heure de Paris (6,99 $ d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "itch.io"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/madness-inside/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Exit Limbo: Opening gratuit sur IndieGala",
+      "link": "https://korben.info/jeux-gratuits/exit-limbo-opening/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-indiegala-exit-limbo-opening",
+      "imageUrl": "https://korben.info/img/jeux/indiegala-exit-limbo-opening-large-c22ff2f1_hu_c3a0d2e7c3c15e0e.jpg",
+      "description": "Exit Limbo: Opening is a retro side-scrolling beat ’em up with great graphics! La boutique ne dit pas quand l’offre s’arrête.",
+      "publishedAt": null,
+      "categories": [
+        "IndieGala"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/exit-limbo-opening/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "GigaBash gratuit sur STOVE",
+      "link": "https://korben.info/jeux-gratuits/gigabash/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-stove-3515",
+      "imageUrl": "https://korben.info/img/jeux/stove-3515-large-ff4ace9f_hu_9c6941417b5ff49a.jpg",
+      "description": "GigaBash is a multiplayer arena brawler with gigantic film-inspired kaiju and fully destructible environments. La boutique ne dit pas quand l’offre s’arrête.",
+      "publishedAt": null,
+      "categories": [
+        "STOVE"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/gigabash/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "My Darkest Witch gratuit sur IndieGala",
+      "link": "https://korben.info/jeux-gratuits/my-darkest-witch/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-indiegala-my-darkest-witch",
+      "imageUrl": "https://korben.info/img/jeux/indiegala-my-darkest-witch-large-476a961b_hu_28d82838378b4408.jpg",
+      "description": "My Darkest Witch is a 2d survival arena game with endless waves of enemies. La boutique ne dit pas quand l’offre s’arrête.",
+      "publishedAt": null,
+      "categories": [
+        "IndieGala"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/my-darkest-witch/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Mysterious House gratuit sur IndieGala",
+      "link": "https://korben.info/jeux-gratuits/mysterious-house/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-indiegala-mysterious-house",
+      "imageUrl": "https://korben.info/img/jeux/indiegala-mysterious-house-large-9a5b5bc1_hu_721ee8faec7488a0.jpg",
+      "description": "Mysterious House is a indie 2d platformer filled with challenging puzzles and obstacles. La boutique ne dit pas quand l’offre s’arrête.",
+      "publishedAt": null,
+      "categories": [
+        "IndieGala"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/mysterious-house/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-28T13:50:06.194Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "3bfeb83f-00d4-40c2-80c0-3549163b1988",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
     {
       "title": "RSS Discord Bridge Next v0.6.2",
       "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.2",
@@ -2163,7 +2936,12 @@
       ],
       "imageSource": "article",
       "imageLookupAt": "2026-12-28T11:17:27.491Z",
-      "imageLookupStatus": "found"
+      "imageLookupStatus": "found",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T13:50:06.194Z"
+      }
     },
     {
       "title": "v14.2.7 — Sélecteurs par label (compat v14 garantie)",
@@ -2813,7 +3591,12 @@
         }
       ],
       "imageSource": "article",
-      "imageLookupAt": "2026-12-28T10:32:41.236Z"
+      "imageLookupAt": "2026-12-28T10:32:41.236Z",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T13:50:06.194Z"
+      }
     },
     {
       "title": "1.7.2",
@@ -2862,7 +3645,12 @@
         }
       ],
       "imageSource": "article",
-      "imageLookupAt": "2026-12-28T09:43:17.746Z"
+      "imageLookupAt": "2026-12-28T09:43:17.746Z",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T13:50:06.194Z"
+      }
     },
     {
       "title": "L5R4 2.5",
@@ -6313,7 +7101,12 @@
         }
       ],
       "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11520.jpg",
-      "imageSource": "feed"
+      "imageSource": "feed",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T13:50:06.194Z"
+      }
     },
     {
       "title": "Cyroul",
@@ -6746,10 +7539,10 @@
     }
   ],
   "summary": {
-    "checked": 13,
-    "newArticles": 0,
-    "stored": 236,
-    "active": 13,
+    "checked": 14,
+    "newArticles": 29,
+    "stored": 265,
+    "active": 14,
     "errors": 0
   }
 }
