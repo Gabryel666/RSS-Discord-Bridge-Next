@@ -25,7 +25,7 @@
         "descriptionLimit": 800,
         "linkTitle": true,
         "showCategories": false,
-        "headerText": " {{source}} - Actualités JDR - {{date}}",
+        "headerText": " {{source}} - Actualités JDR",
         "webhookName": "Watchtower",
         "webhookAvatar": "",
         "authorIcon": "",
@@ -372,22 +372,6 @@
       "match": "any"
     },
     {
-      "id": "d6dadfeb-167b-4eaa-a17c-6c6a06c49b70",
-      "name": "Jeux de rôle → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
-      "collectionIds": [
-        "jdr"
-      ],
-      "sourceIds": [],
-      "destinationId": "news",
-      "mode": "auto",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "publishSince": "2026-12-24T10:55:42.125Z",
-      "field": "title",
-      "match": "any"
-    },
-    {
       "id": "33db40e5-dc91-4f90-b1eb-9e0ab72c094a",
       "name": "Jeux gratuits → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
       "sourceIds": [],
@@ -400,6 +384,22 @@
       "enabled": true,
       "include": [],
       "exclude": [],
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "c74e1306-dd9b-4a02-98be-b66032f95bbc",
+      "name": "Jeux de rôle → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
+      "collectionIds": [
+        "jdr"
+      ],
+      "sourceIds": [],
+      "destinationId": "news",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z",
       "field": "title",
       "match": "any"
     }
