@@ -73,3 +73,31 @@ test('new entries have a dedicated image budget independent of backfill',async()
  assert.equal(next.articles.find(a=>a.title==='New').imageUrl,'https://example.org/new.png');
  assert.ok(!next.articles.find(a=>a.title==='Old').imageUrl);
 });
+
+test('a 12-hour collection ignores release and configuration events until due, but a force targets only the requested feed',async()=>{
+ const {collectionRequest}=await import('../engine/collection-request.mjs');
+ const c=structuredClone(config),now=new Date('2026-12-28T08:00:00Z'),calls=[],observed=[];
+ c.collections.find(x=>x.id==='jdr').intervalMinutes=720;
+ c.sources=c.sources.filter(s=>['fix','grog'].includes(s.id));
+ const article={title:'New release',link:'https://example.org/releases/v1'};
+ const first=await collect(c,emptyState(),{now,fetcher:async()=>({items:[]})});
+ const fetcher=async url=>{calls.push(url);return {items:[article]}};
+ for(const event of ['push','release','schedule','workflow_dispatch']){
+  const early=await collect(c,first,{now:new Date(+now+6*3600000),fetcher,onArticle:a=>observed.push(a),...collectionRequest({event,forceInput:event==='workflow_dispatch'?'false':'true'})});
+  assert.equal(early.summary.checked,0);assert.equal(early.sources.fix.lastCheck,first.sources.fix.lastCheck);
+ }
+ assert.equal(calls.length,0);assert.equal(observed.length,0);
+ const forced=await collect(c,first,{now:new Date(+now+6*3600000),fetcher,onArticle:a=>observed.push(a),...collectionRequest({event:'workflow_dispatch',forceInput:'true',sourceInput:'fix'})});
+ assert.equal(forced.summary.checked,1);assert.equal(calls.length,1);assert.equal(observed[0].sourceId,'fix');assert.equal(forced.sources.grog.lastCheck,first.sources.grog.lastCheck);
+ const due=await collect(c,first,{now:new Date(+now+12*3600000),fetcher,...collectionRequest({event:'schedule'})});
+ assert.equal(due.summary.checked,2);assert.equal(calls.length,3);
+});
+test('new or changed feed can collect immediately without resetting other source schedules; paused feeds never force',async()=>{
+ const c=structuredClone(config);c.collections.find(x=>x.id==='jdr').intervalMinutes=720;c.sources=c.sources.filter(s=>['fix','grog'].includes(s.id));
+ const now=new Date('2026-12-28T08:00:00Z'),fetcher=async()=>({items:[]}),first=await collect(c,emptyState(),{now,fetcher});
+ c.sources.find(s=>s.id==='fix').url='https://example.org/new.xml';
+ const changed=await collect(c,first,{now:new Date(+now+1000),fetcher});assert.equal(changed.summary.checked,1);assert.equal(changed.sources.grog.lastCheck,first.sources.grog.lastCheck);
+ c.sources.find(s=>s.id==='fix').enabled=false;
+ assert.equal((await collect(c,changed,{force:true,sourceId:'fix',fetcher})).summary.checked,0);
+ await assert.rejects(collect(c,changed,{force:true,sourceId:'missing',fetcher}),/introuvable/);
+});

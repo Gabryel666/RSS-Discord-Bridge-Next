@@ -3,6 +3,10 @@
   const choices=(source.collectionIds||[]).map(id=>config.collections.find(c=>c.id===id)?.intervalMinutes).filter(n=>Number.isInteger(n)&&n>=15);
   return choices.length?Math.min(...choices):source.intervalMinutes||config.settings?.defaultIntervalMinutes||30;
  };
+ const nextCheck=(config,source,health)=>{
+  const checked=Date.parse(health?.lastCheck);
+  return health?.url===source.url&&Number.isFinite(checked)?checked+interval(config,source)*60000:null;
+ };
  const signature=r=>JSON.stringify([r.destinationId,r.enabled!==false,r.mode,r.field||'title',r.match||'any',r.include||[],r.exclude||[],r.publishSince||null]);
  // Consolidate only truly identical single-source rules; heterogeneous legacy configurations remain intact.
  function consolidate(config){
@@ -20,5 +24,5 @@
   }
   return config;
  }
- root.RDBPolicy={interval,consolidate};
+ root.RDBPolicy={interval,nextCheck,consolidate};
 })(globalThis);

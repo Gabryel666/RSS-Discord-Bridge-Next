@@ -7,15 +7,21 @@ on:
     - cron: '37 8-21 * * *'
       timezone: Europe/Paris
   workflow_dispatch:
-  release:
-    types: [published]
+    inputs:
+      force:
+        description: 'Forcer la collecte sans attendre la fréquence prévue'
+        type: boolean
+        default: false
+      source_id:
+        description: 'Identifiant du flux à collecter (vide = tous les flux)'
+        type: string
+        required: false
+        default: ''
   push:
     branches: [main]
     paths:
       - 'config/live.json'
-      - 'engine/**'
       - '.github/workflows/collect.yml'
-      - 'package-lock.json'
 permissions:
   contents: write
 concurrency:
@@ -40,7 +46,8 @@ jobs:
       - name: Collect and store journal
         id: collect
         env:
-          EVENT: ${{ github.event_name }}
+          FORCE_COLLECTION: ${{ inputs.force }}
+          COLLECTION_SOURCE_ID: ${{ inputs.source_id }}
           RSS_RELEASES_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
@@ -54,9 +61,7 @@ jobs:
           else
             git -C "$STATE_DIR" switch --orphan runtime
           fi
-          args=()
-          if [ "$EVENT" != "schedule" ]; then args+=(--force); fi
-          node engine/collect.mjs config/live.json "$STATE_DIR/status.json" --delivery "${args[@]}"
+          node engine/collect.mjs config/live.json "$STATE_DIR/status.json" --delivery
           git -C "$STATE_DIR" add status.json delivery.json
           if ! git -C "$STATE_DIR" diff --cached --quiet; then
             git -C "$STATE_DIR" commit -m "Update collection and delivery queue"

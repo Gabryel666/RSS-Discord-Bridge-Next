@@ -1,4 +1,4 @@
-import {articleKey,validate,plan,collectionInterval} from './core.mjs';
+import {articleKey,validate,plan} from './core.mjs';
 import {fetchFeed,fetchPageImage,chooseImage,probeImage} from './fetch-feed.mjs';
 
 export const emptyState=()=>({schemaVersion:1,updatedAt:null,sources:{},articles:[],summary:{}});
@@ -10,14 +10,19 @@ function safeError(e){
   if(e?.code==='ENOTFOUND'||e?.code==='EAI_AGAIN')return 'Résolution DNS impossible';
   return 'Flux indisponible ou XML invalide';
 }
-export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false,onArticle=()=>{},imageFetcher=fetcher===fetchFeed?fetchPageImage:null,imageBudget=12,newImageBudget=40,imageProbe=fetcher===fetchFeed?probeImage:null,verificationBudget=4}={}){
+export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false,sourceId=null,onArticle=()=>{},imageFetcher=fetcher===fetchFeed?fetchPageImage:null,imageBudget=12,newImageBudget=40,imageProbe=fetcher===fetchFeed?probeImage:null,verificationBudget=4}={}){
   const errors=validate(config);if(errors.length)throw Error(errors.join('; '));
   if(!previous||previous.schemaVersion!==1||!Array.isArray(previous.articles)||!previous.sources)throw Error('État incompatible.');
   const state=structuredClone(previous), date=now.toISOString(), bySource=new Map(config.sources.map(s=>[s.id,s]));
+  if(sourceId&&!bySource.has(sourceId))throw Error('Flux demandé introuvable.');
   state.articles=state.articles.filter(a=>bySource.has(a.sourceId));
   for(const a of state.articles){if(a.imageUrl&&!chooseImage([a.imageUrl],a.link)){a.imageUrl=null;a.imageSource=null;}}
   for(const id of Object.keys(state.sources))if(!bySource.has(id))delete state.sources[id];
-  const queue=config.sources.filter(s=>s.enabled!==false&&(force||!state.sources[s.id]?.lastCheck||state.sources[s.id]?.url!==s.url||now-Date.parse(state.sources[s.id].lastCheck)>=collectionInterval(config,s)*60000));
+  const queue=config.sources.filter(s=>{
+    if(s.enabled===false||(sourceId&&s.id!==sourceId))return false;
+    const due=globalThis.RDBPolicy.nextCheck(config,s,state.sources[s.id]);
+    return force||due===null||+now>=due;
+  });
   queue.sort((a,b)=>String(state.sources[a.id]?.lastImageLookup||'').localeCompare(String(state.sources[b.id]?.lastImageLookup||'')));
   const results=[];
   let remainingImages=imageBudget, remainingNewImages=newImageBudget;
@@ -71,7 +76,7 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
   // Check a few stored illustrations independently from feed polling or article publication.
   // Never confuse a discovered URL with a verified image; preserve the URL for manual retry.
   if(imageProbe&&verificationBudget>0){
-    const unverified=state.articles.filter(a=>a.imageUrl&&bySource.get(a.sourceId)?.enrichImages!==false&&(!a.imageValidation?.checkedAt||Date.parse(a.imageValidation.checkedAt)<=+now-7*86400000));
+    const unverified=state.articles.filter(a=>(!sourceId||a.sourceId===sourceId)&&a.imageUrl&&bySource.get(a.sourceId)?.enabled!==false&&bySource.get(a.sourceId)?.enrichImages!==false&&(!a.imageValidation?.checkedAt||Date.parse(a.imageValidation.checkedAt)<=+now-7*86400000));
     unverified.sort((a,b)=>String(a.imageValidation?.checkedAt||'').localeCompare(String(b.imageValidation?.checkedAt||''))||String(a.observedAt||'').localeCompare(String(b.observedAt||'')));
     const chosen=[],sources=new Set();
     for(const a of unverified){if(!sources.has(a.sourceId)){chosen.push(a);sources.add(a.sourceId);}if(chosen.length>=verificationBudget)break;}

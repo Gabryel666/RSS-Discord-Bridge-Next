@@ -1,6 +1,7 @@
 import {readFile,writeFile,rename,mkdir} from 'node:fs/promises';
 import {dirname,join} from 'node:path';
 import {collect,emptyState} from './collector.mjs';
+import {collectionRequest} from './collection-request.mjs';
 import {enqueue,emptyDelivery,assertLedger,annotateStatus,destinationMatrix} from './delivery.mjs';
 const configPath=process.argv[2]||'config/live.json',statePath=process.argv[3]||'runtime/status.local.json';
 const config=JSON.parse(await readFile(configPath,'utf8'));
@@ -10,7 +11,8 @@ async function load(path,fallback){try{return JSON.parse(await readFile(path,'ut
 async function save(path,data){await mkdir(dirname(path),{recursive:true});await writeFile(path+'.tmp',JSON.stringify(data,null,2)+'\n');await rename(path+'.tmp',path)}
 const previous=await load(statePath,emptyState()),ledger=durable?await load(ledgerPath,emptyDelivery()):emptyDelivery();
 assertLedger(ledger);
-const state=await collect(config,previous,{force:process.argv.includes('--force'),onArticle:a=>{if(durable)enqueue(config,ledger,a)}});
+const request=collectionRequest({event:process.env.GITHUB_EVENT_NAME||'',forceInput:process.env.FORCE_COLLECTION,sourceInput:process.env.COLLECTION_SOURCE_ID,args:process.argv.slice(4)});
+const state=await collect(config,previous,{...request,onArticle:a=>{if(durable)enqueue(config,ledger,a)}});
 if(durable){annotateStatus(state,ledger);await save(ledgerPath,ledger)}
 await save(statePath,state);
 if(durable&&process.env.GITHUB_OUTPUT){

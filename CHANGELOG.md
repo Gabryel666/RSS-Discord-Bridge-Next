@@ -1,3 +1,9 @@
+## 0.6.6 — Fréquences de collecte respectées
+
+- Les changements de configuration n’interrogent plus tous les flux et les releases et changements du code ne déclenchent plus de collecte supplémentaire.
+- Une collecte manuelle doit explicitement demander le forçage ; depuis le diagnostic, elle vise uniquement le flux sélectionné.
+- Affichage de la prochaine échéance et des fréquences en heures ou jours. Actualiser le journal ne déclenche pas une collecte.
+
 ## 0.6.5 — Filtres éditoriaux et interface clarifiée
 
 - Filtres par catégorie RSS propres à chaque flux, sélection des catégories détectées et saisie libre.
