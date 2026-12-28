@@ -252,7 +252,7 @@
   "destinations": [
     {
       "id": "news",
-      "name": "#actualites-jdr",
+      "name": "🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
       "secretName": "DISCORD_WEBHOOK_NEWS",
       "enabled": true
     },
