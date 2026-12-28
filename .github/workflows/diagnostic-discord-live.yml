@@ -1,0 +1,24 @@
+name: Live Grog Discord test (one message, no release)
+on:
+  push:
+    branches: ['diagnostic/grog-images-20261228']
+    paths: ['diagnostics/discord-live-test.mjs']
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: git fetch --no-tags origin refs/heads/runtime:refs/remotes/origin/runtime
+      - run: git show origin/runtime:status.json > /tmp/grog-runtime.json
+      - name: Send exactly one identified test to the configured JDR salon
+        env:
+          WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_NEWS }}
+        run: node diagnostics/discord-live-test.mjs /tmp/grog-runtime.json
