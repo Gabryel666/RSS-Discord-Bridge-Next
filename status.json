@@ -5412,7 +5412,15 @@
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-28T11:20:13.642Z"
-      }
+      },
+      "manualDeliveries": [
+        {
+          "requestId": "161fcb8b-dd18-49e5-9a9e-3fd4de65e30e",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T11:20:59.957Z"
+        }
+      ]
     },
     {
       "title": "Podcast One Shot N°128 : Donjons et Chatons, la Boite de Découverte",
