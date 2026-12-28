@@ -72,6 +72,39 @@
       "attempts": 1,
       "reason": "Message accepté par Discord.",
       "updatedAt": "2026-12-27T23:42:44.803Z"
+    },
+    "6f667b1c5780d402806c15e8315ab4f38b7f9c0211e4ab4f80b089c12404e132": {
+      "destinationId": "news",
+      "articleKey": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.5.1",
+      "article": {
+        "title": "RSS Discord Bridge Next v0.5.1",
+        "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.5.1",
+        "guid": "github-release:500668494",
+        "imageUrl": null,
+        "description": "Nouvelle version de RSS-Discord-Bridge-Next : v0.5.1.",
+        "publishedAt": "2026-12-28T10:07:48.000Z",
+        "categories": [
+          "version"
+        ],
+        "imageSource": null,
+        "key": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.5.1",
+        "sourceId": "rss-discord-bridge-next-releases",
+        "sourceName": "RSS Discord Bridge Next : nouvelles versions",
+        "observedAt": "2026-12-28T10:29:32.039Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "9fda910b-cbcc-472d-a881-0671aa71dba5",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
     }
   }
 }
