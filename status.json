@@ -1,230 +1,649 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T05:58:47.452Z",
+  "updatedAt": "2026-12-28T09:41:15.283Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
       "feedTitle": "Le Fix",
       "itemCount": 10,
-      "parserVersion": 2,
-      "lastArticleAt": "2026-12-21T06:38:45.000Z"
+      "parserVersion": 3,
+      "lastArticleAt": "2026-12-21T06:38:45.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
+        "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
+        "url:https://lefix.di6dent.fr/archives/la-guerre-du-jeu-chronique-wurm-aventures/",
+        "url:https://lefix.di6dent.fr/archives/fondu-au-noir-vous-escorte/",
+        "url:https://lefix.di6dent.fr/archives/antre-monde-poursuit-son-trek/",
+        "url:https://lefix.di6dent.fr/archives/le-jeu-de-role-a-litteralement-fait-vibrer-le-trianon/",
+        "url:https://lefix.di6dent.fr/archives/manger-les-reich/",
+        "url:https://lefix.di6dent.fr/archives/cest-lundi-cest-gratuit-334/",
+        "url:https://lefix.di6dent.fr/archives/__trashed-2/",
+        "url:https://lefix.di6dent.fr/archives/blade-runner-la-loi-de-la-serie/"
+      ],
+      "imageCount": 10
     },
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": null,
       "lastModified": null,
       "feedTitle": "Guide du Rôliste Galactique : les dernières news du jeu de rôles",
       "itemCount": 40,
-      "parserVersion": 2,
-      "lastArticleAt": "2026-12-27T23:00:00.000Z"
+      "parserVersion": 3,
+      "lastArticleAt": "2026-12-27T23:00:00.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://www.legrog.org/grog/hebdo/28-12-2026",
+        "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
+        "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
+        "url:https://www.legrog.org/jeux/sapa-inca/l-ecole-des-amachaqs-fr",
+        "url:https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruine-compagnon-fr",
+        "url:https://www.legrog.org/jeux/warhammer/4e-edition/empire-en-ruines-fr",
+        "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-1ere-ed-limitee-en",
+        "url:https://www.legrog.org/jeux/7e-mer/cathay/over-troubled-waters-games-of-virtue-en",
+        "url:https://www.legrog.org/jeux/gardiens-de-l-ether",
+        "url:https://www.legrog.org/grog/hebdo/21-12-2026",
+        "url:https://www.legrog.org/jeux/fabula-ultima/atlas-de-natural-fantasy-fr",
+        "url:https://www.legrog.org/jeux/legend-in-the-mist/beaver-kin-en",
+        "url:https://www.legrog.org/biographies/andre-meister",
+        "url:https://www.legrog.org/biographies/andrea-uccio-tarzia",
+        "url:https://www.legrog.org/biographies/giovanni-calore",
+        "url:https://www.legrog.org/biographies/edgar-sanchez-hidalgo",
+        "url:https://www.legrog.org/grog/hebdo/14-12-2026",
+        "url:https://www.legrog.org/jeux/expanse/crew-companion-en",
+        "url:https://www.legrog.org/jeux/typomancie/typomancie-fr",
+        "url:https://www.legrog.org/jeux/warehouse-wizards/warehouse-fr",
+        "url:https://www.legrog.org/jeux/nobi-nobi/steampunk-fr",
+        "url:https://www.legrog.org/jeux/nobi-nobi/cyberpunk-fr",
+        "url:https://www.legrog.org/biographies/gauthier-gred-redon",
+        "url:https://www.legrog.org/biographies/tyler-clark",
+        "url:https://www.legrog.org/biographies/marielle-sarran",
+        "url:https://www.legrog.org/grog/hebdo/07-12-2026",
+        "url:https://www.legrog.org/jeux/susanoo/chronique-des-faits-heroiques-fr",
+        "url:https://www.legrog.org/jeux/ombre-du-seigneur-demon/heritage-du-seigneur-demon-fr",
+        "url:https://www.legrog.org/jeux/susanoo/dit-des-cieux-fr",
+        "url:https://www.legrog.org/jeux/susanoo/susanoo-fr",
+        "url:https://www.legrog.org/jeux/cats/2e-edition/-2eme-ed-de-zh",
+        "url:https://www.legrog.org/informations/actualites/01-12-2026-l-escorte",
+        "url:https://www.legrog.org/grog/hebdo/30-11-2026",
+        "url:https://www.legrog.org/biographies/rachel-quinlan",
+        "url:https://www.legrog.org/jeux/legacy-of-the-crown/grand-royaume-fr",
+        "url:https://www.legrog.org/jeux/legacy-of-the-crown/creatures-rencontres-et-sombres-secrets-fr",
+        "url:https://www.legrog.org/jeux/legacy-of-the-crown/livre-de-regles-fr",
+        "url:https://www.legrog.org/jeux/cyberpunk/red/interface-red-volume-3-fr",
+        "url:https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice",
+        "url:https://www.legrog.org/biographies/cyril-cyroul-rimbaud"
+      ],
+      "imageCount": 40
     },
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
-      "status": "error",
-      "lastSuccess": "2026-12-27T23:41:58.528Z",
-      "error": "HTTP 503",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "error": null,
       "etag": null,
       "lastModified": null,
       "feedTitle": "Romaric Briand",
       "itemCount": 15,
-      "parserVersion": 2,
-      "lastArticleAt": "2026-12-17T12:35:47.000Z"
+      "parserVersion": 3,
+      "lastArticleAt": "2026-12-17T12:35:47.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://www.youtube.com/watch?v=flyqd9ycXtI",
+        "url:https://www.youtube.com/watch?v=P5xptfoaiao",
+        "url:https://www.youtube.com/watch?v=r47PytsI_S0",
+        "url:https://www.youtube.com/watch?v=7l3nst8ZHaw",
+        "url:https://www.youtube.com/watch?v=7f-78SqebqM",
+        "url:https://www.youtube.com/watch?v=f04Lb1qtqJ4",
+        "url:https://www.youtube.com/watch?v=2x4rJAJjwE8",
+        "url:https://www.youtube.com/watch?v=gg6YSIrQzSE",
+        "url:https://www.youtube.com/watch?v=tjcmrlKpRHM",
+        "url:https://www.youtube.com/watch?v=rBJBWK5AMa8",
+        "url:https://www.youtube.com/watch?v=meZNrcX7hyQ",
+        "url:https://www.youtube.com/watch?v=qts5V4jjDZE",
+        "url:https://www.youtube.com/watch?v=bVZWEyQTb-E",
+        "url:https://www.youtube.com/watch?v=BYaYuVH32lQ",
+        "url:https://www.youtube.com/watch?v=p52Lda2R8x8"
+      ],
+      "imageCount": 15
     },
     "csb": {
       "name": "Custom System Builder",
       "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"f43b473b7cfe544f0461514bac6fb515\"",
       "lastModified": null,
       "feedTitle": "Custom System Builder releases",
       "itemCount": 100,
-      "parserVersion": 2,
-      "lastArticleAt": "2026-10-20T13:56:52.000Z"
+      "parserVersion": 3,
+      "lastArticleAt": "2026-10-20T13:56:52.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.0.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.2.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.2.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.1.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.5",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/5.0.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.4",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.8.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.7.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.7",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.6",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.5",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.4",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.6.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.5.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.5.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.4.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.3.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.2.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.1.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.1.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.0.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/4.0.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.5",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.4",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.2.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.1.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/3.0.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.4",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.4.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.3.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.3.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.7",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.6",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.5",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.4",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.2.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.1.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.0.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/2.0.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.7.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.6.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.5.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.4.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.3.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.2.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.1.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.0.1",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/1.0.0",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.9",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.8",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.7",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.6",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.5",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.4",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.3",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.2",
+        "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.1"
+      ],
+      "imageCount": 4
     },
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
       "feedTitle": "Release notes from Agone",
       "itemCount": 10,
-      "lastArticleAt": "2025-09-14T18:04:26.000Z"
+      "lastArticleAt": "2025-09-14T18:04:26.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.3.2",
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.3.1",
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.3.0",
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.6",
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.5",
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.4",
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.3",
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.2",
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.1",
+        "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.0"
+      ],
+      "imageCount": 10
     },
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
       "feedTitle": "Release notes from wallow-wide",
       "itemCount": 5,
-      "lastArticleAt": "2026-05-10T10:01:33.000Z"
+      "lastArticleAt": "2026-05-10T10:01:33.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.4",
+        "url:https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.3",
+        "url:https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.2",
+        "url:https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.1",
+        "url:https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.0"
+      ],
+      "imageCount": 5
     },
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
       "feedTitle": "Release notes from expanse-ui",
       "itemCount": 10,
-      "lastArticleAt": "2025-11-23T12:02:12.000Z"
+      "lastArticleAt": "2025-11-23T12:02:12.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.2",
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.1",
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.0",
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.1.3",
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.1.2",
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.1.1",
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.1.0",
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.3",
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.2",
+        "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.1"
+      ],
+      "imageCount": 10
     },
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
       "feedTitle": "Release notes from dune2d20",
       "itemCount": 6,
-      "lastArticleAt": "2026-05-20T20:28:06.000Z"
+      "lastArticleAt": "2026-05-20T20:28:06.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.3",
+        "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.1",
+        "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.0",
+        "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.2",
+        "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1b",
+        "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1"
+      ],
+      "imageCount": 6
     },
     "fvt-systeme-vampire-5ed": {
       "name": "Système Vampire 5ed",
       "url": "https://github.com/WoD5E-Developers/wod5e/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"0ed70f890612f940e656283ecbfa19dc\"",
       "lastModified": null,
       "feedTitle": "Release notes from wod5e",
       "itemCount": 10,
-      "lastArticleAt": "2026-10-30T06:28:15.000Z"
+      "lastArticleAt": "2026-10-30T06:28:15.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.29",
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.28",
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.27",
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.26",
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.25",
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.24",
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.23",
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.22",
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.21",
+        "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.20"
+      ],
+      "imageCount": 10
     },
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
       "feedTitle": "l5r4 releases",
       "itemCount": 79,
-      "lastArticleAt": "2026-12-09T10:55:17.000Z"
+      "lastArticleAt": "2026-12-09T10:55:17.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.4.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.3.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.3.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.2.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.1.2",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.1.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.1.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.0.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.18",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.17",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.16",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.15",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.14",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.13",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.12",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.11",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.10",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.9",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.8",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.7",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.6",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.5",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.4",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.3",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.2",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.5",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.4",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.3",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.2",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/2.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/1.5",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/1.4",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/1.3",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/1.2",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/1.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/1.0.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/1.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.21.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.21",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.20",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.19",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.18.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.18",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.17",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.16.2",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.16.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.15",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.14.3",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.14.2",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.14.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.14.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.13.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.13.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.12.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.11.8",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.11.7",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.10.7",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.10.6",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.9.6",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.9.5",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.9.4",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.9.3",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.9.2",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.9.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.9.0",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.8.9",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.8.8",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.8.7",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.8.6",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.8.5",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.8.4",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.8.3",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.8.2",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.8.1",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.7.9",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.7.8",
+        "url:https://gitlab.com/team-l5r4/l5r4/-/releases/0.7.7"
+      ],
+      "imageCount": 0
     },
     "fvt-systeme-shadowrun-6": {
       "name": "Système Shadowrun 6",
       "url": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"e5700f4b8c1d4013dc69745ba5611d43\"",
       "lastModified": null,
       "feedTitle": "Release notes from foundry-shadowrun6-eden",
       "itemCount": 10,
-      "lastArticleAt": "2026-10-04T18:30:27.000Z"
+      "lastArticleAt": "2026-10-04T18:30:27.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.11",
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.10",
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.9",
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.8",
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.7",
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.6",
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.5",
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.4",
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.3",
+        "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.2"
+      ],
+      "imageCount": 10
     },
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
       "feedTitle": "Release notes from foundry-penombre",
       "itemCount": 10,
-      "lastArticleAt": "2026-11-09T20:45:30.000Z"
+      "lastArticleAt": "2026-11-09T20:45:30.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/2.0.1",
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/2.0.0",
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.4",
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.3",
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.2",
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.1",
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.0",
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.2",
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.1",
+        "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.0"
+      ],
+      "imageCount": 10
     },
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
       "feedTitle": "Release notes from Gab-SRA2-Enhancements",
       "itemCount": 10,
-      "lastArticleAt": "2026-08-01T07:52:47.000Z"
+      "lastArticleAt": "2026-08-01T07:52:47.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.3.2",
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.3.1",
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.3.0",
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.10",
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.9",
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.8",
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.7",
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.6",
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.5",
+        "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.4"
+      ],
+      "imageCount": 10
     },
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
       "feedTitle": "Release notes from sra2",
       "itemCount": 10,
-      "lastArticleAt": "2026-12-18T09:04:26.000Z"
+      "lastArticleAt": "2026-12-18T09:04:26.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.6.0",
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.5.0",
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.4.2",
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.4.1",
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.4.0",
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.3",
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.2",
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.1",
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.0",
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.2.0"
+      ],
+      "imageCount": 10
     },
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
-      "status": "error",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-27T23:41:58.528Z",
-      "error": "HTTP 503",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "status": "ok",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "error": null,
       "etag": null,
       "lastModified": null,
       "feedTitle": "Carter Foundry VTT",
       "itemCount": 15,
-      "lastArticleAt": "2026-12-13T15:26:59.000Z"
+      "lastArticleAt": "2026-12-13T15:26:59.000Z",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [
+        "url:https://www.youtube.com/watch?v=PtZ0LSutAgw",
+        "url:https://www.youtube.com/watch?v=OqqwxestQWU",
+        "url:https://www.youtube.com/watch?v=Nd7oLse1iWE",
+        "url:https://www.youtube.com/watch?v=-yh4dAM04XI",
+        "url:https://www.youtube.com/watch?v=4RU-wzw1fJA",
+        "url:https://www.youtube.com/watch?v=vpEprsJBdQk",
+        "url:https://www.youtube.com/watch?v=DWfNc-Uw0SE",
+        "url:https://www.youtube.com/watch?v=FPoVdv6bq6Y",
+        "url:https://www.youtube.com/watch?v=GfEH5v8B4xM",
+        "url:https://www.youtube.com/watch?v=2A740PnKJfI",
+        "url:https://www.youtube.com/watch?v=rxSx0lI-JTs",
+        "url:https://www.youtube.com/watch?v=YZue4NJIepY",
+        "url:https://www.youtube.com/watch?v=pVKFCXCD6eE",
+        "url:https://www.youtube.com/watch?v=lK2B42kefsE",
+        "url:https://www.youtube.com/watch?v=S11Larbyp0Q"
+      ],
+      "imageCount": 15
     },
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T05:58:47.452Z",
+      "lastCheck": "2026-12-28T09:41:15.283Z",
       "status": "ok",
-      "parserVersion": 2,
-      "lastSuccess": "2026-12-28T05:58:47.452Z",
+      "parserVersion": 3,
+      "lastSuccess": "2026-12-28T09:41:15.283Z",
       "error": null,
-      "etag": "\"90eb38ac3a71f260116315c4655e43e1b15a14f348f8e44939c4cbf6f08729b1\"",
+      "etag": "\"07d2c3c24163a1503f300d68f4932033f977ad50e78969d6fa0228a3333d0114\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 0,
-      "lastArticleAt": null
+      "lastArticleAt": null,
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
+      "feedKeys": [],
+      "imageCount": 0
     }
   },
   "articles": [
@@ -250,7 +669,8 @@
           "deliveryStatus": "sent",
           "deliveryReason": "Message accepté par Discord."
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "World of Warcraft - DM's screen",
@@ -274,7 +694,8 @@
           "deliveryStatus": "sent",
           "deliveryReason": "Message accepté par Discord."
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Arcana Unleashed Map Pack",
@@ -298,7 +719,8 @@
           "deliveryStatus": "sent",
           "deliveryReason": "Message accepté par Discord."
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "L'École des Amachaqs",
@@ -322,7 +744,8 @@
           "deliveryStatus": "sent",
           "deliveryReason": "Message accepté par Discord."
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Compagnon",
@@ -346,7 +769,8 @@
           "deliveryStatus": "sent",
           "deliveryReason": "Message accepté par Discord."
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Empire en Ruines (L')",
@@ -370,7 +794,8 @@
           "deliveryStatus": "sent",
           "deliveryReason": "Message accepté par Discord."
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "World of Warcraft",
@@ -394,7 +819,8 @@
           "deliveryStatus": "sent",
           "deliveryReason": "Message accepté par Discord."
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Over Troubled Waters – Games of Virtue",
@@ -418,7 +844,8 @@
           "deliveryStatus": "sent",
           "deliveryReason": "Message accepté par Discord."
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Les Gardiens de l’Éther : Doucement la lumière revient, et sous les sapins, s’entendent les chuchotements des Gardiens",
@@ -442,7 +869,8 @@
           "deliveryStatus": "sent",
           "deliveryReason": "Message accepté par Discord."
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Slugblaster",
@@ -530,7 +958,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "L5R4 3.4.0",
@@ -552,7 +981,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:41:15.283Z"
     },
     {
       "title": "Foundry VTT Cthulhu Hack Mort",
@@ -574,7 +1004,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Shadowrun Anarchy 2 v14.5.0",
@@ -684,7 +1115,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Présentation du module Quick Walls sur Foundry VTT",
@@ -706,7 +1138,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "2.0.1",
@@ -750,7 +1183,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "2.0.0",
@@ -816,7 +1250,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Tutoriel : Montée de version sur Foundry VTT (new)",
@@ -838,7 +1273,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Présentation du module Light Sources sur Foundry VTT",
@@ -860,7 +1296,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "release-4.0.11",
@@ -926,7 +1363,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Présentation du module Dynamic Table Manager sur Foundry VTT",
@@ -948,7 +1386,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "1.8.4",
@@ -1058,7 +1497,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:41:15.283Z"
     },
     {
       "title": "1.8.2",
@@ -1102,7 +1542,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "L5R4 3.3.0",
@@ -1124,7 +1565,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:41:15.283Z"
     },
     {
       "title": "Module Storyframe sur Foundry VTT",
@@ -1146,7 +1588,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "Shadowrun Anarchy 2 v14.3.3",
@@ -1256,7 +1699,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "L5R4 3.2.0",
@@ -1278,7 +1722,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:41:15.283Z"
     },
     {
       "title": "L5R4 3.1.2",
@@ -1520,7 +1965,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "5.3.26 Release",
@@ -1630,7 +2076,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "feed"
     },
     {
       "title": "v14.3.2",
@@ -4363,7 +4810,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/LesAutres_couv.webp"
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/LesAutres_couv.webp",
+      "imageSource": "feed"
     },
     {
       "title": "Hebdo du 21 décembre 2026",
@@ -4385,7 +4833,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Atlas de Natural Fantasy",
@@ -4407,7 +4856,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11563.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11563.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Beaver Kin",
@@ -4429,7 +4879,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11569.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11569.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "André Meister",
@@ -4451,7 +4902,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11572.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11572.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Andrea Tarzia",
@@ -4473,7 +4925,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11571.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11571.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Participafix du samedi 19 décembre 2026",
@@ -4499,7 +4952,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/Participafix_ReplicantRebellion.webp"
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/Participafix_ReplicantRebellion.webp",
+      "imageSource": "feed"
     },
     {
       "title": "La Guerre du Jeu [chronique Würm Aventures]",
@@ -4527,7 +4981,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/IMG_20261130_105339.jpg"
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/IMG_20261130_105339.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Fondu au Noir vous escorte en Al-Namrod",
@@ -4553,7 +5008,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://media.ulule.com/presales/8/8/8/3/2/2/223888/l-escorte-version-finale-internet.2bfwYc2v9u.jpg"
+      "imageUrl": "https://media.ulule.com/presales/8/8/8/3/2/2/223888/l-escorte-version-finale-internet.2bfwYc2v9u.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Podcast One Shot N°128 : Donjons et Chatons, la Boite de Découverte",
@@ -4575,7 +5031,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i3.ytimg.com/vi/flyqd9ycXtI/hqdefault.jpg"
+      "imageUrl": "https://i3.ytimg.com/vi/flyqd9ycXtI/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Antre Monde poursuit son Trek",
@@ -4601,7 +5058,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/star-trek-especes.jpg"
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/star-trek-especes.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Giovanni Calore",
@@ -4623,7 +5081,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11566.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11566.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Edgar Sánchez Hidalgo",
@@ -4645,7 +5104,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11565.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11565.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Le jeu de rôle a (littéralement) fait vibrer le Trianon",
@@ -4671,7 +5131,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/roleNplay_trianon_83.webp"
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/roleNplay_trianon_83.webp",
+      "imageSource": "feed"
     },
     {
       "title": "Manger les Reich",
@@ -4697,7 +5158,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/01/EatTheReich_couv.webp"
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/01/EatTheReich_couv.webp",
+      "imageSource": "feed"
     },
     {
       "title": "C’est Lundi, c’est… gratuit !",
@@ -4727,7 +5189,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/jee-mork-borg.jpg"
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/jee-mork-borg.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Hebdo du 14 décembre 2026",
@@ -4749,7 +5212,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Crew Companion",
@@ -4771,7 +5235,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11558.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11558.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Typomancie",
@@ -4793,7 +5258,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11536.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11536.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Warehouse Wizards",
@@ -4815,7 +5281,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11555.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11555.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Steampunk",
@@ -4837,7 +5304,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11554.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11554.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Cyberpunk",
@@ -4859,7 +5327,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11553.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11553.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Gauthier Redon",
@@ -4881,7 +5350,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11560.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11560.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Arkéos est-il le jeu qui va vous repulper ? (chronique – 2ème épisode)",
@@ -4909,7 +5379,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/IMG_20261130_105202.jpg"
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/IMG_20261130_105202.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Blade Runner, la loi de la série",
@@ -4935,7 +5406,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/blade-runner-2099-1024x768.jpg"
+      "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/blade-runner-2099-1024x768.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "LiveTwitch n°36 : Sérial Râlistes, épisode 3",
@@ -4957,7 +5429,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i1.ytimg.com/vi/P5xptfoaiao/hqdefault.jpg"
+      "imageUrl": "https://i1.ytimg.com/vi/P5xptfoaiao/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Tyler Clark",
@@ -4979,7 +5452,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11557.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11557.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Podcast ADN N°35 : L'Ecoterroriste, Andreas Malm ou la question de la violence (Partie 3)",
@@ -5001,7 +5475,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i3.ytimg.com/vi/r47PytsI_S0/hqdefault.jpg"
+      "imageUrl": "https://i3.ytimg.com/vi/r47PytsI_S0/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Marielle Sarran",
@@ -5023,7 +5498,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11556.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11556.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Podcast ADN N°35 : L'Ecoterroriste, Andreas Malm ou la question de la violence (Partie 2)",
@@ -5045,7 +5521,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i4.ytimg.com/vi/7l3nst8ZHaw/hqdefault.jpg"
+      "imageUrl": "https://i4.ytimg.com/vi/7l3nst8ZHaw/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Podcast ADN N°35 : L'Ecoterroriste, Andreas Malm ou la question de la violence (Partie 1)",
@@ -5067,7 +5544,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i4.ytimg.com/vi/7f-78SqebqM/hqdefault.jpg"
+      "imageUrl": "https://i4.ytimg.com/vi/7f-78SqebqM/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Hebdo du 7 décembre 2026",
@@ -5089,7 +5567,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Chronique des Faits Héroïques",
@@ -5111,7 +5590,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11540.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11540.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Héritage du Seigneur Démon",
@@ -5133,7 +5613,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11550.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11550.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Dit des Cieux (Le)",
@@ -5155,7 +5636,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11528.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11528.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Susanoo",
@@ -5177,7 +5659,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11552.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11552.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Feuillets d’Initiation",
@@ -5243,7 +5726,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i3.ytimg.com/vi/f04Lb1qtqJ4/hqdefault.jpg"
+      "imageUrl": "https://i3.ytimg.com/vi/f04Lb1qtqJ4/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "猫 !",
@@ -5265,7 +5749,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11547.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11547.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "L’Escorte",
@@ -5287,7 +5772,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11545.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11545.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Hebdo du 30 novembre 2026",
@@ -5309,7 +5795,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/category/5.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Rachel Quinlan",
@@ -5331,7 +5818,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11526.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11526.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Le Grand Royaume",
@@ -5353,7 +5841,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11525.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11525.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Créatures, Rencontres et Sombres Secrets",
@@ -5375,7 +5864,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11524.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11524.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Legacy of the Crown",
@@ -5397,7 +5887,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11523.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11523.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Interface Red - Volume 3",
@@ -5419,7 +5910,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11521.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11521.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Pumpkin Spice",
@@ -5441,7 +5933,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11520.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11520.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Cyroul",
@@ -5463,7 +5956,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11519.jpg"
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11519.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Nephilim - Syllabaire d’Alcyone",
@@ -5639,7 +6133,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i3.ytimg.com/vi/2x4rJAJjwE8/hqdefault.jpg"
+      "imageUrl": "https://i3.ytimg.com/vi/2x4rJAJjwE8/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "LiveTwitch Sérial Râlistes n°02 : Dix ans de Mêmes sur le Jeu de Rôle !",
@@ -5661,7 +6156,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i4.ytimg.com/vi/gg6YSIrQzSE/hqdefault.jpg"
+      "imageUrl": "https://i4.ytimg.com/vi/gg6YSIrQzSE/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "LiveTwitch n°33 : Le système est-il plus important que le Maitre du Jeu d'une partie de jeu de rôle?",
@@ -5683,7 +6179,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i1.ytimg.com/vi/tjcmrlKpRHM/hqdefault.jpg"
+      "imageUrl": "https://i1.ytimg.com/vi/tjcmrlKpRHM/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "LiveTwitch Sérial Râlistes n°01 : Dix ans de Mêmes sur le Jeu de Rôle !",
@@ -5705,7 +6202,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i3.ytimg.com/vi/rBJBWK5AMa8/hqdefault.jpg"
+      "imageUrl": "https://i3.ytimg.com/vi/rBJBWK5AMa8/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "6.1.2",
@@ -5726,7 +6224,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:41:15.283Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "6.1.1",
@@ -5747,7 +6248,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:41:15.283Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "6.1.0",
@@ -5768,7 +6272,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:41:15.283Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "Podcast \"Bonus\" N°29 : A quels jeux de société a-t-on joué cet été ?",
@@ -5790,7 +6297,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i2.ytimg.com/vi/meZNrcX7hyQ/hqdefault.jpg"
+      "imageUrl": "https://i2.ytimg.com/vi/meZNrcX7hyQ/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "LiveTwitch n°31 : Entretien avec Benjamin Martin, ludo-pédagogie et OrigaEMI, des Cocottes au CLEMI",
@@ -5812,7 +6320,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i2.ytimg.com/vi/qts5V4jjDZE/hqdefault.jpg"
+      "imageUrl": "https://i2.ytimg.com/vi/qts5V4jjDZE/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Podcast \"Bonus\" N°28 : Discussion IA, avec Darky, partie 2",
@@ -5834,7 +6343,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i3.ytimg.com/vi/bVZWEyQTb-E/hqdefault.jpg"
+      "imageUrl": "https://i3.ytimg.com/vi/bVZWEyQTb-E/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Podcast \"Bonus\" N°28 : Discussion IA, avec Darky, partie 1",
@@ -5856,7 +6366,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i3.ytimg.com/vi/BYaYuVH32lQ/hqdefault.jpg"
+      "imageUrl": "https://i3.ytimg.com/vi/BYaYuVH32lQ/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "Podcast Playtest N°37 : La Pacte des Heros, d'Antoine Morgenthaler",
@@ -5878,7 +6389,8 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://i1.ytimg.com/vi/p52Lda2R8x8/hqdefault.jpg"
+      "imageUrl": "https://i1.ytimg.com/vi/p52Lda2R8x8/hqdefault.jpg",
+      "imageSource": "feed"
     },
     {
       "title": "6.0.2",
@@ -5899,7 +6411,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:41:15.283Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "6.0.1",
@@ -7923,6 +8438,6 @@
     "newArticles": 0,
     "stored": 351,
     "active": 16,
-    "errors": 2
+    "errors": 0
   }
 }
