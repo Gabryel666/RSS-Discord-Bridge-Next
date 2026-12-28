@@ -264,12 +264,6 @@
       "enabled": true
     },
     {
-      "id": "audio",
-      "name": "#podcasts",
-      "secretName": "DISCORD_WEBHOOK_PODCASTS",
-      "enabled": true
-    },
-    {
       "id": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
       "name": "🔹𝖮𝗎𝗍𝗂𝗅𝗌",
       "secretName": "DISCORD_WEBHOOK_A98498D217D34FC98BF74BDB848A1BA6",
@@ -315,20 +309,6 @@
         "alpha",
         "nightly"
       ],
-      "publishSince": "2026-12-24T10:55:42.125Z"
-    },
-    {
-      "id": "0080fefb-3ad1-4b84-b7a2-3c5ebbad6cd5",
-      "name": "Podcasts → #podcasts",
-      "collectionIds": [
-        "podcasts"
-      ],
-      "sourceIds": [],
-      "destinationId": "audio",
-      "mode": "auto",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
       "publishSince": "2026-12-24T10:55:42.125Z"
     },
     {
