@@ -10,7 +10,7 @@
 
 [![Aperçu web](https://img.shields.io/badge/APER%C3%87U_WEB-24352b?style=flat-square&logo=rss)](https://gabryel666.github.io/RSS-Discord-Bridge-Next/)
 
-[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.6.5-41634f)
+[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.6.6-41634f)
 
 [**Consulter l’aperçu web**](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) · [Documentation et code](https://github.com/Gabryel666/RSS-Discord-Bridge-Next) · [English ↓](#english)
 
@@ -19,7 +19,7 @@
 ---
 
 > [!NOTE]
-> **Version 0.6.5.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
+> **Version 0.6.6.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
 
 ## Votre veille, simplement
 
@@ -27,7 +27,7 @@
 |:---|:---|:---|
 | Ajoutez vos flux RSS, Atom, vidéos et releases. Choisissez leurs collections et salons Discord directement depuis Actions. | Consultez les articles réellement collectés, leurs images, leurs liens et leurs destinations et états de diffusion. | Configurez les collections, leurs modèles Discord et les webhooks protégés par GitHub Secrets. |
 
-- Les collections regroupent les destinations et la fréquence de collecte (12 h et 24 h incluses). Les flux sans collection conservent leurs réglages individuels. La cadence globale des GitHub Actions reste réglée dans le workflow.
+- Les collections regroupent les destinations et la fréquence de collecte (12 h et 24 h incluses). Les flux sans collection conservent leurs réglages individuels. La cadence globale des GitHub Actions reste réglée dans le workflow, mais chaque flux n’est interrogé que lorsqu’il est arrivé à échéance.
 - Sources actives, date du dernier article et diagnostic de collecte : dernier succès, erreurs consécutives, nombre d’articles illustrés et relance manuelle.
 - Illustrations : récupération RSS/Atom puis métadonnées publiques des pages (12 recherches supplémentaires maximum par collecte, désactivable par flux). Les sites protégés ne sont pas contournés.
 - Atelier Discord par collection : carte moderne Components V2 ou embed classique, aperçu avec un article réel, couleur, préfixe, source en haut ou en bas, pied de page, longueur de résumé, catégories, date et disposition de l’illustration.
@@ -58,7 +58,7 @@ Le journal est public si le dépôt l'est ; il ne contient ni jeton ni URL de we
 
 ## Suivre les versions de ce dépôt
 
-Ajoutez `https://github.com/<propriétaire>/<dépôt>/releases.atom` comme flux pour le dépôt qui héberge votre collecteur. GitHub Actions utilise son accès interne pour lire ses propres versions, même en dépôt privé. Les autres flux restent publics et ne reçoivent jamais ce jeton. Lorsqu’une version GitHub est publiée, le collecteur la détecte ; il transmet le nom de la version et le lien, sans recopier les notes potentiellement privées. Un premier relevé établit l’historique ; les versions suivantes sont envoyées aux salons sélectionnés, si les envois sont actifs.
+Ajoutez `https://github.com/<propriétaire>/<dépôt>/releases.atom` comme flux pour le dépôt qui héberge votre collecteur. GitHub Actions utilise son accès interne pour lire ses propres versions, même en dépôt privé. Les autres flux restent publics et ne reçoivent jamais ce jeton. Lors du prochain relevé prévu par la fréquence du flux, le collecteur détecte les nouvelles versions GitHub ; il transmet le nom de la version et le lien, sans recopier les notes potentiellement privées. Un premier relevé établit l’historique ; les versions suivantes sont envoyées aux salons sélectionnés, si les envois sont actifs.
 
 ## Aperçu web et configuration initiale
 
@@ -129,3 +129,7 @@ RSS Discord Bridge Next is an open-source GitHub-only RSS-to-Discord manager wit
 ### Filtres éditoriaux
 
 Dans **Flux RSS → Modifier → Filtres**, sélectionnez les catégories détectées ou saisissez leurs noms (un par ligne). Une inclusion exige au moins une catégorie sélectionnée ; les exclusions de catégorie et d’adresse sont prioritaires, y compris lors d’un envoi manuel. Dans **Paramètres → Collections → Diffusion**, les filtres de contenu s’appliquent aux envois automatiques des salons. Les articles exclus apparaissent en gris dans Publications, avec leur motif et leur statut d’envoi historique. Un envoi forcé peut contourner le filtre du salon, mais pas un blocage individuel ou un filtre du flux.
+
+### Cadence de collecte
+
+Les passages automatiques de GitHub ne déclenchent plus une interrogation systématique. La fréquence de la collection (ou du flux sans collection) est calculée depuis sa dernière vérification. Les publications de releases et les modifications du code ne déclenchent pas de collecte supplémentaire ; modifier la configuration permet uniquement d’interroger les flux arrivés à échéance, nouveaux ou dont l’adresse a changé. Le diagnostic indique la prochaine échéance, à laquelle le passage GitHub suivant pourra collecter le flux. **Actualiser le journal** relit uniquement les résultats. Pour une exception volontaire, utilisez **Flux RSS → Diagnostic → Collecter ce flux maintenant**, ou l’action GitHub manuelle avec l’option force activée. Les filtres et les réglages Discord restent applicables.
