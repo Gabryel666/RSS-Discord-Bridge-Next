@@ -1,0 +1,20 @@
+name: Verify already-sent Grog media (read only)
+on:
+  push:
+    branches: ['diagnostic/grog-images-20261228']
+    paths: ['diagnostics/verify-discord-media.mjs']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-slim
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Fetch the existing test message and verify the Discord-hosted image
+        env:
+          WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_NEWS }}
+        run: node diagnostics/verify-discord-media.mjs
