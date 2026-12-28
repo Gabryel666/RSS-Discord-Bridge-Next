@@ -815,7 +815,12 @@
           "deliveryReason": "Message accepté par Discord."
         }
       ],
-      "imageSource": "feed"
+      "imageSource": "feed",
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T12:40:10.558Z"
+      }
     },
     {
       "title": "World of Warcraft - DM's screen",
