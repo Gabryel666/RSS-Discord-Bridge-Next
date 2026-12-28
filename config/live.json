@@ -46,13 +46,34 @@
       "id": "foundry",
       "name": "Foundry VTT",
       "style": {
-        "format": "embed",
+        "format": "components",
         "color": "#7264a8",
         "prefix": "",
-        "showSource": true,
-        "showDescription": true,
-        "showDate": true,
-        "showImage": true
+        "showSource": false,
+        "showDescription": false,
+        "showDate": false,
+        "showImage": true,
+        "imageLayout": "wide",
+        "imageDeliveryMode": "attachment",
+        "sourcePlacement": "footer",
+        "footerText": "",
+        "descriptionLimit": 1200,
+        "linkTitle": true,
+        "showCategories": false,
+        "headerText": " {{source}} - {{date}}",
+        "webhookName": "",
+        "webhookAvatar": "",
+        "authorIcon": "",
+        "footerIcon": "",
+        "thumbnailUrl": "",
+        "showButton": false,
+        "buttonLabel": "Lire l’article",
+        "separator": true,
+        "separatorSpacing": "small",
+        "imageSpoiler": false,
+        "silent": true,
+        "titleSize": "normal",
+        "customFields": []
       },
       "intervalMinutes": 30
     },
@@ -294,8 +315,24 @@
       "match": "any"
     },
     {
-      "id": "d3cb61ca-37a8-4693-ba16-a131e95b0a0f",
-      "name": "Foundry VTT → #foundry",
+      "id": "0958d39b-6135-4a02-8745-6ad43dc7afa9",
+      "name": "Jeux de rôle → #actualites-jdr",
+      "collectionIds": [
+        "jdr"
+      ],
+      "sourceIds": [],
+      "destinationId": "news",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z",
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "4c17ce5a-e303-428d-9c16-59d5a3ce69e0",
+      "name": "Foundry VTT → 🔹𝖥𝗈𝗎𝗇𝖽𝗋𝗒",
       "collectionIds": [
         "foundry"
       ],
@@ -309,20 +346,6 @@
         "alpha",
         "nightly"
       ],
-      "publishSince": "2026-12-24T10:55:42.125Z"
-    },
-    {
-      "id": "0958d39b-6135-4a02-8745-6ad43dc7afa9",
-      "name": "Jeux de rôle → #actualites-jdr",
-      "collectionIds": [
-        "jdr"
-      ],
-      "sourceIds": [],
-      "destinationId": "news",
-      "mode": "auto",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
       "publishSince": "2026-12-24T10:55:42.125Z",
       "field": "title",
       "match": "any"
