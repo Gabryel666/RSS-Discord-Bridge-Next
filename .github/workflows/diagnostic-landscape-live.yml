@@ -1,0 +1,26 @@
+name: Live Grog landscape test (one message, no release)
+on:
+  push:
+    branches: ['diagnostic/grog-image-quality']
+    paths: ['diagnostics/send-grog-landscape.mjs']
+permissions:
+  contents: read
+jobs:
+  send:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: |
+          git fetch --no-tags origin refs/heads/runtime:refs/remotes/origin/runtime refs/heads/main:refs/remotes/origin/main
+          git show origin/runtime:status.json > /tmp/grog-runtime.json
+          git show origin/main:config/live.json > /tmp/grog-config.json
+      - name: Send the authorized landscape test
+        env:
+          WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_NEWS }}
+        run: node diagnostics/send-grog-landscape.mjs
