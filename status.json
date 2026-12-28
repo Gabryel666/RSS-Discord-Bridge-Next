@@ -686,8 +686,9 @@
           "ruleId": "9fda910b-cbcc-472d-a881-0671aa71dba5",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
       ]
     },
