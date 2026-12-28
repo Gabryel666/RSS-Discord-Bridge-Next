@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:36:58.548Z",
+  "updatedAt": "2026-12-28T14:37:43.522Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -130,10 +130,10 @@
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -160,10 +160,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -185,10 +185,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -216,10 +216,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -242,10 +242,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -342,10 +342,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -373,10 +373,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -404,10 +404,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -435,10 +435,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -470,12 +470,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
-      "etag": "W/\"95f276e3976351b878dacecd96fe56f9581c14c4e1dff57f596a75348f4a3d68\"",
+      "etag": "W/\"0f5bba3340853db18d3d0747b9c51dc199990e22b37ad240b9e2ed5aa6c08dd9\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 6,
@@ -497,10 +497,10 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
@@ -545,10 +545,10 @@
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
       "name": "Korben",
       "url": "https://korben.info/categories/intelligence-artificielle/feed",
-      "lastCheck": "2026-12-28T14:36:58.548Z",
+      "lastCheck": "2026-12-28T14:37:43.522Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:36:58.548Z",
+      "lastSuccess": "2026-12-28T14:37:43.522Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
@@ -674,7 +674,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:37:43.522Z"
+      }
     },
     {
       "title": "5 minutes d'IA pour faire douter tonton Je-sais-tout",
@@ -1047,7 +1052,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:37:43.522Z"
+      }
     },
     {
       "title": "The Seven Enchantments gratuit sur Epic Games",
@@ -1072,7 +1082,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:37:43.522Z"
+      }
     },
     {
       "title": "Calico gratuit sur Epic Games",
@@ -1763,7 +1778,12 @@
           "imageDelivery": "attached",
           "reason": "Article envoyé manuellement."
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:37:43.522Z"
+      }
     },
     {
       "title": "RSS Discord Bridge Next v0.6.1",
