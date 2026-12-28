@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:37:31.658Z",
+  "updatedAt": "2026-12-28T15:46:54.709Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -608,41 +608,340 @@
     },
     "01a27a57-e2cf-47e1-88d7-d10e273dd126": {
       "name": "Renaud Dekode",
-      "url": "https://www.youtube.com/@RenaudDekode",
-      "lastCheck": "2026-12-28T15:37:31.658Z",
+      "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
+      "lastCheck": "2026-12-28T15:46:54.709Z",
       "status": "ok",
-      "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOWu-2h4IpoEjhsRlTuesFg",
+      "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T15:37:31.658Z",
+      "lastSuccess": "2026-12-28T15:46:54.709Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
       "lastModified": null,
-      "feedTitle": "Renaud Dékode",
+      "feedTitle": "Les actus web, digital, IA, tech de Renaud Dékode.",
       "itemCount": 15,
-      "lastArticleAt": "2026-12-23T12:58:21.000Z",
+      "lastArticleAt": "2026-12-18T15:41:59.000Z",
       "feedKeys": [
-        "url:https://www.youtube.com/shorts/LCUyyGUd3BU",
-        "url:https://www.youtube.com/shorts/xX-O_3LyP5A",
-        "url:https://www.youtube.com/shorts/5n2wb6I4Umc",
-        "url:https://www.youtube.com/shorts/ctPDqswpv94",
         "url:https://www.youtube.com/watch?v=_Q7FWlzGvDY",
-        "url:https://www.youtube.com/watch?v=X7pLgk1Guzw",
-        "url:https://www.youtube.com/shorts/AVvRAJAvFAc",
-        "url:https://www.youtube.com/watch?v=syzZXsfLRUk",
-        "url:https://www.youtube.com/shorts/TAFX0F7Kedg",
-        "url:https://www.youtube.com/shorts/PLtaLHJSWvk",
         "url:https://www.youtube.com/watch?v=4Ml95Jq5GJc",
-        "url:https://www.youtube.com/watch?v=offS93rtUR0",
-        "url:https://www.youtube.com/shorts/hcwYgoAQ78k",
-        "url:https://www.youtube.com/shorts/uwlJ_aBY7k8",
-        "url:https://www.youtube.com/shorts/THW3Fd0HKl4"
+        "url:https://www.youtube.com/watch?v=jzzH7I8S37w",
+        "url:https://www.youtube.com/watch?v=m58RJ8GeCRA",
+        "url:https://www.youtube.com/watch?v=RkcBxGQNXGg",
+        "url:https://www.youtube.com/watch?v=K_oUIjowRo4",
+        "url:https://www.youtube.com/watch?v=puMLKVZ6rHE",
+        "url:https://www.youtube.com/watch?v=dQZegF9gWj8",
+        "url:https://www.youtube.com/watch?v=_jaXxh0xFHU",
+        "url:https://www.youtube.com/watch?v=wHrHXtnIgfE",
+        "url:https://www.youtube.com/watch?v=udvi2dMXExg",
+        "url:https://www.youtube.com/watch?v=NzzmiwHbURA",
+        "url:https://www.youtube.com/watch?v=dARnVjQHIew",
+        "url:https://www.youtube.com/watch?v=ZNFT0unnZ1M",
+        "url:https://www.youtube.com/watch?v=BrypNsD3Axs"
       ],
       "imageCount": 15
     }
   },
   "articles": [
+    {
+      "title": "GPT-6.3 Astra, l'IA dingue qui bosse seule 24h !",
+      "link": "https://www.youtube.com/watch?v=jzzH7I8S37w",
+      "guid": "yt:video:jzzH7I8S37w",
+      "imageUrl": "https://i3.ytimg.com/vi/jzzH7I8S37w/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-14T15:16:41.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=jzzH7I8S37w",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Google et Anthropic s'y mettent : votre prochain collègue est une IA !",
+      "link": "https://www.youtube.com/watch?v=m58RJ8GeCRA",
+      "guid": "yt:video:m58RJ8GeCRA",
+      "imageUrl": "https://i2.ytimg.com/vi/m58RJ8GeCRA/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-11T15:13:45.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=m58RJ8GeCRA",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Muse est en France, Nano banana bluffe, Jensen avoue : dingueries IA",
+      "link": "https://www.youtube.com/watch?v=RkcBxGQNXGg",
+      "guid": "yt:video:RkcBxGQNXGg",
+      "imageUrl": "https://i3.ytimg.com/vi/RkcBxGQNXGg/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-09T15:05:57.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=RkcBxGQNXGg",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Google fixe une DATE, même la NSA a peur de l'IA !",
+      "link": "https://www.youtube.com/watch?v=K_oUIjowRo4",
+      "guid": "yt:video:K_oUIjowRo4",
+      "imageUrl": "https://i4.ytimg.com/vi/K_oUIjowRo4/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-07T15:29:00.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=K_oUIjowRo4",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Les Dots d'OpenAI sont là... et c'est loin d'être le plus dingue",
+      "link": "https://www.youtube.com/watch?v=puMLKVZ6rHE",
+      "guid": "yt:video:puMLKVZ6rHE",
+      "imageUrl": "https://i1.ytimg.com/vi/puMLKVZ6rHE/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-04T15:27:18.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=puMLKVZ6rHE",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Ca y est, l'IA se met en Pause ! Le moment est fou",
+      "link": "https://www.youtube.com/watch?v=dQZegF9gWj8",
+      "guid": "yt:video:dQZegF9gWj8",
+      "imageUrl": "https://i1.ytimg.com/vi/dQZegF9gWj8/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-02T14:46:01.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=dQZegF9gWj8",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Le remplacement par l'IA est-il encore un choix ?",
+      "link": "https://www.youtube.com/watch?v=_jaXxh0xFHU",
+      "guid": "yt:video:_jaXxh0xFHU",
+      "imageUrl": "https://i4.ytimg.com/vi/_jaXxh0xFHU/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-11-30T14:39:29.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=_jaXxh0xFHU",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "On arrive déjà à la fin du game de l'IA ! Qui gagne ?",
+      "link": "https://www.youtube.com/watch?v=wHrHXtnIgfE",
+      "guid": "yt:video:wHrHXtnIgfE",
+      "imageUrl": "https://i4.ytimg.com/vi/wHrHXtnIgfE/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-11-27T15:35:45.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=wHrHXtnIgfE",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Jensen is back, la Super-Intelligence aussi ! L'actu IA est dingue",
+      "link": "https://www.youtube.com/watch?v=udvi2dMXExg",
+      "guid": "yt:video:udvi2dMXExg",
+      "imageUrl": "https://i2.ytimg.com/vi/udvi2dMXExg/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-11-25T14:55:30.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=udvi2dMXExg",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic casse tout, Gemini Néon est dingue, OpenAI floppe, Genie est bluffant",
+      "link": "https://www.youtube.com/watch?v=NzzmiwHbURA",
+      "guid": "yt:video:NzzmiwHbURA",
+      "imageUrl": "https://i3.ytimg.com/vi/NzzmiwHbURA/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-11-23T15:30:55.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=NzzmiwHbURA",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Jensen Huang tombe, Chatgpt et Anthropic se lachent",
+      "link": "https://www.youtube.com/watch?v=dARnVjQHIew",
+      "guid": "yt:video:dARnVjQHIew",
+      "imageUrl": "https://i1.ytimg.com/vi/dARnVjQHIew/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-11-13T15:02:54.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=dARnVjQHIew",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "Fable 5.2 surpuissant, Carbon dans l'ombre, Jensen Huang dans le pétrin",
+      "link": "https://www.youtube.com/watch?v=ZNFT0unnZ1M",
+      "guid": "yt:video:ZNFT0unnZ1M",
+      "imageUrl": "https://i3.ytimg.com/vi/ZNFT0unnZ1M/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-11-11T14:57:25.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=ZNFT0unnZ1M",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
+    {
+      "title": "GPT-6 Cyber attaque, nouvelle IA vidéo, agent autonome et robots",
+      "link": "https://www.youtube.com/watch?v=BrypNsD3Axs",
+      "guid": "yt:video:BrypNsD3Axs",
+      "imageUrl": "https://i3.ytimg.com/vi/BrypNsD3Axs/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-11-09T15:09:52.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=BrypNsD3Axs",
+      "sourceId": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "sourceName": "Renaud Dekode",
+      "observedAt": "2026-12-28T15:46:54.709Z",
+      "baseline": true,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto"
+        }
+      ]
+    },
     {
       "title": "4 États défient l’IA en justice",
       "link": "https://www.youtube.com/shorts/LCUyyGUd3BU",
@@ -804,7 +1103,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:46:54.709Z"
+      }
     },
     {
       "title": "Tesla : feu vert sous conditions",
@@ -2464,7 +2768,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:46:54.709Z"
+      }
     },
     {
       "title": "Maze Burrow gratuit sur itch.io",
@@ -2489,7 +2798,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:46:54.709Z"
+      }
     },
     {
       "title": "What Happened to Squad 7 gratuit sur itch.io",
@@ -8539,7 +8853,12 @@
       ],
       "imageSource": "article",
       "imageWidth": 350,
-      "imageHeight": 453
+      "imageHeight": 453,
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:46:54.709Z"
+      }
     },
     {
       "title": "LiveTwitch n°35 : La Foi dans mes Jeux de Rôle ? Est-ce vraiment de la Foi ?",
@@ -9293,8 +9612,8 @@
   ],
   "summary": {
     "checked": 1,
-    "newArticles": 0,
-    "stored": 303,
+    "newArticles": 13,
+    "stored": 316,
     "active": 17,
     "errors": 0
   }
