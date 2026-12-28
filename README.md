@@ -10,7 +10,7 @@
 
 [![Aperçu web](https://img.shields.io/badge/APER%C3%87U_WEB-24352b?style=flat-square&logo=rss)](https://gabryel666.github.io/RSS-Discord-Bridge-Next/)
 
-[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.6.4-41634f)
+[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.6.5-41634f)
 
 [**Consulter l’aperçu web**](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) · [Documentation et code](https://github.com/Gabryel666/RSS-Discord-Bridge-Next) · [English ↓](#english)
 
@@ -19,7 +19,7 @@
 ---
 
 > [!NOTE]
-> **Version 0.6.4.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
+> **Version 0.6.5.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
 
 ## Votre veille, simplement
 
@@ -125,3 +125,7 @@ RSS Discord Bridge Next is an open-source GitHub-only RSS-to-Discord manager wit
 **RSS Discord Bridge Next** · Open source · [GitHub](https://github.com/Gabryel666/RSS-Discord-Bridge-Next)
 
 </div>
+
+### Filtres éditoriaux
+
+Dans **Flux RSS → Modifier → Filtres**, sélectionnez les catégories détectées ou saisissez leurs noms (un par ligne). Une inclusion exige au moins une catégorie sélectionnée ; les exclusions de catégorie et d’adresse sont prioritaires, y compris lors d’un envoi manuel. Dans **Paramètres → Collections → Diffusion**, les filtres de contenu s’appliquent aux envois automatiques des salons. Les articles exclus apparaissent en gris dans Publications, avec leur motif et leur statut d’envoi historique. Un envoi forcé peut contourner le filtre du salon, mais pas un blocage individuel ou un filtre du flux.

@@ -20,3 +20,21 @@
 .article-thumb-link{display:block;flex-shrink:0;cursor:pointer;line-height:0}.article-thumb-link:hover{filter:brightness(1.08)}.modern-meta a{color:#69aefa;text-decoration:none}.modern-meta a:hover{text-decoration:underline}
 
 .article-block-switch input{appearance:none;position:relative;width:33px;height:18px;border:1px solid var(--line);border-radius:20px;background:#66736c;flex-shrink:0;margin:0;vertical-align:middle}.article-block-switch input:before{content:'';position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff;transition:transform .15s}.article-block-switch input:checked{background:#a95c32;border-color:#a95c32}.article-block-switch input:checked:before{transform:translateX(15px)}.article-block-switch input:focus-visible{outline:2px solid #dcb038;outline-offset:3px}.article-block-switch input:disabled{opacity:.55;cursor:not-allowed}
+
+/* Editorial workflow and accessible settings tabs */
+.editor-tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:0 0 16px;padding:0 0 8px}
+.editor-tabs button{color:var(--muted);background:transparent;border:0;border-bottom:2px solid transparent;border-radius:6px;padding:10px 12px;font-size:13px;font-weight:600;box-shadow:none}
+.editor-tabs button.active{background:var(--soft);border-bottom-color:var(--accent);color:var(--ink)}
+.editor-tab-panel[hidden]{display:none!important}.editor-tab-panel{min-width:0}.editor-tab-panel textarea{width:100%;font:inherit;font-size:13px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:9px 11px;resize:vertical;min-height:65px}
+.editor-tab-panel label{margin:10px 0}.detected-categories{background:var(--soft);border-radius:8px;padding:12px;margin:12px 0}.detected-categories label{margin:0 0 10px}.detected-categories select{max-width:100%}.member-list{padding-left:20px;line-height:1.75;color:var(--muted)}
+.publication-toolbar{display:grid;gap:12px;padding:16px 19px;border-bottom:1px solid var(--line)}.publication-toolbar .filter-bar{display:flex;gap:8px;align-items:center}.publication-filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.publication-filters label{display:grid;gap:5px;font-size:11px;font-weight:600;color:var(--muted);margin:0}.publication-filters select{min-width:0;width:100%;font-weight:400}.publication-toolbar>.muted{font-size:12px}
+.article-status-row{display:flex;flex-wrap:wrap;gap:5px;margin:9px 0}.article-filter-reason{font-weight:600;font-size:12px!important;margin:6px 0!important;display:block!important;line-height:1.4;color:var(--ink)!important}.article-categories{font-size:11px!important;color:var(--muted);margin:6px 0!important}
+.article.editorial-excluded,.article.editorial-blocked{filter:grayscale(1);border-left-color:#868686!important}.article.editorial-excluded .article-title,.article.editorial-blocked .article-title{color:var(--ink)}.article-details{border-top:1px solid var(--line);margin-top:12px;padding-top:9px;font-size:12px;color:var(--muted)}.article-details summary{cursor:pointer;font-weight:600}.article-details .article-info{flex-wrap:wrap;margin:8px 0}.article-details button{margin-top:5px}.article-manual{justify-content:space-between}
+@media(max-width:850px){.publication-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.publication-filters{grid-template-columns:1fr}.publication-toolbar .filter-bar{flex-wrap:wrap}}
+
+/* Keep the dialog controls reachable even in long or small-screen forms. */
+#editor{padding:0;overflow:hidden}#editor-form{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;max-height:90vh;min-height:0}
+#editor-form>header{padding:20px 24px 10px;background:var(--paper)}#editor-fields{overflow-y:auto;min-height:0;padding:0 24px 14px;scrollbar-gutter:stable}
+#editor-form>footer{padding:12px 24px;margin:0;border-top:1px solid var(--line);background:var(--paper)}#editor-error{margin:0;padding:0 24px}#editor-error:empty{display:none}
+@media(max-width:600px){#editor-form>header,#editor-fields,#editor-form>footer{padding-left:16px;padding-right:16px}}

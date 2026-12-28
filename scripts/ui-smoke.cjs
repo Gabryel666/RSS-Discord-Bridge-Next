@@ -1,0 +1,44 @@
+const {chromium}=require('playwright');
+const fs=require('fs'),path=require('path'),assert=require('node:assert/strict'),http=require('http');
+(async()=>{
+ fs.mkdirSync('artifacts',{recursive:true});
+ const root=path.join(process.cwd(),'docs'),config=JSON.parse(fs.readFileSync('config/example.json','utf8'));
+ config.rules[0].exclude=['canary'];config.rules[0].mode='auto';config.sources[0].excludeCategories=['Personnes'];
+ const articles=[['Normal','Actualités'],['Hermes canary','Actualités'],['Fiche auteur','Personnes'],['Déjà publié','Actualités']].map(([title,cat],i)=>({sourceId:'fix',sourceName:'Le Fix',key:'url:https://example.org/'+i,link:'https://example.org/'+i,title,categories:[cat],description:'Exemple de résumé pour le test.',publishedAt:'2026-12-28T12:00:00Z',routes:i===3?[{destinationId:'news',deliveryStatus:'sent'}]:[],imageUrl:'https://example.org/image.png'}));
+ const runtime={schemaVersion:1,articles,sources:{fix:{status:'ok'}},updatedAt:'2026-12-28T14:00:00Z'};
+ const server=http.createServer((req,res)=>{const u=new URL(req.url,'http://localhost');let file=path.join(root,u.pathname==='/'?'index.html':u.pathname);if(!file.startsWith(root)){res.writeHead(403).end();return}if(!fs.existsSync(file)){res.writeHead(404).end();return}res.setHeader('content-type',file.endsWith('.js')?'application/javascript':file.endsWith('.css')?'text/css':'text/html');res.end(fs.readFileSync(file))});
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+ try{
+ const page=await browser.newPage({viewport:{width:1280,height:900}}),errors=[];page.on('pageerror',e=>errors.push(String(e)));
+ await page.route('https://raw.githubusercontent.com/**',r=>r.fulfill({json:r.request().url().includes('status.json')?runtime:config,headers:{'access-control-allow-origin':'*'}}));
+ await page.route('https://example.org/image.png',r=>r.fulfill({contentType:'image/svg+xml',body:'<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300"><rect width="600" height="300" fill="#527e8c"/><circle cx="300" cy="150" r="95" fill="#d5aa60"/></svg>'}));
+ await page.goto('http://127.0.0.1:'+server.address().port);
+ await page.getByRole('button',{name:'Publications',exact:false}).first().click();
+ await page.locator('.article').first().waitFor();
+ assert.equal(await page.locator('.article.editorial-excluded').count(),2);
+ assert.equal(await page.locator('.article.editorial-excluded').first().evaluate(x=>getComputedStyle(x).filter),'grayscale(1)');
+ assert.equal(await page.locator('.article.editorial-excluded').filter({hasText:'Hermes canary'}).getByText('Mot exclu : canary').count(),1);
+ await page.locator('select[name=publicationEditorial]').selectOption('excluded');assert.equal(await page.locator('.article').count(),2);
+ await page.locator('select[name=publicationEditorial]').selectOption('');await page.locator('select[name=publicationDelivery]').selectOption('sent');assert.equal(await page.locator('.article').count(),1);
+ await page.locator('select[name=publicationDelivery]').selectOption('');await page.screenshot({path:'artifacts/rdb065-publications.png'});
+ await page.getByRole('button',{name:'Flux RSS',exact:false}).first().click();
+ await page.locator('tr').filter({hasText:'Le Fix'}).getByRole('button',{name:'Modifier'}).click();
+ await page.getByRole('tab',{name:'Filtres'}).click();
+ assert.equal(await page.locator('textarea[name=excludeCategories]').inputValue(),'Personnes');
+ await page.locator('select[name=detectedCategory]').selectOption('Actualités');await page.getByRole('button',{name:'Inclure',exact:true}).click();
+ assert.equal(await page.locator('textarea[name=includeCategories]').inputValue(),'Actualités');
+ const footer=await page.locator('#editor-save').boundingBox(),dialog=await page.locator('#editor').boundingBox();assert.ok(footer.y+footer.height<=dialog.y+dialog.height);
+ await page.screenshot({path:'artifacts/rdb065-source.png'});
+ await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
+ await page.getByRole('button',{name:'Paramètres',exact:false}).first().click();
+ await page.getByRole('button',{name:'Collections',exact:true}).click();
+ await page.getByRole('button',{name:'Configurer la collection',exact:true}).first().click();
+ await page.getByRole('tab',{name:'Diffusion'}).click();assert.equal(await page.locator('input[name="exc:news"]').inputValue(),'canary');
+ await page.getByRole('tab',{name:'Présentation Discord'}).click();assert.equal(await page.locator('.embed-live').isVisible(),true);await page.screenshot({path:'artifacts/rdb065-collection.png'});
+ const buttonBox=await page.locator('#editor-save').boundingBox(),editorBox=await page.locator('#editor').boundingBox();assert.ok(buttonBox.y+buttonBox.height<=editorBox.y+editorBox.height);
+ await page.getByRole('button',{name:'Enregistrer',exact:true}).click();
+ assert.equal(await page.locator('#editor').isVisible(),false);
+ assert.deepEqual(errors,[]);console.log('UI OK : catégories, gris, filtres, onglets, sauvegarde et aperçu');
+ }finally{await browser.close();server.close()}
+})().catch(e=>{console.error(e);process.exit(1)});

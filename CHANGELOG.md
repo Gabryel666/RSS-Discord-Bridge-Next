@@ -1,3 +1,11 @@
+## 0.6.5 — Filtres éditoriaux et interface clarifiée
+
+- Filtres par catégorie RSS propres à chaque flux, sélection des catégories détectées et saisie libre.
+- Articles exclus ou bloqués en niveaux de gris, motif calculé selon les réglages actuels, sans effacer l’historique.
+- Séparation de la décision éditoriale et du statut Discord, filtres indépendants et diagnostic repliable.
+- Réglages des flux et des collections en onglets ; aperçu Discord regroupé dans l’onglet Présentation.
+- Les exclusions du flux bloquent aussi les envois manuels ; les filtres de destination restent contournables par un envoi explicitement forcé.
+
 ## 0.6.4 — Journal synchronisé, images Windows et contrôle éditorial
 
 - Synchronisation des publications à l’ouverture, au retour dans l’application et toutes les minutes lorsqu’elle est visible.
