@@ -289,22 +289,6 @@
   ],
   "rules": [
     {
-      "id": "0958d39b-6135-4a02-8745-6ad43dc7afa9",
-      "name": "Jeux de rôle → #actualites-jdr",
-      "collectionIds": [
-        "jdr"
-      ],
-      "sourceIds": [],
-      "destinationId": "news",
-      "mode": "auto",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "publishSince": "2026-12-24T10:55:42.125Z",
-      "field": "title",
-      "match": "any"
-    },
-    {
       "id": "96a1fd41-576e-4a1a-8b4d-20272405ca4f",
       "name": "Foundry VTT → 🔹𝖥𝗈𝗎𝗇𝖽𝗋𝗒",
       "collectionIds": [
@@ -337,6 +321,22 @@
       "enabled": true,
       "include": [],
       "exclude": [],
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "d6dadfeb-167b-4eaa-a17c-6c6a06c49b70",
+      "name": "Jeux de rôle → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
+      "collectionIds": [
+        "jdr"
+      ],
+      "sourceIds": [],
+      "destinationId": "news",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z",
       "field": "title",
       "match": "any"
     }
