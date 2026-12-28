@@ -145,7 +145,7 @@
         "titleSize": "normal",
         "customFields": []
       },
-      "intervalMinutes": 1440
+      "intervalMinutes": 720
     }
   ],
   "sources": [
@@ -302,7 +302,7 @@
       "collectionIds": [
         "98844f1d-2910-4c4f-a06d-86b3f216cc8e"
       ],
-      "intervalMinutes": 1440,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future",
       "enrichImages": true
@@ -388,7 +388,7 @@
       "match": "any"
     },
     {
-      "id": "5e9796da-4c01-4e33-a5ae-98ffa4474af4",
+      "id": "33db40e5-dc91-4f90-b1eb-9e0ab72c094a",
       "name": "Jeux gratuits → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
       "sourceIds": [],
       "collectionIds": [
