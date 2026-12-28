@@ -8101,20 +8101,20 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11544.jpg",
-      "imageValidation": {
-        "status": "unavailable",
-        "reason": "HTTP 404",
-        "checkedAt": "2026-12-28T13:35:28.810Z"
-      },
+      "imageUrl": "https://www.legrog.org/visuels/details/22461.jpg",
       "manualDeliveries": [
         {
           "requestId": "a9067464-3138-4d15-907e-f54b04c31ed1",
           "destinationId": "news",
-          "status": "sending",
-          "updatedAt": "2026-12-28T15:34:12.798Z"
+          "status": "sent",
+          "updatedAt": "2026-12-28T15:34:18.733Z",
+          "imageDelivery": "attached",
+          "reason": "Article envoyé manuellement."
         }
-      ]
+      ],
+      "imageSource": "article",
+      "imageWidth": 350,
+      "imageHeight": 453
     },
     {
       "title": "LiveTwitch n°35 : La Foi dans mes Jeux de Rôle ? Est-ce vraiment de la Foi ?",
