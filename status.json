@@ -703,8 +703,10 @@
         {
           "requestId": "fe54ff93-e047-4f33-871c-de104762592b",
           "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
-          "status": "sending",
-          "updatedAt": "2026-12-28T13:25:48.409Z"
+          "status": "sent",
+          "updatedAt": "2026-12-28T13:25:50.916Z",
+          "imageDelivery": "attached",
+          "reason": "Article envoyé manuellement."
         }
       ]
     },
