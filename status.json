@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:03:04.462Z",
+  "updatedAt": "2026-12-28T15:27:58.307Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -848,7 +848,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:27:58.307Z"
+      }
     },
     {
       "title": "Hermes Agent canary canary.20261225T064627Z-v1.1.1",
@@ -1287,7 +1292,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:27:58.307Z"
+      }
     },
     {
       "title": "SpannerCG ou CodeGraph - Quel graphe de code pour vos agents ?",
@@ -1814,7 +1824,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:27:58.307Z"
+      }
     },
     {
       "title": "Sleep Demon gratuit sur itch.io",
@@ -1839,7 +1854,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:27:58.307Z"
+      }
     },
     {
       "title": "Liminal Space Holiday gratuit sur itch.io",
