@@ -210,7 +210,12 @@
       "intervalMinutes": 360,
       "enabled": true,
       "firstSync": "future",
-      "enrichImages": true
+      "enrichImages": true,
+      "includeCategories": [],
+      "excludeCategories": [],
+      "excludeUrl": [
+        "/biographies"
+      ]
     },
     {
       "id": "cellule",
