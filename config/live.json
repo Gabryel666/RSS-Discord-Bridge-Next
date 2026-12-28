@@ -12,12 +12,18 @@
       "name": "Jeux de rôle",
       "style": {
         "format": "embed",
-        "color": "#41634f",
-        "prefix": "",
+        "color": "#dcb038",
+        "prefix": "Actualité JDR",
         "showSource": true,
         "showDescription": true,
         "showDate": true,
-        "showImage": true
+        "showImage": true,
+        "imageLayout": "top",
+        "sourcePlacement": "author",
+        "footerText": "",
+        "descriptionLimit": 800,
+        "linkTitle": true,
+        "showCategories": false
       }
     },
     {
