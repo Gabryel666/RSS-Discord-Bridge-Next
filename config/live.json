@@ -49,9 +49,9 @@
         "format": "components",
         "color": "#7264a8",
         "prefix": "",
-        "showSource": false,
+        "showSource": true,
         "showDescription": false,
-        "showDate": false,
+        "showDate": true,
         "showImage": true,
         "imageLayout": "wide",
         "imageDeliveryMode": "attachment",
@@ -60,7 +60,7 @@
         "descriptionLimit": 1200,
         "linkTitle": true,
         "showCategories": false,
-        "headerText": " {{source}} - {{date}}",
+        "headerText": "",
         "webhookName": "",
         "webhookAvatar": "",
         "authorIcon": "",
@@ -338,7 +338,23 @@
       "match": "any"
     },
     {
-      "id": "4c17ce5a-e303-428d-9c16-59d5a3ce69e0",
+      "id": "24b0cac2-046d-42e6-be7d-14839024ce41",
+      "name": "Outils → 🔹𝖮𝗎𝗍𝗂𝗅𝗌",
+      "sourceIds": [],
+      "collectionIds": [
+        "8d8215e3-df8e-485f-a6a9-6c19417846ab"
+      ],
+      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+      "mode": "auto",
+      "publishSince": "2026-12-28T13:10:57.293Z",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "a8bceb47-7e54-457d-852c-9b9f189cba02",
       "name": "Foundry VTT → 🔹𝖥𝗈𝗎𝗇𝖽𝗋𝗒",
       "collectionIds": [
         "foundry"
@@ -354,22 +370,6 @@
         "nightly"
       ],
       "publishSince": "2026-12-24T10:55:42.125Z",
-      "field": "title",
-      "match": "any"
-    },
-    {
-      "id": "24b0cac2-046d-42e6-be7d-14839024ce41",
-      "name": "Outils → 🔹𝖮𝗎𝗍𝗂𝗅𝗌",
-      "sourceIds": [],
-      "collectionIds": [
-        "8d8215e3-df8e-485f-a6a9-6c19417846ab"
-      ],
-      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
-      "mode": "auto",
-      "publishSince": "2026-12-28T13:10:57.293Z",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
       "field": "title",
       "match": "any"
     }
