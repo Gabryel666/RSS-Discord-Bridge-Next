@@ -7600,12 +7600,14 @@
           "mode": "simulation"
         }
       ],
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11554.jpg",
-      "imageSource": "feed",
+      "imageUrl": "https://www.legrog.org/visuels/details/22469.jpg",
+      "imageSource": "article",
+      "imageWidth": 350,
+      "imageHeight": 517,
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
-        "checkedAt": "2026-12-28T13:02:40.736Z"
+        "checkedAt": "2026-12-28T15:30:14.315Z"
       }
     },
     {
