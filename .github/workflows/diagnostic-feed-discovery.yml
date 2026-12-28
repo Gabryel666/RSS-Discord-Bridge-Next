@@ -1,0 +1,17 @@
+name: Real feed discovery and Korben IA
+on:
+  push:
+    branches: ['diagnostic/feed-discovery']
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: node diagnostics/discover-feeds.mjs
