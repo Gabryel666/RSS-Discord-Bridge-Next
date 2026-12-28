@@ -5139,7 +5139,15 @@
         }
       ],
       "imageUrl": "https://lefix.di6dent.fr/wp-content/uploads/2026/12/Participafix_ReplicantRebellion.webp",
-      "imageSource": "feed"
+      "imageSource": "feed",
+      "manualDeliveries": [
+        {
+          "requestId": "fea91099-edf4-41fa-bd03-3c52d5575869",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T10:34:10.071Z"
+        }
+      ]
     },
     {
       "title": "La Guerre du Jeu [chronique Würm Aventures]",
