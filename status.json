@@ -1920,7 +1920,15 @@
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-28T14:24:22.867Z"
-      }
+      },
+      "manualDeliveries": [
+        {
+          "requestId": "5e9ea59f-fce3-4753-afd1-ec2f2e703df4",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T14:28:29.433Z"
+        }
+      ]
     },
     {
       "title": "Arcana Unleashed Map Pack",
