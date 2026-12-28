@@ -46,7 +46,7 @@
       "id": "foundry",
       "name": "Foundry VTT",
       "style": {
-        "format": "embed",
+        "format": "components",
         "color": "#7264a8",
         "prefix": "",
         "showSource": false,
@@ -75,7 +75,7 @@
         "titleSize": "normal",
         "customFields": []
       },
-      "intervalMinutes": 30
+      "intervalMinutes": 720
     },
     {
       "id": "8d8215e3-df8e-485f-a6a9-6c19417846ab",
@@ -156,7 +156,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future"
     },
@@ -167,7 +167,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future"
     },
@@ -178,7 +178,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future"
     },
@@ -189,7 +189,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future"
     },
@@ -200,7 +200,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future"
     },
@@ -211,7 +211,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future"
     },
@@ -222,7 +222,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future"
     },
@@ -233,7 +233,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future"
     },
@@ -244,7 +244,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future"
     },
@@ -321,7 +321,7 @@
       "match": "any"
     },
     {
-      "id": "32bd27af-26c0-419a-ad18-8879a8d278d3",
+      "id": "96a1fd41-576e-4a1a-8b4d-20272405ca4f",
       "name": "Foundry VTT → 🔹𝖥𝗈𝗎𝗇𝖽𝗋𝗒",
       "collectionIds": [
         "foundry"
