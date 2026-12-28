@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T09:53:13.012Z",
+  "updatedAt": "2026-12-28T10:02:55.715Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -34,9 +34,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -93,9 +93,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -127,9 +127,9 @@
     "csb": {
       "name": "Custom System Builder",
       "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"f43b473b7cfe544f0461514bac6fb515\"",
       "lastModified": null,
@@ -241,15 +241,15 @@
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.2",
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.1"
       ],
-      "imageCount": 16
+      "imageCount": 20
     },
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -275,10 +275,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -299,10 +299,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -323,15 +323,15 @@
         "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.2",
         "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.1"
       ],
-      "imageCount": 2
+      "imageCount": 4
     },
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -348,15 +348,15 @@
         "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1b",
         "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1"
       ],
-      "imageCount": 3
+      "imageCount": 5
     },
     "fvt-systeme-vampire-5ed": {
       "name": "Système Vampire 5ed",
       "url": "https://github.com/WoD5E-Developers/wod5e/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"0ed70f890612f940e656283ecbfa19dc\"",
       "lastModified": null,
@@ -377,15 +377,15 @@
         "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.21",
         "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.20"
       ],
-      "imageCount": 1
+      "imageCount": 2
     },
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -480,10 +480,10 @@
     "fvt-systeme-shadowrun-6": {
       "name": "Système Shadowrun 6",
       "url": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"e5700f4b8c1d4013dc69745ba5611d43\"",
       "lastModified": null,
@@ -504,15 +504,15 @@
         "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.3",
         "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.2"
       ],
-      "imageCount": 1
+      "imageCount": 2
     },
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -533,15 +533,15 @@
         "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.1",
         "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.0"
       ],
-      "imageCount": 2
+      "imageCount": 3
     },
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -567,10 +567,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -596,10 +596,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -630,12 +630,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T09:53:13.012Z",
+      "lastCheck": "2026-12-28T10:02:55.715Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:53:13.012Z",
+      "lastSuccess": "2026-12-28T10:02:55.715Z",
       "error": null,
-      "etag": "W/\"cebd03acb1adac582a0cdffdce505986a0a348c506e83bf74dfdff0da2956808\"",
+      "etag": "W/\"3745a2de34e7e7124b49d2bb94731cfa31735865145835408425d3c65463705d\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 1,
@@ -1358,7 +1358,7 @@
       "title": "release-4.0.10",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.10",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.10",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/c74c8f4488e579e7c00445aea424a6fb58630e1afdb5a05e7648be99c62b5101/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.10",
       "description": "System Improvements Cyberware can now have a disabled Data Cable Interface (#334) Matrix Devices now have their Wireless Interface enabled by default (#334) When a PAN is down, online Matrix Devices now have a Roll Firewall button on their ItemSheet (#334) Augmentations now show a Rating (R1) behind their on the Character sheet (#351) Augmentations and Gear now show a Rating (R1) behind their on the NPC summary sheet (#351) Bug Fixes Fix input fields on the Contact and Lifestyle sheets that were too small (#349) Fix Adept Powers not properly showing Levels (#347) Fix Metamagic not properly showing Levels Fix Software gear items not showing Rating on character sheet (#351) Fix rating field not editable on Gear Items (#351) Fix Token HUD not updated to FoundryVTT v14 (#344) Fix ActiveEffects sheet so it has a scrollbar in FoundryVTT v14 (#348) Add invisible specialStatus if you assigned Invisible (Improved) via an ActiveEffect (#350) Data Updates Russian translation updates (TheFokin) Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.10/system.json",
       "publishedAt": "2026-10-04T18:30:12.000Z",
       "categories": [],
@@ -1375,7 +1375,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T10:02:55.715Z"
     },
     {
       "title": "Présentation du module Invincible Starter Set sur Foundry VTT",
@@ -1427,7 +1428,7 @@
       "title": "1.8.4",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.4",
       "guid": "tag:github.com,2008:Repository/1005852984/1.8.4",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/e49f9ee247a2db37b3534a402ef294f5c3c1142f13c3e2998c2e700e7524a647/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.4",
       "description": "Fiche Eminence : refactoring interne de la mise en page (les float sont remplacés par flex et grid dans les blocs Personnage, Harmoniques, Conscience, Timbre et les tableaux), sans changement visuel Fiche Eminence : correction lorsque le nom du personnage est sur 2 lignes",
       "publishedAt": "2026-09-21T21:13:03.000Z",
       "categories": [],
@@ -1444,7 +1445,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T10:02:55.715Z"
     },
     {
       "title": "1.8.3",
@@ -1496,7 +1498,7 @@
       "title": "5.3.28 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.28",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.28",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/c7856bb1a0eb3e8e7a1aa25addfce95712d418db38b9b6185450db4d0bbfd39f/WoD5E-Developers/wod5e/releases/tag/5.3.28",
       "description": "Fix an issue that would happen with actors in a locked compendium. Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.28/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.28 Changelog From a player's side Fix issue where dropping macros onto the hotbar wasn't working properly Veilza",
       "publishedAt": "2026-09-20T03:38:47.000Z",
       "categories": [],
@@ -1513,7 +1515,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T10:02:55.715Z"
     },
     {
       "title": "L5R4 3.3.1",
@@ -1788,7 +1791,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T10:02:55.715Z"
     },
     {
       "title": "L5R4 3.1.1",
@@ -4025,7 +4029,7 @@
       "title": "v0.0.2 - Minor fix",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.2",
       "guid": "tag:github.com,2008:Repository/980008479/v0.0.2",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/1a20c08eaf88b0ff524ccd7836bf091faf2a64e22dea38bfa2860d722bc7313e/Dellatosa/dune2d20/releases/tag/v0.0.2",
       "description": "Minor fix after tests",
       "publishedAt": "2025-05-30T09:01:10.000Z",
       "categories": [],
@@ -4042,13 +4046,14 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T10:02:55.715Z"
     },
     {
       "title": "v0.0.1b - Minor fix",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1b",
       "guid": "tag:github.com,2008:Repository/980008479/v0.0.1b",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/355e060226df9542322491cc57af954c2f3a14c5da28b0f92b8d2aa02ec03972/Dellatosa/dune2d20/releases/tag/v0.0.1b",
       "description": "Minor fix after first tests",
       "publishedAt": "2025-05-30T08:58:22.000Z",
       "categories": [],
@@ -4065,7 +4070,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T10:02:55.715Z"
     },
     {
       "title": "v0.0.1",
@@ -4094,7 +4100,7 @@
       "title": "v0.2.0 - Intégration des dés",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.0",
       "guid": "tag:github.com,2008:Repository/399726131/v0.2.0",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/b2c9f631b4f0d49f4f5121fddbd074f8c952cc00e6ef34e3d70ab711ba3285e1/Dellatosa/expanse-ui/releases/tag/v0.2.0",
       "description": "Intégration des dés the expanse dans le module Pour Dice So Nice Carte de chat lors des jets",
       "publishedAt": "2025-02-05T18:56:44.000Z",
       "categories": [],
@@ -4111,13 +4117,14 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T10:02:55.715Z"
     },
     {
       "title": "v0.1.3 - Correction couleur de fond de page du journal",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.1.3",
       "guid": "tag:github.com,2008:Repository/399726131/v0.1.3",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/11baf0d0c1f3252eb7c2caf9ce1b0eb15dfbd85215c4c5720f1b5fff50df6716/Dellatosa/expanse-ui/releases/tag/v0.1.3",
       "description": "Correction couleur de fond de page du journal",
       "publishedAt": "2025-02-02T16:02:53.000Z",
       "categories": [],
@@ -4134,7 +4141,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T10:02:55.715Z"
     },
     {
       "title": "V0.2.5 - Correction Héroisme",
@@ -6848,7 +6856,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T10:02:55.715Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "4.8.0",
@@ -6869,7 +6880,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T10:02:55.715Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "4.7.3",
@@ -6890,7 +6904,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T10:02:55.715Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "4.7.2",
@@ -6911,7 +6928,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T10:02:55.715Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "4.7.1",
