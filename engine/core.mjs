@@ -22,14 +22,7 @@ export function articleKey(sourceId, article) {
   if (article.guid || article.id) return 'id:' + sourceId + ':' + (article.guid || article.id);
   return null;
 }
-export function matches(article, rule) {
-  const field = rule.field || 'title';
-  const hay = normalize(field === 'all' ? [article.title, article.description, ...(article.categories || [])].join(' ') : article[field]);
-  const include = (rule.include || []).map(normalize).filter(Boolean);
-  const exclude = (rule.exclude || []).map(normalize).filter(Boolean);
-  if (exclude.some(term => hay.includes(term))) return false;
-  return !include.length || (rule.match === 'all' ? include.every(term => hay.includes(term)) : include.some(term => hay.includes(term)));
-}
+export function matches(article, rule) { return !globalThis.RDBArticleState.ruleReason(article,rule); }
 export function validate(config) {
   const errors = [];
   if (config?.schemaVersion !== 1) errors.push('schemaVersion must be 1');
@@ -50,6 +43,7 @@ export function validate(config) {
   for (const c of config.collections) if(c.intervalMinutes!==undefined&&(!Number.isInteger(c.intervalMinutes)||c.intervalMinutes<15||c.intervalMinutes>10080))errors.push(c.id+': invalid collection interval');
   for (const source of config.sources) {
     if(source.excludeUrl!==undefined&&(!Array.isArray(source.excludeUrl)||source.excludeUrl.length>50||source.excludeUrl.some(t=>typeof t!=='string'||!t.trim()||t.length>200)))errors.push(source.id+': invalid URL exclusions');
+    for(const k of ['includeCategories','excludeCategories'])if(source[k]!==undefined&&(!Array.isArray(source[k])||source[k].length>100||source[k].some(t=>typeof t!=='string'||!t.trim()||t.length>100)))errors.push(source.id+': invalid '+k);
     if (!canonicalUrl(source.url)) errors.push(source.id + ': invalid feed URL');
     if (!Number.isInteger(source.intervalMinutes) || source.intervalMinutes < 15) errors.push(source.id + ': invalid interval');
     if (!Array.isArray(source.collectionIds) || source.collectionIds.some(x=>!collectionIds.has(x))) errors.push(source.id + ': unknown collection');

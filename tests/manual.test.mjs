@@ -37,3 +37,11 @@ test('article blocks and source URL exclusions prohibit manual delivery before a
   await assert.rejects(manualSend({...f,checkpoint:async()=>assert.fail('must not reserve'),send:async()=>assert.fail('must not send')}),/bloquée/);
  }
 });
+
+test('manual forced send cannot bypass source category filters',()=>{
+ const f=fixture(),source=f.config.sources.find(s=>s.id==='fix');
+ f.state.articles[0].categories=['Personnes'];source.excludeCategories=['personnes'];
+ assert.throws(()=>manualTarget(f.config,f.state,input),/bloquée/);
+ source.excludeCategories=[];source.includeCategories=['Actualités'];
+ assert.throws(()=>manualTarget(f.config,f.state,input),/bloquée/);
+});

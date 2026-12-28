@@ -19,3 +19,11 @@ test('a source URL exclusion and article block filter publication without removi
  c.sources.find(s=>s.id==='fix').excludeUrl=[];c.blockedArticles=['url:https://example.org/biographies/person'];
  assert.ok(plan(c,{fix:[a]}).every(r=>r.status==='filtered'));
 });
+
+test('source category selection applies to every route and no category fails a positive filter',()=>{
+ const c=structuredClone(config),source=c.sources.find(s=>s.id==='fix');
+ source.includeCategories=['News'];source.excludeCategories=['People'];
+ const rows=plan(c,{fix:[{title:'News',categories:['news'],link:'https://example.org/news'},{title:'Person',categories:['News','PEOPLE'],link:'https://example.org/person'},{title:'Unknown',link:'https://example.org/unknown'}]});
+ assert.deepEqual(rows.map(r=>r.status),['preview','filtered','filtered']);
+ source.includeCategories=[''];assert.ok(validate(c).some(e=>e.includes('includeCategories')));
+});
