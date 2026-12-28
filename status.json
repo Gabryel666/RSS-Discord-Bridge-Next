@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T09:41:15.283Z",
+  "updatedAt": "2026-12-28T09:43:17.746Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -16,7 +16,7 @@
       "parserVersion": 3,
       "lastArticleAt": "2026-12-21T06:38:45.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
         "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
@@ -34,9 +34,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -93,9 +93,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -127,9 +127,9 @@
     "csb": {
       "name": "Custom System Builder",
       "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"f43b473b7cfe544f0461514bac6fb515\"",
       "lastModified": null,
@@ -138,7 +138,7 @@
       "parserVersion": 3,
       "lastArticleAt": "2026-10-20T13:56:52.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.2",
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/6.1.1",
@@ -241,15 +241,15 @@
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.2",
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.1"
       ],
-      "imageCount": 4
+      "imageCount": 8
     },
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -257,7 +257,7 @@
       "itemCount": 10,
       "lastArticleAt": "2025-09-14T18:04:26.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://github.com/Dellatosa/Agone/releases/tag/v0.3.2",
         "url:https://github.com/Dellatosa/Agone/releases/tag/v0.3.1",
@@ -270,15 +270,15 @@
         "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.1",
         "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.0"
       ],
-      "imageCount": 10
+      "imageCount": 4
     },
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -286,7 +286,7 @@
       "itemCount": 5,
       "lastArticleAt": "2026-05-10T10:01:33.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.4",
         "url:https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.3",
@@ -294,15 +294,15 @@
         "url:https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.1",
         "url:https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.0"
       ],
-      "imageCount": 5
+      "imageCount": 4
     },
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -310,7 +310,7 @@
       "itemCount": 10,
       "lastArticleAt": "2025-11-23T12:02:12.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.2",
         "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.1",
@@ -323,15 +323,15 @@
         "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.2",
         "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.1"
       ],
-      "imageCount": 10
+      "imageCount": 0
     },
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -339,7 +339,7 @@
       "itemCount": 6,
       "lastArticleAt": "2026-05-20T20:28:06.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.3",
         "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.1",
@@ -348,15 +348,15 @@
         "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1b",
         "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1"
       ],
-      "imageCount": 6
+      "imageCount": 0
     },
     "fvt-systeme-vampire-5ed": {
       "name": "Système Vampire 5ed",
       "url": "https://github.com/WoD5E-Developers/wod5e/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"0ed70f890612f940e656283ecbfa19dc\"",
       "lastModified": null,
@@ -364,7 +364,7 @@
       "itemCount": 10,
       "lastArticleAt": "2026-10-30T06:28:15.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.29",
         "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.28",
@@ -377,15 +377,15 @@
         "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.21",
         "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.20"
       ],
-      "imageCount": 10
+      "imageCount": 0
     },
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -393,7 +393,7 @@
       "itemCount": 79,
       "lastArticleAt": "2026-12-09T10:55:17.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.4.0",
         "url:https://gitlab.com/team-l5r4/l5r4/-/releases/3.3.1",
@@ -480,10 +480,10 @@
     "fvt-systeme-shadowrun-6": {
       "name": "Système Shadowrun 6",
       "url": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"e5700f4b8c1d4013dc69745ba5611d43\"",
       "lastModified": null,
@@ -491,7 +491,7 @@
       "itemCount": 10,
       "lastArticleAt": "2026-10-04T18:30:27.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.11",
         "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.10",
@@ -504,15 +504,15 @@
         "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.3",
         "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.2"
       ],
-      "imageCount": 10
+      "imageCount": 0
     },
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -520,7 +520,7 @@
       "itemCount": 10,
       "lastArticleAt": "2026-11-09T20:45:30.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/2.0.1",
         "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/2.0.0",
@@ -533,15 +533,15 @@
         "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.1",
         "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.0"
       ],
-      "imageCount": 10
+      "imageCount": 0
     },
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -549,7 +549,7 @@
       "itemCount": 10,
       "lastArticleAt": "2026-08-01T07:52:47.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.3.2",
         "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.3.1",
@@ -562,15 +562,15 @@
         "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.5",
         "url:https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.4"
       ],
-      "imageCount": 10
+      "imageCount": 0
     },
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -578,7 +578,7 @@
       "itemCount": 10,
       "lastArticleAt": "2026-12-18T09:04:26.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.6.0",
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.5.0",
@@ -591,15 +591,15 @@
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.0",
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.2.0"
       ],
-      "imageCount": 10
+      "imageCount": 0
     },
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -630,12 +630,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T09:41:15.283Z",
+      "lastCheck": "2026-12-28T09:43:17.746Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:41:15.283Z",
+      "lastSuccess": "2026-12-28T09:43:17.746Z",
       "error": null,
-      "etag": "\"07d2c3c24163a1503f300d68f4932033f977ad50e78969d6fa0228a3333d0114\"",
+      "etag": "\"6a90d644c79e7de08e156f1d311e3e417d4bc6e039eb6c04b43716b171ccfd40\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 0,
@@ -920,7 +920,7 @@
       "title": "Shadowrun Anarchy 2 v14.6.0",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.6.0",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.6.0",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.6.0 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed feat: thermographic and low-light vision on the canvas (metatypes, feats) by @dbyzero in #155 Full Changelog: v14.5.0...v14.6.0",
       "publishedAt": "2026-12-18T09:04:26.000Z",
       "categories": [],
@@ -936,7 +936,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Présentation du module Metamorph sur Foundry VTT",
@@ -1011,7 +1012,7 @@
       "title": "Shadowrun Anarchy 2 v14.5.0",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.5.0",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.5.0",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.5.0 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed feat: astral plane on the canvas (perception, projection, spirits, auras) by @dbyzero in #154 Full Changelog: v14.4.2...v14.5.0",
       "publishedAt": "2026-11-26T11:01:46.000Z",
       "categories": [],
@@ -1027,13 +1028,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Shadowrun Anarchy 2 v14.4.2",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.4.2",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.4.2",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.4.2 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 Full Changelog: v14.4.1...v14.4.2",
       "publishedAt": "2026-11-24T09:54:36.000Z",
       "categories": [],
@@ -1049,13 +1051,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Shadowrun Anarchy 2 v14.4.1",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.4.1",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.4.1",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.4.1 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 Full Changelog: v14.4.0...v14.4.1",
       "publishedAt": "2026-11-24T09:11:54.000Z",
       "categories": [],
@@ -1071,13 +1074,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Shadowrun Anarchy 2 v14.4.0",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.4.0",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.4.0",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.4.0 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed feat: reroll action (same roll, single use, keeps first complication … by @l34ndr3-web in #141 fix(types): resolve the 88 TypeScript errors (tsc --noEmit) by @dbyzero in #153 feat: NPC roll mode (fixed success threshold instead of dice roll) by @l34ndr3-web in #142 fix(npc-generator): show dialog labels in the active language by @kenken-trpg in #148 test: define the Foundry globals the test suite needs at import time by @kenken-trpg in #149 feat(i18n): add complete German (de) localization by @headcrash2k in #151 Performed some cleanup on the Character Sheet template & styles by @Kyle-B in #152 New Contributors @l34ndr3-web made their first contribution in #141 @dbyzero made their first contribution in #153 @kenken-trpg made their first contribution in #148 @headcrash2k made their first contribution in #151 @Kyle-B made their first contribution in #152 Full Changelog: v14.3.3...v14.4.0",
       "publishedAt": "2026-11-24T08:32:07.000Z",
       "categories": [],
@@ -1093,7 +1097,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Présentation du module Phones & Computers sur Foundry VTT",
@@ -1145,7 +1150,7 @@
       "title": "2.0.1",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/2.0.1",
       "guid": "tag:github.com,2008:Repository/1005852984/2.0.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Fiche Eminence : cases de valeur des atouts à leur place sous Firefox",
       "publishedAt": "2026-11-09T20:45:30.000Z",
       "categories": [],
@@ -1161,7 +1166,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Module Warhammer 40K Imperium Maledictum Macharian Requisition Guide pour Foundry VTT",
@@ -1190,7 +1196,7 @@
       "title": "2.0.0",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/2.0.0",
       "guid": "tag:github.com,2008:Repository/1005852984/2.0.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Nouvelles fonctionnalités Règle optionnelle « Le jeu des factions » (chapitre « La lutte au quotidien », p. 90-94), activée par le paramètre « Activer le Jeu des Factions » : relations avec jusqu'à 3 atouts collégiaux et une complication collégiale chacune, potentiel collégial, atouts de faction dans la fenêtre de jet (jeton pris dans la réserve collégiale), complication collégiale à la place de jetons dépensés ; une complication (individuelle ou collégiale) peut remplacer le jeton d'un atout collégial payant ; une complication collégiale créée lors d'un jet ne peut viser qu'une faction qui n'en a pas encore (une seule par faction, livre 2 p. 90), les autres sont grisées dans la fenêtre de jet, et si la cible n'est plus disponible au moment du lancer, le jet est annulé sans rien dépenser (issue #17) Réserve collégiale : avec les factions, la fenêtre reproduit la feuille collégiale étendue du livre (médaillon Potentiel, colonne Relations avec 3 lignes d'atouts et une ligne de complication par relation) ; le MJ saisit directement sur les lignes en mode édition, la colonne Relations garde sa position de défilement et le champ actif garde le focus à chaque modification ; en mode lectur",
       "publishedAt": "2026-11-07T12:01:17.000Z",
       "categories": [],
@@ -1206,13 +1212,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "5.3.29 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.29",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.29",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "Various quality of life stuff! Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.29/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.29 Changelog From a player's side Added a \"Notes\" field for SPC sheets Veilza Allowed for the changing of the names of group headers Veilza Quality of Life for the compendium browser, including: Dot ratings now display on the compendium browser, added the ability to sort by dot rating, added the ability to filter by dot rating, opening the compendium browser from a character sheet now disables options from other splats, search bar now updates results as you type Veilza Improved the layout of the Storyteller Menu Veilza From a developer's side Added Stylelint and custom Handlebars linting Veilza Added Prettier linting to Handlebars and LESS files Veilza Converted the Storyteller Menu to AppV2 Veilza",
       "publishedAt": "2026-10-30T06:28:15.000Z",
       "categories": [],
@@ -1228,7 +1235,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Présentation du module Combat Focus sur Foundry VTT",
@@ -1303,7 +1311,7 @@
       "title": "release-4.0.11",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.11",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.11",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Bug Fixes Fix Item.getRollData() so Items that arent on Actors can be opened Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.11/system.json",
       "publishedAt": "2026-10-04T18:30:27.000Z",
       "categories": [],
@@ -1319,13 +1327,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "release-4.0.10",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.10",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.10",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "System Improvements Cyberware can now have a disabled Data Cable Interface (#334) Matrix Devices now have their Wireless Interface enabled by default (#334) When a PAN is down, online Matrix Devices now have a Roll Firewall button on their ItemSheet (#334) Augmentations now show a Rating (R1) behind their on the Character sheet (#351) Augmentations and Gear now show a Rating (R1) behind their on the NPC summary sheet (#351) Bug Fixes Fix input fields on the Contact and Lifestyle sheets that were too small (#349) Fix Adept Powers not properly showing Levels (#347) Fix Metamagic not properly showing Levels Fix Software gear items not showing Rating on character sheet (#351) Fix rating field not editable on Gear Items (#351) Fix Token HUD not updated to FoundryVTT v14 (#344) Fix ActiveEffects sheet so it has a scrollbar in FoundryVTT v14 (#348) Add invisible specialStatus if you assigned Invisible (Improved) via an ActiveEffect (#350) Data Updates Russian translation updates (TheFokin) Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.10/system.json",
       "publishedAt": "2026-10-04T18:30:12.000Z",
       "categories": [],
@@ -1341,7 +1350,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Présentation du module Invincible Starter Set sur Foundry VTT",
@@ -1393,7 +1403,7 @@
       "title": "1.8.4",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.4",
       "guid": "tag:github.com,2008:Repository/1005852984/1.8.4",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Fiche Eminence : refactoring interne de la mise en page (les float sont remplacés par flex et grid dans les blocs Personnage, Harmoniques, Conscience, Timbre et les tableaux), sans changement visuel Fiche Eminence : correction lorsque le nom du personnage est sur 2 lignes",
       "publishedAt": "2026-09-21T21:13:03.000Z",
       "categories": [],
@@ -1409,13 +1419,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "1.8.3",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.3",
       "guid": "tag:github.com,2008:Repository/1005852984/1.8.3",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Fenêtre de jet : un nom d'atout trop long est tronqué (nom complet en infobulle) au lieu de déborder sur la ligne suivante Fiches Eminence et Adversaire : les barres de défilement (verticale et horizontale) sont plus larges et contrastées pour être repérées sur un petit écran Fiche Eminence : suppression de l'espace vide d'environ 300 px sous le contenu (la frise décorative verticale imposait sa hauteur à la fiche) Fiche Eminence : le vide sous « Ton » (bloc Personnage) et sous le dé d'Etincelle (bloc Harmoniques) est réduit de moitié Fiche Eminence : lignes des tableaux Pouvoirs, Atouts et Maîtrises magiques resserrées d'environ 20 %",
       "publishedAt": "2026-09-21T06:35:37.000Z",
       "categories": [],
@@ -1431,13 +1442,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "release-4.0.9",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.9",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.9",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "4.0.9 Bug Fixes Fix Actors going unconcious when their Stun Monitor Max is set to 0 or not existant (e.g. Spirits) (#342) Fix so any change to Matrix CM, wirelessActive and enabled MatrixAccessDevice will also update all open ActorSheets in the same PAN (#335) Fix so the PAN overview only shows sub-PANs if the slaved PAN has an online MatrixAccessDevice (#335) Fix Remote Device Limit so it now properly uses your Persona's DataProcessing (#332) Fix \"Add Edge to your dicepool\" boost still appling the boost if had deselected it (#328) Fix CSS to support FoundryVTT installations on a sub-path (routePrefix set) (#337) Differentiate PAN Device label between \"Device\" and \"Slaved Device\" for Drones and Vehicle items (#333) Data Updates French translation updates (Zakarik) Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.9/system.json",
       "publishedAt": "2026-09-20T18:30:47.000Z",
       "categories": [],
@@ -1453,13 +1465,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "5.3.28 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.28",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.28",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "Fix an issue that would happen with actors in a locked compendium. Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.28/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.28 Changelog From a player's side Fix issue where dropping macros onto the hotbar wasn't working properly Veilza",
       "publishedAt": "2026-09-20T03:38:47.000Z",
       "categories": [],
@@ -1475,7 +1488,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "L5R4 3.3.1",
@@ -1504,7 +1518,7 @@
       "title": "1.8.2",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.2",
       "guid": "tag:github.com,2008:Repository/1005852984/1.8.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Fenêtre de dialogue : gestion de la complication",
       "publishedAt": "2026-09-13T15:46:59.000Z",
       "categories": [],
@@ -1520,7 +1534,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Module Starter Set Warhammer The Old World pour Foundry VTT",
@@ -1595,7 +1610,7 @@
       "title": "Shadowrun Anarchy 2 v14.3.3",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.3.3",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.3.3",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.3.3 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 Full Changelog: v14.3.2...v14.3.3",
       "publishedAt": "2026-09-02T17:57:00.000Z",
       "categories": [],
@@ -1611,13 +1626,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Shadowrun Anarchy 2 v14.3.2",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.3.2",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.3.2",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.3.2 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed fix: run migrations sequentially and stamp the version after they finish by @badaz in #139 Full Changelog: v14.3.1...v14.3.2",
       "publishedAt": "2026-09-01T18:41:28.000Z",
       "categories": [],
@@ -1633,13 +1649,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Shadowrun Anarchy 2 v14.3.1",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.3.1",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.3.1",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.3.1 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed fix(packs): name the FR Ork metatype \"Ork\" so the NPC generator finds it by @badaz in #136 fix(ui): keep section tabs usable on read-only sheets by @badaz in #137 fix(style): apply theme variables without requiring a core theme class by @badaz in #138 New Contributors @badaz made their first contribution in #136 Full Changelog: v14.3.0...v14.3.1",
       "publishedAt": "2026-09-01T15:59:57.000Z",
       "categories": [],
@@ -1655,13 +1672,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "5.3.27 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.27",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.27",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "Fix an issue that would happen with actors in a locked compendium. Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.27/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.27 Changelog From a player's side Fix errors occurring due to actors in locked compendiums Veilza",
       "publishedAt": "2026-08-30T01:30:01.000Z",
       "categories": [],
@@ -1677,7 +1695,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Module SoundFx Library sur Foundry VTT",
@@ -1817,7 +1836,7 @@
       "title": "release-4.0.8",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.8",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.8",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "4.0.8 Bug Fixes Fix importing FoundryVTT actor exported jsons Only add a + in the Active Effect imported modifier text if the modifier is positive Fix actor json importer to not create AEs if a attribute/skill mod is undefined The Fix for ActiveEffect doubling 4.0.5 was causing errors in FoundryVTT v14.365 but not v14.366 // Disabled patch for 14.365 >> UPDATE TO 14.366 if you use v14 ! Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.8/system.json",
       "publishedAt": "2026-08-15T15:41:24.000Z",
       "categories": [],
@@ -1833,13 +1852,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "release-4.0.4",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.4",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.4",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "System Improvements Add Control Rig modifier to Weapon pools Improve operating vehicle/drone Pools to be compliant with CRB Add a system Game Setting to allow Control Rig to also add to Perception pools when jumped-in Add automation to Probe so it is automatically an (Extended, 1 minute) test Bug Fixes Fix vehicles/drones ranged weapon-roll not working (#319) Fix Autosofts not showing Subtype in their Itemsheet and properly use their ratings in Vehicles/Drones Data Updates Russian translation updates (TheFokin) Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.4/system.json",
       "publishedAt": "2026-08-15T13:24:13.000Z",
       "categories": [],
@@ -1855,13 +1875,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "release-4.0.5",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.5",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.5",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Updated the system readme Bug Fixes Fix Gear (Sub)Categories that are defined as optional Matrix Devices not showing that on the ItemSheet Change multiple sub categories to be able to be a Matrix Device Fix bug where Actors PAN wasn't properly set-up in case of ACL changes to your Pan Admin's PAN Fix Rating column in the Equipment tabs Gear sections (#322) Migrate items with needsRating enabled and a value of 0 to a needsRating of disabled (#322) Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.5/system.json",
       "publishedAt": "2026-08-15T13:24:03.000Z",
       "categories": [],
@@ -1877,13 +1898,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "release-4.0.6",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.6",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.6",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "System Improvements Update FoundryVTT compatibility to 14.366 Bug Fixes Change more gear subtypes to have Wireless Matrix capability Fix Active Effect values are doubled in FoundryVTT v14 (#325) Fix not able to create Temporary Effects using the + button in FoundryVTT v14 (#324) Fix unnecessary newlines in the description sections in V14 Fix by Host deployed tokens's their name displayed on character sheet in V14 Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.6/system.json",
       "publishedAt": "2026-08-15T13:23:51.000Z",
       "categories": [],
@@ -1899,13 +1921,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "release-4.0.3",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.3",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.3",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "System Improvements Improve Vehicles tab layout on character sheet Bug Fixes Fix chatbox not working in FoundryVTT v14 due to wrong text editor layout settings (#315) Fix Genesis/Commlink6 json imports into FoundryVTT V14 (#306) Migrate Imaging subtype to Optical for electronic Gear (#309) Fix Release Notes button in Settings tab to open a new browser window (#303) Data Updates Czech translation updates (Lethrendis) Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.3/system.json",
       "publishedAt": "2026-08-15T13:23:38.000Z",
       "categories": [],
@@ -1921,13 +1944,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "release-4.0.7",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.7",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.7",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Bug Fixes Regression fix of 4.0.6 (deleted a line on accident in commit a6062eb when removing a logline) Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.7/system.json",
       "publishedAt": "2026-08-15T13:23:22.000Z",
       "categories": [],
@@ -1943,7 +1967,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Module Did You Hear That ? sur Foundry VTT",
@@ -1972,7 +1997,7 @@
       "title": "5.3.26 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.26",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.26",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "A couple more simple fixes. Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.26/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.26 Changelog From a player's side Fixed an issue where adding a negative custom modifier to a pool that would overflow it from basic dice to advanced dice wasn't applying the overflow to the advanced dice Veilza Show an error when the data ID is empty on an item and a user clicks \"Sync From Data ID.\" Veilza From a developer's side Updated the Archiver dependency Veilza",
       "publishedAt": "2026-08-12T07:53:59.000Z",
       "categories": [],
@@ -1988,13 +2013,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "5.3.25 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.25",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.25",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "A couple more simple fixes. Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.25/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.25 Changelog From a player's side Fixed an issue where \"Chasse\" and \"Territory\" could not be set back to 0 Veilza Fixed an issue where in some instances, trying to add a character to a group was failing due to a lack of a nullcheck Veilza",
       "publishedAt": "2026-08-12T07:52:48.000Z",
       "categories": [],
@@ -2010,7 +2036,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "L5R4 2.5.18",
@@ -2038,7 +2065,7 @@
       "title": "release-4.0.2",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.2",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.2",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Bug Fixes Fix item.migrateData() of pre-4.0.0 Access Devices devRating migration to matrix.deviceRating (#312) Fix Hosts using spiders mental attributes [WIL/INT] on Defense Rolls if those are higher than the ASDF (If there are multiple Spiders, the Spider with highest WIL is used with INT as tiebreaker) (#313) Fix Roll Dialog showing a negative dicepool if the modifier was higher than the original pool (now minimum is 0) Fix error message of importing a wrong json file from Genesis/Commlink6 Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.2/system.json",
       "publishedAt": "2026-08-02T20:12:12.000Z",
       "categories": [],
@@ -2054,7 +2081,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Module Mini Scene Navigation sur Foundry VTT",
@@ -2083,7 +2111,7 @@
       "title": "v14.3.2",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.3.2",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.3.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "Fix Fiche véhicule : quand l'option Cash est activée, le champ « Coût en Cash » remplace désormais le coût XP natif au lieu de s'y ajouter. Le bloc coût du système (.vehicle-cost) est masqué quand le Cash est actif ; il réapparaît si l'option est désactivée.",
       "publishedAt": "2026-08-01T07:52:47.000Z",
       "categories": [],
@@ -2099,13 +2127,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v14.3.1",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.3.1",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.3.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "Paramètres en 2 sections : 💰 Gestion Cash / XP et 🔊 Ambiance Audio UI (pattern renderSettingsConfig validé, matching par label) Véhicules & Drones (acteurs) : champ Coût en Cash sur la fiche véhicule, coût affiché dans la liste des véhicules liés, déduction du Cash à l'acquisition (glissement) Libellés raccourcis : Coût en Cash — Véhicules/Drones Renommage : Gab's SRA2 Enhancements (titre, label pack, README) i18n FR/EN complète",
       "publishedAt": "2026-07-31T09:55:19.000Z",
       "categories": [],
@@ -2121,13 +2150,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v14.3.0",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.3.0",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.3.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "Base propre v14 : repart du code d'avant l'UI (économie SRA2 + sons uniquement) Compat Foundry v14 : migration DOM natif (helper V1/V2), game.audio.play() pur (fallback AudioHelper supprimé — global retiré du core v14), app.document || app.actor partout Compat système SRA2 v14 : sélecteurs vérifiés contre SRA2 14.3.0 Settings déclaratifs : tableau centralisé, facile à étendre module.json : minimum Foundry 14, verified 14 Suppression de toute la partie UI (sra2-ui.js, sra2-ui.css, settings INTERFACE/CACHER)",
       "publishedAt": "2026-07-31T09:21:54.000Z",
       "categories": [],
@@ -2143,13 +2173,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "5.3.24 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.24",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.24",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "A few little fixes and feature improvements. Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.24/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.24 Changelog From a player's side Added the ability to swap wereforms on the SPC sheets Veilza Added a unique SPC trait for Active Wereform to be displayed Veilza Updated the chat portraits to hide the character's avatar if the content would be hidden from the current user Veilza Fixed some styling issues with the resource headers on group sheets Veilza From a developer's side Fixed an issue where if somehow a group's members list had gotten desynced but the member's \"group\" attribute still listed that group's actor ID, the member would be unable to be added onto any other group. Veilza",
       "publishedAt": "2026-07-30T23:30:27.000Z",
       "categories": [],
@@ -2165,13 +2196,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v14.2.10 — Settings épurés (ordre + émojis, zéro hack)",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.10",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.2.10",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "v14.2.10 — Settings épurés J'ai supprimé TOUT le code d'organisation visuelle des settings qui ne marchait pas : settings-org.js supprimé Séparateurs _sec_* supprimés CSS des sections/collapse supprimé Ce qui reste : les settings sont enregistrés dans l'ordre (💰 ÉCONOMIE → 🔊 SONS → 🖥️ INTERFACE → 🙈 CACHER), avec des émojis pour repérer les groupes visuellement. Foundry les affiche dans cet ordre. Point. Ça fait moins de lignes, moins de bugs, et surtout ça MARCHE dans toutes les versions de Foundry. Fonctionnalités préservées : Économie (Cash/XP), Sons, Interface, Cacher — tous présents Chat controls below : déplacement DOM JS (hook renderChatLog) Chat layout : plus de display:flex qui cassait les autres onglets Hotbar toggle, drag measure, format bar, sidebar startup, auto-unpause",
       "publishedAt": "2026-07-30T20:55:00.000Z",
       "categories": [],
@@ -2187,13 +2219,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v14.2.9 — settings-org.js en script classique (compat Foundry)",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.9",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.2.9",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "v14.2.9 — settings-org.js en script classique 🔧 Le vrai fix : les exports ES ne marchent pas dans Foundry v14 Ce qui ne marchait pas depuis le début : settings-org.js utilisait export function initSettingsOrg() chargé par import depuis init.js. Foundry v14 ne résout pas correctement les imports ES modules entre fichiers — le hook renderSettingsConfig n'était jamais enregistré. Solution : settings-org.js est maintenant chargé comme un script classique via \"scripts\" dans module.json (pas \"esmodules\"). Plus d'import, plus d'export. Le code s'exécute directement dans le scope global Foundry. Changements module.json : ajout de \"scripts\": [\"scripts/settings-org.js\"] (chargé avant les ES modules) settings-org.js : réécrit sans exports/imports, variables préfixées SRA2_ORG_* init.js : retiré l'import de settings-org.js et l'appel à initSettingsOrg() CSS : retiré le #chat { display: flex } qui cassait le layout des autres onglets Fonctionnalités (inchangées) Sections 💰 🔊 🖥️ 🙈 avec titres dorés Settings groupés sous leurs sections (réordonnancement DOM) Bouton collapse pour la section CACHER Tous les UI tweaks (hotbar, chat, sidebar, drag measure, etc.)",
       "publishedAt": "2026-07-30T20:49:32.000Z",
       "categories": [],
@@ -2209,13 +2242,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v14.2.8 — Settings groupés sous leurs sections + fix layout chat",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.8",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.2.8",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "v14.2.8 — Settings groupés sous leurs sections + fix layout chat 🔧 Settings : regroupement sous les sections Foundry trie les settings par ordre alphabétique des clés — les settings étaient dispersés, pas sous leurs sections. Solution : le hook renderSettingsConfig réordonne maintenant le DOM en déplaçant chaque setting après son séparateur de section. Les settings sont physiquement groupés sous leur titre. 🔧 Chat : layout cassé sur les autres onglets Le CSS #chat { display: flex } s'appliquait globalement et cassait le layout quand on était sur un autre onglet (ex: Actors avec le chat visible en dessous). Solution : supprimé le display:flex sur #chat. Le déplacement des contrôles se fait uniquement par JS DOM move (inchangé), sans toucher au layout du parent. Architecture settings-org.js findExact() — match par label exact pour les sections findByText() / findAllByText() — match par texte pour les settings KEY_LABEL map — chaque clé a son texte français unique pour le match anchor.after(el) — déplace chaque setting sous sa section dans le DOM Bouton collapse dans CACHER avec protection anti-duplication",
       "publishedAt": "2026-07-30T20:42:33.000Z",
       "categories": [],
@@ -2231,13 +2265,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v14.2.7 — Sélecteurs par label (compat v14 garantie)",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.7",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.2.7",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "v14.2.7 — Sélecteurs par label (compat v14 garantie) 🔧 Fix : bouton CACHER ne s'affichait pas La cause : Foundry v14 a changé le format HTML du formulaire de settings. Les data attributes (data-setting-id, data-key) ne sont pas fiables d'une version à l'autre. Solution : Ne plus utiliser de data attributes. Chercher les sections et les toggles par leur texte de label exact ($('.form-group').filter(lbl.text() === '💰 ÉCONOMIE')). Ça marche dans toutes les versions de Foundry, même si le HTML change — tant que le label est visible, le sélecteur fonctionne. Changements findGroupByLabel(html, labelText) — match exact du texte findGroupByPartialLabel(html, partialText) — match partiel (pour les toggles CACHER) Plus de warning si section non trouvée (utile pour debug) Création d'un .form-fields si absent (fallback DOM) Protection anti-duplication du bouton",
       "publishedAt": "2026-07-30T20:39:20.000Z",
       "categories": [],
@@ -2253,13 +2288,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v14.2.6 — Multi-sélecteurs settings + robustesse",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.6",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.2.6",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "v14.2.6 — Multi-sélecteurs settings + robustesse 🔧 Fix critique Bouton CACHER : le sélecteur data-setting-id ne matchait plus dans Foundry v14. Nouvelle fonction findGroup() qui essaie 4 formats de data attribute + recherche par texte de label. Autres correctifs app.actor → app.document || app.actor (crash potentiel si Foundry retire l'alias) Protection anti-duplication du bouton collapse Fallback si .form-fields absent dans le DOM Log warning pour déboguer les sections non trouvées Rapport d'audit complet 14 bugs identifiés dans AUDIT_REPORT.md.",
       "publishedAt": "2026-07-30T16:15:55.000Z",
       "categories": [],
@@ -2275,13 +2311,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v14.2.5 — Paramètres natifs Foundry (propre)",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.5",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.2.5",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "v14.2.5 — Architecture refaite proprement Changements Plus de config-app.js / FormApplication / registerMenu — tout est dans la liste native Foundry Settings en config:true — visibles directement dans Module Settings Sections avec titres : 💰 ÉCONOMIE / 🔊 SONS / 🖥️ INTERFACE / 🙈 CACHER (dorés, séparateurs) Bouton collapse dans la section CACHER — cliquer pour déplier les 17 toggles Exports nommés (plus de side-effect imports) — initSettingsOrg() appelé explicitement depuis init.js CSS nettoyé — plus de code mort de l'ancienne config-app Fichiers scripts/init.js → imports nommés + appels explicites scripts/settings.js → 4 séparateurs sec* + 34 settings en config:true scripts/settings-org.js → export initSettingsOrg, hook renderSettingsConfig styles/sra2-ui.css → styles UI + séparateurs uniquement Fonctionnalités (inchangées) Économie : Cash/XP séparés sur les fiches Sons : audio à l'ouverture/fermeture Interface : drag measure, format bar, chat controls, sidebar startup, hotbar collapse, hide chat peek, auto-unpause Cacher : navigation, contrôles, hotbar, logo, joueurs, 12 onglets sidebar",
       "publishedAt": "2026-07-30T16:13:17.000Z",
       "categories": [],
@@ -2297,13 +2334,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v14.2.4 — Paramètres natifs Foundry avec sections",
       "link": "https://github.com/Gabryel666/Gab-SRA2-Enhancements/releases/tag/v14.2.4",
       "guid": "tag:github.com,2008:Repository/1165793112/v14.2.4",
-      "imageUrl": "https://avatars.githubusercontent.com/u/65908230?s=60&v=4",
+      "imageUrl": null,
       "description": "v14.2.4 — Paramètres natifs Foundry avec sections PARAMÈTRES DIRECTEMENT DANS LA LISTE FOUNDRY (plus de bouton Configuration) : ━━━ 💰 ÉCONOMIE ━━━ ━━━ 🔊 SONS ━━━ ━━━ 🖥️ INTERFACE ━━━ ━━━ 🙈 CACHER ━━━ Titres en doré, lignes de séparation, champs de formulaire masqués.",
       "publishedAt": "2026-07-30T16:10:22.000Z",
       "categories": [],
@@ -2319,13 +2357,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Shadowrun Anarchy 2 v14.3.0",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.3.0",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.3.0",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.3.0 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 Full Changelog: v14.2.0...v14.3.0",
       "publishedAt": "2026-07-20T20:31:07.000Z",
       "categories": [],
@@ -2341,13 +2380,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Shadowrun Anarchy 2 v14.2.0",
       "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.2.0",
       "guid": "tag:github.com,2008:Repository/1048699330/v14.2.0",
-      "imageUrl": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+      "imageUrl": null,
       "description": "Shadowrun Anarchy 2 - v14.2.0 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 Full Changelog: v14.1.8...v14.2.0",
       "publishedAt": "2026-07-20T20:01:30.000Z",
       "categories": [],
@@ -2363,13 +2403,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "5.3.23 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.23",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.23",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "Related to a fix from the last release, this release includes a fix where updating the health or willpower on actors was spamming \"User lacks permission\" errors to all non-owners of the actor that was updated. Also! Finally fixed rollable items not being rollable when dragging them into the Macro hotbar. Also also, updates to the Japanese translations. Finally, enabled removing the Predator Type/Resonance items from the sheets. Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.23/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.23 Changelog From a player's side Added Japanese translations for Werewolf and improved Vampire Japanese translations kenken-trpg Restored the rollable item drag-and-drop into the macro hotbar functionality Veilza Added the ability to remove Predator Type and Resonance items by opening up the item, clicking the three dots in the item's header and selecting \"Remove Items, mirrori",
       "publishedAt": "2026-07-18T18:51:25.000Z",
       "categories": [],
@@ -2385,13 +2426,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "5.3.22 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.22",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.22",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "Fixing an issue where health and willpower token bars were getting stuck as one value and never updating. Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.22/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.22 Changelog From a player's side Fixed an issue where health and willpower token bars were never being updated. Veilza",
       "publishedAt": "2026-07-05T13:52:41.000Z",
       "categories": [],
@@ -2407,13 +2449,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "5.3.21 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.21",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.21",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "Just a fix for the LockView module affecting the sheet's navigation bar spacing, and also to stop people from sitting in an endless loop of updating to 5.3.19 over and over again. Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.21/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.21 Changelog From a player's side Fixed an issue where the \"LockView\" module was causing the navigation bars on the actor sheets to have odd spacing. Veilza Fixed an issue where the system would always appear to have an update due to a field on the system.json that wasn't properly updated with the last release Veilza",
       "publishedAt": "2026-07-01T20:48:39.000Z",
       "categories": [],
@@ -2429,13 +2472,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "5.3.20 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.20",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.20",
-      "imageUrl": "https://avatars.githubusercontent.com/u/113429647?s=60&v=4",
+      "imageUrl": null,
       "description": "Bunch of fixes and a couple of really interesting upgrades - plus, there's a new \"Guiding Spirit\" item for group sheets! Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.20/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.20 Changelog From a player's side Fixed issues where the chronicle, tenet, and equipment fields weren't saving on the group sheets. Veilza Fixed an issue where adding a new group sheet wouldn't re-render the actors sidebar until a page reload, causing it to not convert to a \"folder\" appearance Veilza Adjusted the counters to order aggravated damage in front of superficial damage Veilza Added a new \"Guiding Spirit\" item for Pack group sheets. Veilza Fixed an issue where tall/wide icons on item sheets were getting stretched or shrunk Veilza Added the ability to open data items while the sheet is locked Veilza Upgraded the item sheets to be able to be in a read-only mode, linked to whet",
       "publishedAt": "2026-06-27T22:21:27.000Z",
       "categories": [],
@@ -2451,7 +2495,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "L5R4 2.5.17",
@@ -2721,7 +2766,7 @@
       "title": "v0.1.3 - Application V2 migration",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.3",
       "guid": "tag:github.com,2008:Repository/980008479/v0.1.3",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Application V2 migration Actor sheet V2 Item sheet V2 Dialog V2 Application V2",
       "publishedAt": "2026-05-20T20:28:06.000Z",
       "categories": [],
@@ -2737,7 +2782,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "L5R4 2.5.5",
@@ -2831,7 +2877,7 @@
       "title": "1.8.1",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.1",
       "guid": "tag:github.com,2008:Repository/1005852984/1.8.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Fix compteur d'envolées/fausses notes multiplié à tort lors des relances de dés d'atouts",
       "publishedAt": "2026-05-14T15:05:13.000Z",
       "categories": [],
@@ -2847,7 +2893,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "L5R4 2.5.1",
@@ -2875,7 +2922,7 @@
       "title": "1.8.0",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.8.0",
       "guid": "tag:github.com,2008:Repository/1005852984/1.8.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Objet pouvoir : ajout de l'attribut Citation Ajout du compendium des pouvoirs : 127 pouvoirs au total (94 peuples classés dans l'ordre du livre + 5 gamme + 3 ton + 25 clés) Prétirés : mise à jour des pouvoirs par rapport aux citations Quelques correctifs css Optimisations techniques diverses Fiche Eminence en mode Edition : les icônes Editer/Supprimer s'affichent horizontalement et non plus verticalement",
       "publishedAt": "2026-05-11T17:35:30.000Z",
       "categories": [],
@@ -2891,13 +2938,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "1.7.2",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.2",
       "guid": "tag:github.com,2008:Repository/1005852984/1.7.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Correction des maitrises magiques de Rio Rim et Tetras (non inclus dans la 1.7.1)",
       "publishedAt": "2026-05-10T15:12:58.000Z",
       "categories": [],
@@ -2913,13 +2961,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.1.4 - Compatibilité v13",
       "link": "https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.4",
       "guid": "tag:github.com,2008:Repository/502712444/v0.1.4",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": "https://opengraph.githubassets.com/4d953993d32ece3586a53f62910f6db11f7bf11005fdb919d7c5cf87c085cd2c/Dellatosa/wallow-wide/releases/tag/v0.1.4",
       "description": "No content.",
       "publishedAt": "2026-05-10T10:01:33.000Z",
       "categories": [],
@@ -2935,7 +2984,9 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:43:17.746Z"
     },
     {
       "title": "L5R4 2.5",
@@ -2963,7 +3014,7 @@
       "title": "1.7.1",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.1",
       "guid": "tag:github.com,2008:Repository/1005852984/1.7.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Correction des maitrises magiques de Rio Rim et Tetras",
       "publishedAt": "2026-05-08T17:16:01.000Z",
       "categories": [],
@@ -2979,13 +3030,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "1.7.0",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.0",
       "guid": "tag:github.com,2008:Repository/1005852984/1.7.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/163632?s=60&v=4",
+      "imageUrl": null,
       "description": "Ajout du journal Ecran qui contient l'image de l'écran et l'image de chacun des 4 volets de l'écran Ajout d'une macro qui permet d'afficher l'image de l'Harmonde Régénération des packs de scène pour être compatible avec Foundry V14",
       "publishedAt": "2026-05-08T17:00:24.000Z",
       "categories": [],
@@ -3001,7 +3053,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "L5R4 2.4",
@@ -3447,7 +3500,7 @@
       "title": "v0.2.2 - Adaptation couleur Campaign Codex",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.2",
       "guid": "tag:github.com,2008:Repository/399726131/v0.2.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "No content.",
       "publishedAt": "2025-11-23T12:02:12.000Z",
       "categories": [],
@@ -3463,7 +3516,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "L5R4 0.16.1",
@@ -3777,7 +3831,7 @@
       "title": "v 0.1.1 - Beta (foundry v13)",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.1",
       "guid": "tag:github.com,2008:Repository/980008479/v0.1.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Foundry v13 compatibility Beta version for test game sessions",
       "publishedAt": "2025-09-23T13:45:14.000Z",
       "categories": [],
@@ -3793,13 +3847,14 @@
           "status": "filtered",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.3.2 - Correction Dice so Nice",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.3.2",
       "guid": "tag:github.com,2008:Repository/372183969/v0.3.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": "https://opengraph.githubassets.com/8511ceb3fb51bacfc458e5bf9bc96c40ea26162b95907f7ffd2992121e9a5368/Dellatosa/Agone/releases/tag/v0.3.2",
       "description": "Correction des message de jets de dés pour Dice so Nice v5",
       "publishedAt": "2025-09-14T18:04:26.000Z",
       "categories": [],
@@ -3815,13 +3870,15 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:43:17.746Z"
     },
     {
       "title": "v0.3.1 - Corrections mineures",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.3.1",
       "guid": "tag:github.com,2008:Repository/372183969/v0.3.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": "https://opengraph.githubassets.com/8fb106a7e1019853fd8c7114e60eaef09c22905a61e16333e574943eed45009b/Dellatosa/Agone/releases/tag/v0.3.1",
       "description": "Correction du problème de sélection de la compétence d'arme, qui provoquait le message erroné \"Arme non maitrisée\" lors des jets depuis la fiche d'arme du chat. Correction du problème qui empêchait de lancer un sort autre que le premier depuis la fiche danseur du chat.",
       "publishedAt": "2025-09-14T10:19:30.000Z",
       "categories": [],
@@ -3837,13 +3894,15 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:43:17.746Z"
     },
     {
       "title": "v0.2.1 - Correction",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.1",
       "guid": "tag:github.com,2008:Repository/399726131/v0.2.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Compatibilité v13",
       "publishedAt": "2025-09-13T16:32:35.000Z",
       "categories": [],
@@ -3859,13 +3918,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.3.0",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.3.0",
       "guid": "tag:github.com,2008:Repository/372183969/v0.3.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": "https://opengraph.githubassets.com/6ba9230f9c108f3cbc72b81cfde1b2c6c7b183a3b7187f81cf0fd7ddd457d572/Dellatosa/Agone/releases/tag/v0.3.0",
       "description": "Refonte css des fiches pjs et pnjs Refonte css des messages dans le chat Gestion des points de création pour les pjs Gestion de l'attribution d'experience pour les pjs Mode de création libre (uniquement pour l'EG) Pour les pnj de type Demon, mode libre ou par attribution de points d'Appel",
       "publishedAt": "2025-09-13T16:26:01.000Z",
       "categories": [],
@@ -3881,13 +3941,15 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:43:17.746Z"
     },
     {
       "title": "v0.2.6 - Refonte bloc arts magiques et conjuration",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.2.6",
       "guid": "tag:github.com,2008:Repository/372183969/v0.2.6",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": "https://opengraph.githubassets.com/b80fd65600e0568d42497b0f269ed0f1099430f7236d2f7115da8118e991c9f3/Dellatosa/Agone/releases/tag/v0.2.6",
       "description": "No content.",
       "publishedAt": "2025-07-18T10:50:30.000Z",
       "categories": [],
@@ -3903,13 +3965,15 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:43:17.746Z"
     },
     {
       "title": "v0.1.0 - Beta play tests version",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.0",
       "guid": "tag:github.com,2008:Repository/980008479/v0.1.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "No content.",
       "publishedAt": "2025-07-18T10:31:00.000Z",
       "categories": [],
@@ -3925,13 +3989,14 @@
           "status": "filtered",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.0.2 - Minor fix",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.2",
       "guid": "tag:github.com,2008:Repository/980008479/v0.0.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Minor fix after tests",
       "publishedAt": "2025-05-30T09:01:10.000Z",
       "categories": [],
@@ -3947,13 +4012,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.0.1b - Minor fix",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1b",
       "guid": "tag:github.com,2008:Repository/980008479/v0.0.1b",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Minor fix after first tests",
       "publishedAt": "2025-05-30T08:58:22.000Z",
       "categories": [],
@@ -3969,13 +4035,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.0.1",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1",
       "guid": "tag:github.com,2008:Repository/980008479/v0.0.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "roll chat card finished",
       "publishedAt": "2025-05-28T20:43:21.000Z",
       "categories": [],
@@ -3991,13 +4058,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.2.0 - Intégration des dés",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.0",
       "guid": "tag:github.com,2008:Repository/399726131/v0.2.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Intégration des dés the expanse dans le module Pour Dice So Nice Carte de chat lors des jets",
       "publishedAt": "2025-02-05T18:56:44.000Z",
       "categories": [],
@@ -4013,13 +4081,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.1.3 - Correction couleur de fond de page du journal",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.1.3",
       "guid": "tag:github.com,2008:Repository/399726131/v0.1.3",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Correction couleur de fond de page du journal",
       "publishedAt": "2025-02-02T16:02:53.000Z",
       "categories": [],
@@ -4035,13 +4104,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "V0.2.5 - Correction Héroisme",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.2.5",
       "guid": "tag:github.com,2008:Repository/372183969/v0.2.5",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Correction du bouton de régénération des points d'héroïsme Correction du bug de retrait de points de vie lors d'un jet de caractéristique avec l'utilisation d'un point d'héroïsme",
       "publishedAt": "2024-11-17T20:51:12.000Z",
       "categories": [],
@@ -4057,13 +4127,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.2.4 - Corrections diverses",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.2.4",
       "guid": "tag:github.com,2008:Repository/372183969/v0.2.4",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Corrections des fiche de perso terne Correction du CSS",
       "publishedAt": "2024-11-11T16:21:26.000Z",
       "categories": [],
@@ -4079,13 +4150,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.2.3",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.2.3",
       "guid": "tag:github.com,2008:Repository/372183969/v0.2.3",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "v0.2.3",
       "publishedAt": "2024-11-11T16:08:30.000Z",
       "categories": [],
@@ -4101,13 +4173,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.2.2",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.2.2",
       "guid": "tag:github.com,2008:Repository/372183969/v0.2.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "v0.2.2",
       "publishedAt": "2024-11-07T18:34:56.000Z",
       "categories": [],
@@ -4123,13 +4196,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.2.1",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.2.1",
       "guid": "tag:github.com,2008:Repository/372183969/v0.2.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "v0.2.1",
       "publishedAt": "2024-11-06T19:53:24.000Z",
       "categories": [],
@@ -4145,13 +4219,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.2.0 - Refonte perso et chat",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.2.0",
       "guid": "tag:github.com,2008:Repository/372183969/v0.2.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Refonte de la la feuille de personnage (base + compétences, combat et magie) Refonte des cartes de résultat dans le chat",
       "publishedAt": "2024-11-06T19:32:39.000Z",
       "categories": [],
@@ -4167,7 +4242,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "0.9.5",
@@ -4305,7 +4381,7 @@
       "title": "v0.1.2 - Compatibilité v11",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.1.2",
       "guid": "tag:github.com,2008:Repository/399726131/v0.1.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Compatibilité v11 vérifiée",
       "publishedAt": "2024-03-17T14:06:38.000Z",
       "categories": [],
@@ -4321,13 +4397,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.1.3 - Compatibilité v11 + adaptations",
       "link": "https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.3",
       "guid": "tag:github.com,2008:Repository/502712444/v0.1.3",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": "https://opengraph.githubassets.com/b82ebb913cc537f4eaa98d7187af0102210ae4d738b8c54adbccd12f9c790ba6/Dellatosa/wallow-wide/releases/tag/v0.1.3",
       "description": "La release contient les évolutions suivantes : Cette version est compatible avec Foundry v11 Adaptation au nouveau fonctionnement des Traits/Hobby/Métiers : -> Les jets de dés 'Métiers' prennent automatiquement le meilleur dé. -> Les jets de dés 'Traits' et 'Hobby' permettent la sélection du meilleur dé après le jet pour 1 Point de Drame. -> Une popup apparait sur un jet de dés 'Traits', pour permettre la sélection de la caractéristique utilisée. La caractéristique par défaut (celle de la fiche 'Trait') est présélectionnée.",
       "publishedAt": "2024-03-16T23:19:45.000Z",
       "categories": [],
@@ -4343,7 +4420,9 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:43:17.746Z"
     },
     {
       "title": "0.8.9",
@@ -4547,7 +4626,7 @@
       "title": "Corrections mineures",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.1.1",
       "guid": "tag:github.com,2008:Repository/399726131/v0.1.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Fond de page du journal",
       "publishedAt": "2023-08-27T08:46:54.000Z",
       "categories": [],
@@ -4563,13 +4642,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.1.2 - Fiche PNJ + correctifs",
       "link": "https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.2",
       "guid": "tag:github.com,2008:Repository/502712444/v0.1.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": "https://opengraph.githubassets.com/73e91f249992b446f2a64cade1d3e5869a433d9c225ad8a521f3e99845076b21/Dellatosa/wallow-wide/releases/tag/v0.1.2",
       "description": "La release contient les évolutions suivantes : Correction des jets de dés Ajout d'une fiche de personnage spécifique pour les actors du type \"pnj\" Affichage automatique d'un symbole Journal sur la fiche pnj si le système retrouve une page de journal au nom du pnj. Un click sur le symbole ouvre le journal sur cette page.",
       "publishedAt": "2023-05-03T17:37:54.000Z",
       "categories": [],
@@ -4585,13 +4665,15 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:43:17.746Z"
     },
     {
       "title": "v0.1.1 - Ajustement règles de jeu",
       "link": "https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.1",
       "guid": "tag:github.com,2008:Repository/502712444/v0.1.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": "https://opengraph.githubassets.com/f7b2791d1ae3e715ec2847af35351fb83aabb042727a0b7fc252da0159c7ef84/Dellatosa/wallow-wide/releases/tag/v0.1.1",
       "description": "Suppression du système de niveau sur les Métiers et Hobbies Ajustement des jet de dés et de la dépense de Drame en conséquence Ajout de le possibilité de d'ajouter des points de Drame à un PJ depuis le widget Drame",
       "publishedAt": "2023-04-13T19:09:48.000Z",
       "categories": [],
@@ -4607,7 +4689,9 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:43:17.746Z"
     },
     {
       "title": "0.7.9",
@@ -4679,7 +4763,7 @@
       "title": "v0.1.0",
       "link": "https://github.com/Dellatosa/wallow-wide/releases/tag/v0.1.0",
       "guid": "tag:github.com,2008:Repository/502712444/v0.1.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Première release - octobre 2022",
       "publishedAt": "2022-10-15T13:38:00.000Z",
       "categories": [],
@@ -4695,13 +4779,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Foundry v10 compatibility",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.1.0",
       "guid": "tag:github.com,2008:Repository/399726131/v0.1.0",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "No content.",
       "publishedAt": "2022-09-04T19:58:21.000Z",
       "categories": [],
@@ -4717,13 +4802,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.0.3",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.3",
       "guid": "tag:github.com,2008:Repository/399726131/v0.0.3",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "No content.",
       "publishedAt": "2022-08-31T19:27:48.000Z",
       "categories": [],
@@ -4739,13 +4825,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.0.2 - pour test",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.2",
       "guid": "tag:github.com,2008:Repository/399726131/v0.0.2",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "No content.",
       "publishedAt": "2021-09-01T16:53:14.000Z",
       "categories": [],
@@ -4761,13 +4848,14 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "v0.0.1",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.1",
       "guid": "tag:github.com,2008:Repository/399726131/v0.0.1",
-      "imageUrl": "https://avatars.githubusercontent.com/u/68203012?s=60&v=4",
+      "imageUrl": null,
       "description": "Première release de test",
       "publishedAt": "2021-08-26T20:01:40.000Z",
       "categories": [],
@@ -4783,7 +4871,8 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageSource": null
     },
     {
       "title": "Muter sans rester mute; l’interview de Lynkus.",
@@ -6435,7 +6524,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:43:17.746Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "6.0.0",
@@ -6456,7 +6548,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:43:17.746Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "5.2.1",
@@ -6477,7 +6572,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:43:17.746Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "5.2.0",
@@ -6498,7 +6596,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:43:17.746Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "5.1.0",
