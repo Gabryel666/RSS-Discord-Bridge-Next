@@ -5534,7 +5534,15 @@
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-28T11:25:47.058Z"
-      }
+      },
+      "manualDeliveries": [
+        {
+          "requestId": "e67b8006-5c9c-4adb-bb9b-b2cf72883af4",
+          "destinationId": "news",
+          "status": "sending",
+          "updatedAt": "2026-12-28T11:27:34.587Z"
+        }
+      ]
     },
     {
       "title": "Giovanni Calore",
