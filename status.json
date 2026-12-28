@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:47:54.982Z",
+  "updatedAt": "2026-12-28T16:18:33.688Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -1243,7 +1243,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T16:18:33.688Z"
+      }
     },
     {
       "title": "OpenAI TUE la souris et Tetris piège des IA, ouf + IA et recherche médicale",
@@ -2848,7 +2853,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T16:18:33.688Z"
+      }
     },
     {
       "title": "Madness Inside gratuit sur itch.io",
@@ -2873,7 +2883,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T16:18:33.688Z"
+      }
     },
     {
       "title": "Exit Limbo: Opening gratuit sur IndieGala",
@@ -2898,7 +2913,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T16:18:33.688Z"
+      }
     },
     {
       "title": "GigaBash gratuit sur STOVE",
@@ -9631,7 +9651,7 @@
     }
   ],
   "summary": {
-    "checked": 1,
+    "checked": 0,
     "newArticles": 0,
     "stored": 316,
     "active": 17,
