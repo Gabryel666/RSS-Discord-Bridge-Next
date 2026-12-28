@@ -138,6 +138,7 @@
         "footerIcon": "",
         "thumbnailUrl": "",
         "showButton": false,
+        "showMediaLink": false,
         "buttonLabel": "Lire l’article",
         "separator": true,
         "separatorSpacing": "small",
@@ -146,7 +147,7 @@
         "titleSize": "normal",
         "customFields": []
       },
-      "intervalMinutes": 720
+      "intervalMinutes": 360
     },
     {
       "id": "7628a863-5464-4c12-a06d-04675d88d486",
@@ -338,7 +339,7 @@
       "collectionIds": [
         "98844f1d-2910-4c4f-a06d-86b3f216cc8e"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 360,
       "enabled": true,
       "firstSync": "future",
       "enrichImages": true
@@ -420,22 +421,6 @@
       "match": "any"
     },
     {
-      "id": "33db40e5-dc91-4f90-b1eb-9e0ab72c094a",
-      "name": "Jeux gratuits → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
-      "sourceIds": [],
-      "collectionIds": [
-        "98844f1d-2910-4c4f-a06d-86b3f216cc8e"
-      ],
-      "destinationId": "news",
-      "mode": "auto",
-      "publishSince": "2026-12-28T13:51:40.496Z",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "field": "title",
-      "match": "any"
-    },
-    {
       "id": "00a074db-4b12-4d11-9deb-ba5eb0475080",
       "name": "Intelligence Artificielle → 🔹𝖠𝖨",
       "sourceIds": [],
@@ -464,6 +449,22 @@
       "include": [],
       "exclude": [],
       "publishSince": "2026-12-24T10:55:42.125Z",
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
+      "name": "Jeux gratuits → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
+      "sourceIds": [],
+      "collectionIds": [
+        "98844f1d-2910-4c4f-a06d-86b3f216cc8e"
+      ],
+      "destinationId": "news",
+      "mode": "auto",
+      "publishSince": "2026-12-28T13:51:40.496Z",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
       "field": "title",
       "match": "any"
     }
