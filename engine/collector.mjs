@@ -1,5 +1,5 @@
 import {articleKey,validate,plan,collectionInterval} from './core.mjs';
-import {fetchFeed,fetchPageImage,chooseImage} from './fetch-feed.mjs';
+import {fetchFeed,fetchPageImage,chooseImage,probeImage} from './fetch-feed.mjs';
 
 export const emptyState=()=>({schemaVersion:1,updatedAt:null,sources:{},articles:[],summary:{}});
 const MAX_ARTICLES=500;
@@ -10,7 +10,7 @@ function safeError(e){
   if(e?.code==='ENOTFOUND'||e?.code==='EAI_AGAIN')return 'Résolution DNS impossible';
   return 'Flux indisponible ou XML invalide';
 }
-export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false,onArticle=()=>{},imageFetcher=fetcher===fetchFeed?fetchPageImage:null,imageBudget=12}={}){
+export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,now=new Date(),force=false,onArticle=()=>{},imageFetcher=fetcher===fetchFeed?fetchPageImage:null,imageBudget=12,imageProbe=fetcher===fetchFeed?probeImage:null,verificationBudget=4}={}){
   const errors=validate(config);if(errors.length)throw Error(errors.join('; '));
   if(!previous||previous.schemaVersion!==1||!Array.isArray(previous.articles)||!previous.sources)throw Error('État incompatible.');
   const state=structuredClone(previous), date=now.toISOString(), bySource=new Map(config.sources.map(s=>[s.id,s]));
@@ -67,6 +67,19 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
       const routes=plan(config,{[s.id]:[a]}).map(r=>({destinationId:r.destinationId,ruleId:r.ruleId,status:r.status,mode:r.mode}));
       const entry={...a,imageSource:a.imageUrl?(a.imageSource||'feed'):null,key,sourceId:s.id,sourceName:s.name,observedAt:date,baseline:first&&s.firstSync==='future',routes};state.articles.push(entry);keys.set(identity,entry);if(!first)onArticle(entry);
     }
+  }
+  // Check a few stored illustrations independently from feed polling or article publication.
+  // Never confuse a discovered URL with a verified image; preserve the URL for manual retry.
+  if(imageProbe&&verificationBudget>0){
+    const unverified=state.articles.filter(a=>a.imageUrl&&bySource.get(a.sourceId)?.enrichImages!==false&&(!a.imageValidation?.checkedAt||Date.parse(a.imageValidation.checkedAt)<=+now-7*86400000));
+    unverified.sort((a,b)=>String(a.imageValidation?.checkedAt||'').localeCompare(String(b.imageValidation?.checkedAt||''))||String(a.observedAt||'').localeCompare(String(b.observedAt||'')));
+    const chosen=[],sources=new Set();
+    for(const a of unverified){if(!sources.has(a.sourceId)){chosen.push(a);sources.add(a.sourceId);}if(chosen.length>=verificationBudget)break;}
+    if(chosen.length<verificationBudget)for(const a of unverified){if(!chosen.includes(a))chosen.push(a);if(chosen.length>=verificationBudget)break;}
+    await Promise.all(chosen.map(async a=>{
+      try{a.imageValidation={...await imageProbe(a.imageUrl),checkedAt:date};}
+      catch{a.imageValidation={status:'unavailable',reason:'Téléchargement impossible ou adresse interdite',checkedAt:date};}
+    }));
   }
   state.articles.sort((a,b)=>String(b.observedAt).localeCompare(String(a.observedAt))||String(b.publishedAt||'').localeCompare(String(a.publishedAt||'')));
   state.articles=state.articles.slice(0,MAX_ARTICLES);
