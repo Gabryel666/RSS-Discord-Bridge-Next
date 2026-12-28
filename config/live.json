@@ -81,12 +81,12 @@
       "id": "8d8215e3-df8e-485f-a6a9-6c19417846ab",
       "name": "Outils",
       "style": {
-        "format": "embed",
+        "format": "components",
         "color": "#41634f",
         "prefix": "",
-        "showSource": true,
+        "showSource": false,
         "showDescription": false,
-        "showDate": true,
+        "showDate": false,
         "showImage": true,
         "imageLayout": "wide",
         "imageDeliveryMode": "attachment",
@@ -110,7 +110,7 @@
         "titleSize": "normal",
         "customFields": []
       },
-      "intervalMinutes": 30
+      "intervalMinutes": 720
     }
   ],
   "sources": [
@@ -255,7 +255,7 @@
       "collectionIds": [
         "8d8215e3-df8e-485f-a6a9-6c19417846ab"
       ],
-      "intervalMinutes": 30,
+      "intervalMinutes": 720,
       "enabled": true,
       "firstSync": "future",
       "enrichImages": true
@@ -305,22 +305,6 @@
       "match": "any"
     },
     {
-      "id": "24b0cac2-046d-42e6-be7d-14839024ce41",
-      "name": "Outils → 🔹𝖮𝗎𝗍𝗂𝗅𝗌",
-      "sourceIds": [],
-      "collectionIds": [
-        "8d8215e3-df8e-485f-a6a9-6c19417846ab"
-      ],
-      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
-      "mode": "auto",
-      "publishSince": "2026-12-28T13:10:57.293Z",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "field": "title",
-      "match": "any"
-    },
-    {
       "id": "96a1fd41-576e-4a1a-8b4d-20272405ca4f",
       "name": "Foundry VTT → 🔹𝖥𝗈𝗎𝗇𝖽𝗋𝗒",
       "collectionIds": [
@@ -337,6 +321,22 @@
         "nightly"
       ],
       "publishSince": "2026-12-24T10:55:42.125Z",
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "85fe7632-28f7-4781-baa7-fb255b4e035e",
+      "name": "Outils → 🔹𝖮𝗎𝗍𝗂𝗅𝗌",
+      "sourceIds": [],
+      "collectionIds": [
+        "8d8215e3-df8e-485f-a6a9-6c19417846ab"
+      ],
+      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+      "mode": "auto",
+      "publishSince": "2026-12-28T13:10:57.293Z",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
       "field": "title",
       "match": "any"
     }
