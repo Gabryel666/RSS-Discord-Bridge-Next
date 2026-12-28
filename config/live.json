@@ -285,7 +285,9 @@
       "id": "rss-discord-bridge-next-releases",
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "collectionIds": [],
+      "collectionIds": [
+        "8d8215e3-df8e-485f-a6a9-6c19417846ab"
+      ],
       "intervalMinutes": 30,
       "enabled": true,
       "firstSync": "future",
@@ -365,22 +367,6 @@
       "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
       "mode": "auto",
       "publishSince": "2026-12-28T13:10:57.293Z",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "field": "title",
-      "match": "any"
-    },
-    {
-      "id": "c5855b84-b118-4318-8652-42a29534261b",
-      "name": "RSS Discord Bridge Next : nouvelles versions → 🔹𝖮𝗎𝗍𝗂𝗅𝗌",
-      "sourceIds": [
-        "rss-discord-bridge-next-releases"
-      ],
-      "collectionIds": [],
-      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
-      "mode": "auto",
-      "publishSince": "2026-12-28T13:11:48.944Z",
       "enabled": true,
       "include": [],
       "exclude": [],
