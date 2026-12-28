@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T09:52:49.266Z",
+  "updatedAt": "2026-12-28T09:53:13.012Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -34,9 +34,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -93,9 +93,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -127,9 +127,9 @@
     "csb": {
       "name": "Custom System Builder",
       "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"f43b473b7cfe544f0461514bac6fb515\"",
       "lastModified": null,
@@ -241,15 +241,15 @@
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.2",
         "url:https://gitlab.com/custom-system-builder/custom-system-builder/-/releases/0.0.1"
       ],
-      "imageCount": 12
+      "imageCount": 16
     },
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -270,15 +270,15 @@
         "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.1",
         "url:https://github.com/Dellatosa/Agone/releases/tag/v0.2.0"
       ],
-      "imageCount": 8
+      "imageCount": 10
     },
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -299,10 +299,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -323,15 +323,15 @@
         "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.2",
         "url:https://github.com/Dellatosa/expanse-ui/releases/tag/v0.0.1"
       ],
-      "imageCount": 1
+      "imageCount": 2
     },
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -348,15 +348,15 @@
         "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1b",
         "url:https://github.com/Dellatosa/dune2d20/releases/tag/v0.0.1"
       ],
-      "imageCount": 1
+      "imageCount": 3
     },
     "fvt-systeme-vampire-5ed": {
       "name": "Système Vampire 5ed",
       "url": "https://github.com/WoD5E-Developers/wod5e/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"0ed70f890612f940e656283ecbfa19dc\"",
       "lastModified": null,
@@ -377,15 +377,15 @@
         "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.21",
         "url:https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.20"
       ],
-      "imageCount": 0
+      "imageCount": 1
     },
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -480,10 +480,10 @@
     "fvt-systeme-shadowrun-6": {
       "name": "Système Shadowrun 6",
       "url": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"e5700f4b8c1d4013dc69745ba5611d43\"",
       "lastModified": null,
@@ -504,15 +504,15 @@
         "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.3",
         "url:https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.2"
       ],
-      "imageCount": 0
+      "imageCount": 1
     },
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -533,15 +533,15 @@
         "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.1",
         "url:https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/1.7.0"
       ],
-      "imageCount": 1
+      "imageCount": 2
     },
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -567,10 +567,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -596,10 +596,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -630,12 +630,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T09:52:49.266Z",
+      "lastCheck": "2026-12-28T09:53:13.012Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T09:52:49.266Z",
+      "lastSuccess": "2026-12-28T09:53:13.012Z",
       "error": null,
-      "etag": "W/\"26a44afa498a651a82a70cb815f615f541d9d4bcfb9c559e3978dc8b511490fc\"",
+      "etag": "W/\"cebd03acb1adac582a0cdffdce505986a0a348c506e83bf74dfdff0da2956808\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 1,
@@ -1217,7 +1217,7 @@
       "title": "2.0.0",
       "link": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases/tag/2.0.0",
       "guid": "tag:github.com,2008:Repository/1005852984/2.0.0",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/7d7031f586e0b1db5e0314fb90027616978aa1e5d19683659a790544543b6c4a/AEther-Labs-Editions/foundry-penombre/releases/tag/2.0.0",
       "description": "Nouvelles fonctionnalités Règle optionnelle « Le jeu des factions » (chapitre « La lutte au quotidien », p. 90-94), activée par le paramètre « Activer le Jeu des Factions » : relations avec jusqu'à 3 atouts collégiaux et une complication collégiale chacune, potentiel collégial, atouts de faction dans la fenêtre de jet (jeton pris dans la réserve collégiale), complication collégiale à la place de jetons dépensés ; une complication (individuelle ou collégiale) peut remplacer le jeton d'un atout collégial payant ; une complication collégiale créée lors d'un jet ne peut viser qu'une faction qui n'en a pas encore (une seule par faction, livre 2 p. 90), les autres sont grisées dans la fenêtre de jet, et si la cible n'est plus disponible au moment du lancer, le jet est annulé sans rien dépenser (issue #17) Réserve collégiale : avec les factions, la fenêtre reproduit la feuille collégiale étendue du livre (médaillon Potentiel, colonne Relations avec 3 lignes d'atouts et une ligne de complication par relation) ; le MJ saisit directement sur les lignes en mode édition, la colonne Relations garde sa position de défilement et le champ actif garde le focus à chaque modification ; en mode lectur",
       "publishedAt": "2026-11-07T12:01:17.000Z",
       "categories": [],
@@ -1234,13 +1234,14 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:53:13.012Z"
     },
     {
       "title": "5.3.29 Release",
       "link": "https://github.com/WoD5E-Developers/wod5e/releases/tag/5.3.29",
       "guid": "tag:github.com,2008:Repository/822036768/5.3.29",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/60e89c83ca0b3f587dd3fc690115a831ce3aec1f5e1399d6cbafae8bf753e692/WoD5E-Developers/wod5e/releases/tag/5.3.29",
       "description": "Various quality of life stuff! Installation As always, if you have any issues, then please feel free to submit an issue. To install this release, please use the manifest URL provided here: https://github.com/WoD5E-Developers/wod5e/releases/download/5.3.29/system.json Or, if you already had an old version of the WOD5E system installed, just click the update button and everything should (should) update smoothly! 5.3.29 Changelog From a player's side Added a \"Notes\" field for SPC sheets Veilza Allowed for the changing of the names of group headers Veilza Quality of Life for the compendium browser, including: Dot ratings now display on the compendium browser, added the ability to sort by dot rating, added the ability to filter by dot rating, opening the compendium browser from a character sheet now disables options from other splats, search bar now updates results as you type Veilza Improved the layout of the Storyteller Menu Veilza From a developer's side Added Stylelint and custom Handlebars linting Veilza Added Prettier linting to Handlebars and LESS files Veilza Converted the Storyteller Menu to AppV2 Veilza",
       "publishedAt": "2026-10-30T06:28:15.000Z",
       "categories": [],
@@ -1257,7 +1258,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:53:13.012Z"
     },
     {
       "title": "Présentation du module Combat Focus sur Foundry VTT",
@@ -1332,7 +1334,7 @@
       "title": "release-4.0.11",
       "link": "https://github.com/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.11",
       "guid": "tag:github.com,2008:Repository/922188755/release-4.0.11",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/b8a1170292537e054fc9b72a387013cedc8d7c2b7c6614fa0600c1e0c49ccc90/yjeroen/foundry-shadowrun6-eden/releases/tag/release-4.0.11",
       "description": "Bug Fixes Fix Item.getRollData() so Items that arent on Actors can be opened Installation: To manually install this release, please use the following manifest URL: https://github.com/yjeroen/foundry-shadowrun6-eden/releases/download/release-4.0.11/system.json",
       "publishedAt": "2026-10-04T18:30:27.000Z",
       "categories": [],
@@ -1349,7 +1351,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:53:13.012Z"
     },
     {
       "title": "release-4.0.10",
@@ -3854,7 +3857,7 @@
       "title": "v 0.1.1 - Beta (foundry v13)",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.1",
       "guid": "tag:github.com,2008:Repository/980008479/v0.1.1",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/d18a689b19f26091ef30c53bf3bc33ff07775aeaa2e51ee325422c81806e6e21/Dellatosa/dune2d20/releases/tag/v0.1.1",
       "description": "Foundry v13 compatibility Beta version for test game sessions",
       "publishedAt": "2025-09-23T13:45:14.000Z",
       "categories": [],
@@ -3871,7 +3874,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:53:13.012Z"
     },
     {
       "title": "v0.3.2 - Correction Dice so Nice",
@@ -3925,7 +3929,7 @@
       "title": "v0.2.1 - Correction",
       "link": "https://github.com/Dellatosa/expanse-ui/releases/tag/v0.2.1",
       "guid": "tag:github.com,2008:Repository/399726131/v0.2.1",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/48a62d5d650b8050ff3238a190099fb198bf487435e9f54980f72a84e830b7c1/Dellatosa/expanse-ui/releases/tag/v0.2.1",
       "description": "Compatibilité v13",
       "publishedAt": "2025-09-13T16:32:35.000Z",
       "categories": [],
@@ -3942,7 +3946,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:53:13.012Z"
     },
     {
       "title": "v0.3.0",
@@ -3996,7 +4001,7 @@
       "title": "v0.1.0 - Beta play tests version",
       "link": "https://github.com/Dellatosa/dune2d20/releases/tag/v0.1.0",
       "guid": "tag:github.com,2008:Repository/980008479/v0.1.0",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/e9e9533585a18d9ddf2b45c5d5558c219e4e69963d932755a9b3b6d3373c9545/Dellatosa/dune2d20/releases/tag/v0.1.0",
       "description": "No content.",
       "publishedAt": "2025-07-18T10:31:00.000Z",
       "categories": [],
@@ -4013,7 +4018,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:53:13.012Z"
     },
     {
       "title": "v0.0.2 - Minor fix",
@@ -4230,7 +4236,7 @@
       "title": "v0.2.1",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.2.1",
       "guid": "tag:github.com,2008:Repository/372183969/v0.2.1",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/1eceac65a2a25229a77a3c98b035fc85c6572d27e09e4fa31e87b940d5a33d7d/Dellatosa/Agone",
       "description": "v0.2.1",
       "publishedAt": "2024-11-06T19:53:24.000Z",
       "categories": [],
@@ -4247,13 +4253,14 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:53:13.012Z"
     },
     {
       "title": "v0.2.0 - Refonte perso et chat",
       "link": "https://github.com/Dellatosa/Agone/releases/tag/v0.2.0",
       "guid": "tag:github.com,2008:Repository/372183969/v0.2.0",
-      "imageUrl": null,
+      "imageUrl": "https://opengraph.githubassets.com/0c4c2efb9aa14d37ef70407f341f2ca17942536e7d8299afe0f6b54db103e24d/Dellatosa/Agone/releases/tag/v0.2.0",
       "description": "Refonte de la la feuille de personnage (base + compétences, combat et magie) Refonte des cartes de résultat dans le chat",
       "publishedAt": "2024-11-06T19:32:39.000Z",
       "categories": [],
@@ -4270,7 +4277,8 @@
           "mode": "simulation"
         }
       ],
-      "imageSource": null
+      "imageSource": "article",
+      "imageLookupAt": "2026-12-28T09:53:13.012Z"
     },
     {
       "title": "0.9.5",
@@ -6744,7 +6752,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:53:13.012Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "4.8.4",
@@ -6765,7 +6776,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:53:13.012Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "4.8.3",
@@ -6786,7 +6800,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:53:13.012Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "4.8.2",
@@ -6807,7 +6824,10 @@
           "status": "preview",
           "mode": "simulation"
         }
-      ]
+      ],
+      "imageLookupAt": "2026-12-28T09:53:13.012Z",
+      "imageUrl": "https://gitlab.com/assets/twitter_card-aae1656e04d41f8d770b1c67196b3970c94b4986c3fcc3034bea0e069093f88d.jpg",
+      "imageSource": "article"
     },
     {
       "title": "4.8.1",
@@ -8576,7 +8596,7 @@
   ],
   "summary": {
     "checked": 16,
-    "newArticles": 1,
+    "newArticles": 0,
     "stored": 352,
     "active": 16,
     "errors": 0
