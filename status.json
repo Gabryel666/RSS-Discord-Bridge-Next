@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:28:26.060Z",
+  "updatedAt": "2026-12-28T15:29:52.835Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -908,7 +908,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:29:52.835Z"
+      }
     },
     {
       "title": "rc.1-v1.1.1",
@@ -1371,7 +1376,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:29:52.835Z"
+      }
     },
     {
       "title": "Two Skateboards Driving Simulator gratuit sur Epic Games",
@@ -1954,7 +1964,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:29:52.835Z"
+      }
     },
     {
       "title": "Will Glow the Wisp gratuit sur itch.io",
@@ -1979,7 +1994,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:29:52.835Z"
+      }
     },
     {
       "title": "Easy as Pi gratuit sur itch.io",
