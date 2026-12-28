@@ -5125,8 +5125,9 @@
         {
           "requestId": "cadddf4d-1a1c-448b-838b-c79899bf5824",
           "destinationId": "news",
-          "status": "sending",
-          "updatedAt": "2026-12-28T11:13:13.021Z"
+          "status": "sent",
+          "updatedAt": "2026-12-28T11:13:16.690Z",
+          "reason": "Article envoyé manuellement."
         }
       ]
     },
