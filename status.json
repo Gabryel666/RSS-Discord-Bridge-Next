@@ -600,10 +600,13 @@
           "ruleId": "85fe7632-28f7-4781-baa7-fb255b4e035e",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
-      ]
+      ],
+      "imageWidth": 1200,
+      "imageHeight": 600
     },
     {
       "title": "Mario saute et c'est l'IA qui pilote",
