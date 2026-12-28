@@ -375,6 +375,21 @@
       "enabled": true,
       "firstSync": "future",
       "enrichImages": true
+    },
+    {
+      "id": "01a27a57-e2cf-47e1-88d7-d10e273dd126",
+      "name": "Renaud Dekode",
+      "url": "https://www.youtube.com/@RenaudDekode",
+      "collectionIds": [
+        "7628a863-5464-4c12-a06d-04675d88d486"
+      ],
+      "intervalMinutes": 720,
+      "enabled": true,
+      "firstSync": "future",
+      "enrichImages": true,
+      "includeCategories": [],
+      "excludeCategories": [],
+      "excludeUrl": []
     }
   ],
   "destinations": [
