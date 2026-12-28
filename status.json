@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:46:54.709Z",
+  "updatedAt": "2026-12-28T15:47:54.982Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -609,11 +609,11 @@
     "01a27a57-e2cf-47e1-88d7-d10e273dd126": {
       "name": "Renaud Dekode",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
-      "lastCheck": "2026-12-28T15:46:54.709Z",
+      "lastCheck": "2026-12-28T15:47:54.982Z",
       "status": "ok",
       "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T15:46:54.709Z",
+      "lastSuccess": "2026-12-28T15:47:54.982Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
@@ -1131,7 +1131,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:47:54.982Z"
+      }
     },
     {
       "title": "IA et recherche médicale : ce qui change vraiment, vu de l'Inserm",
@@ -1154,7 +1159,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:47:54.982Z"
+      }
     },
     {
       "title": "JEPA : un doctorant défie LeCun",
@@ -1177,7 +1187,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:47:54.982Z"
+      }
     },
     {
       "title": "ChatGPT pilote votre Mac à la voix",
@@ -1200,7 +1215,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:47:54.982Z"
+      }
     },
     {
       "title": "OpenAI TUE la souris et Tetris piège des IA, ouf",
@@ -9612,7 +9632,7 @@
   ],
   "summary": {
     "checked": 1,
-    "newArticles": 13,
+    "newArticles": 0,
     "stored": 316,
     "active": 17,
     "errors": 0
