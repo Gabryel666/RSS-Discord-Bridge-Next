@@ -205,17 +205,6 @@
       "firstSync": "future"
     },
     {
-      "id": "fvt-systeme-vampire-5ed",
-      "name": "Système Vampire 5ed",
-      "url": "https://github.com/WoD5E-Developers/wod5e/releases.atom",
-      "collectionIds": [
-        "foundry"
-      ],
-      "intervalMinutes": 30,
-      "enabled": true,
-      "firstSync": "future"
-    },
-    {
       "id": "fvt-systeme-legends-of-the-five-rings",
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
