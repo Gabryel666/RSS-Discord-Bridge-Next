@@ -221,7 +221,8 @@
       "collectionIds": [],
       "intervalMinutes": 30,
       "enabled": true,
-      "firstSync": "future"
+      "firstSync": "future",
+      "enrichImages": true
     }
   ],
   "destinations": [
@@ -258,6 +259,22 @@
       "include": [],
       "exclude": [],
       "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "67008151-b0a1-44db-917a-a6161c93c41c",
+      "name": "Le Grog → #actualites-jdr",
+      "collectionIds": [],
+      "sourceIds": [
+        "grog"
+      ],
+      "destinationId": "news",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z",
+      "field": "title",
+      "match": "any"
     },
     {
       "id": "0080fefb-3ad1-4b84-b7a2-3c5ebbad6cd5",
@@ -490,18 +507,18 @@
       "publishSince": "2026-12-24T10:55:42.125Z"
     },
     {
-      "id": "67008151-b0a1-44db-917a-a6161c93c41c",
-      "name": "Le Grog → #actualites-jdr",
-      "collectionIds": [],
+      "id": "9fda910b-cbcc-472d-a881-0671aa71dba5",
+      "name": "RSS Discord Bridge Next : nouvelles versions → #actualites-jdr",
       "sourceIds": [
-        "grog"
+        "rss-discord-bridge-next-releases"
       ],
+      "collectionIds": [],
       "destinationId": "news",
       "mode": "auto",
+      "publishSince": "2026-12-28T10:29:06.191Z",
       "enabled": true,
       "include": [],
       "exclude": [],
-      "publishSince": "2026-12-24T10:55:42.125Z",
       "field": "title",
       "match": "any"
     }
