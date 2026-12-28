@@ -2,8 +2,10 @@ import {readFile,writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
-import {fetchPageImage,probeImage,chooseImage} from './fetch-feed.mjs';
-export async function verifyArticleImage(article,{lookup=fetchPageImage,probe=probeImage,now=new Date()}={}){
+import {fetchPageImage,probeImage,chooseImage,downloadImage} from './fetch-feed.mjs';
+import {selectArticleImage} from './discord.mjs';
+export async function verifyArticleImage(article,{lookup=fetchPageImage,probe=probeImage,imageLoader=probe===probeImage?downloadImage:null,now=new Date()}={}){
+ if(imageLoader&&article.imageUrl)await selectArticleImage(article,{imageLoader,imageLookup:lookup});
  const run=async url=>{try{return await probe(url)}catch{return {status:'unavailable',reason:'Téléchargement impossible ou adresse interdite'}}};
  const original=chooseImage([article.imageUrl],article.link);
  let result=original?await run(original):{status:'not-found',reason:'Aucune image enregistrée'};

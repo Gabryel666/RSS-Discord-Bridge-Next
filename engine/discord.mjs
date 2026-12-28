@@ -14,6 +14,23 @@ export function discordRequest(url,payload){
 }
 export function sendPayload(send,url,payload){const r=discordRequest(url,payload);return send(r.url,r.options);}
 
+// Prefer an article's real illustration when the RSS feed contains only a small thumbnail.
+export async function selectArticleImage(article,{source,imageLoader,imageLookup}={}){
+ const load=async u=>{try{return u&&imageLoader?await imageLoader(u):null}catch{return null}};
+ let file=await load(article.imageUrl);
+ const d=file?.dimensions;
+ if(article.link&&source?.enrichImages!==false&&imageLookup&&(!file||d&&Math.max(d.width,d.height)<=300)){
+  let candidate;try{candidate=await imageLookup(article.link)}catch{}
+  if(candidate&&candidate!==article.imageUrl){
+   const next=await load(candidate),n=next?.dimensions;
+   if(next?.bytes?.length&&(!file||n&&d&&n.width*n.height>=d.width*d.height*1.5)){
+    file=next;article.imageUrl=candidate;article.imageSource='article';delete article.imageValidation;
+   }
+  }
+ }
+ if(file?.dimensions){article.imageWidth=file.dimensions.width;article.imageHeight=file.dimensions.height;}
+ return file;
+}
 // Fetch a missing illustration at delivery time, then prefer an attachment.
 export async function sendArticle({send=fetch,url,article,style={},source,imageLoader,imageLookup}){
  const enabled=style.showImage!==false&&style.format!=='compact';
@@ -22,10 +39,11 @@ export async function sendArticle({send=fetch,url,article,style={},source,imageL
   article.imageLookupAt=new Date().toISOString();
   try{const found=await imageLookup(article.link);article.imageLookupStatus=found?'found':'not-found';if(found){article.imageUrl=found;article.imageSource='article';}}catch{article.imageLookupStatus='unavailable';}
  }
+ const selected=enabled&&article.imageUrl&&imageLoader&&style.imageDeliveryMode!=='remote'?await selectArticleImage(article,{source,imageLoader,imageLookup}):null;
  const payload=formatDiscord(article,style);
  let imageDelivery=enabled?(article.imageUrl?'remote':'missing'):'disabled';
  if(enabled&&article.imageUrl&&imageLoader&&style.imageDeliveryMode!=='remote'&&(payload.embeds?.some(e=>e.image?.url===article.imageUrl||e.thumbnail?.url===article.imageUrl)||payload.components?.[0]?.type===17&&JSON.stringify(payload.components).includes(JSON.stringify(article.imageUrl)))){
-  let file;try{file=await imageLoader(article.imageUrl);}catch{}
+  const file=selected;
   if(file?.bytes?.length){
    const attached=structuredClone(payload),original=new URL(article.imageUrl).href;
    function replace(v){if(!v||typeof v!=='object')return;for(const k of Object.keys(v)){if(['image','thumbnail','media'].includes(k)&&v[k]?.url===original)v[k].url='attachment://'+file.filename;else replace(v[k]);}}

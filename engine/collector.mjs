@@ -62,7 +62,7 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
     state.sources[s.id]=next;
     for(const a of items){
       const key=articleKey(s.id,a);if(!key)continue;
-      const identity=JSON.stringify([s.id,key]);if(keys.has(identity)){const previous=keys.get(identity);if(a.imageUrl){if(previous.imageUrl!==a.imageUrl)delete previous.imageValidation;previous.imageUrl=a.imageUrl;previous.imageSource=a.imageSource||'feed';}if(a.publishedAt)previous.publishedAt=a.publishedAt;continue;}
+      const identity=JSON.stringify([s.id,key]);if(keys.has(identity)){const previous=keys.get(identity);if(a.imageUrl&&!(previous.imageSource==='article'&&previous.imageWidth>0&&previous.imageHeight>0)){if(previous.imageUrl!==a.imageUrl){delete previous.imageValidation;delete previous.imageWidth;delete previous.imageHeight;}previous.imageUrl=a.imageUrl;previous.imageSource=a.imageSource||'feed';}if(a.publishedAt)previous.publishedAt=a.publishedAt;continue;}
       added++;
       const routes=plan(config,{[s.id]:[a]}).map(r=>({destinationId:r.destinationId,ruleId:r.ruleId,status:r.status,mode:r.mode}));
       const entry={...a,imageSource:a.imageUrl?(a.imageSource||'feed'):null,key,sourceId:s.id,sourceName:s.name,observedAt:date,baseline:first&&s.firstSync==='future',routes};state.articles.push(entry);keys.set(identity,entry);if(!first)onArticle(entry);

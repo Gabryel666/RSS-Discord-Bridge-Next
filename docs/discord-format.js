@@ -20,6 +20,7 @@
   const custom=(Array.isArray(style.customFields)?style.customFields:[]).slice(0,4).map(f=>({name:safe(f?.name,80),value:safe(variables(f?.value,article),200),inline:!!f?.inline})).filter(f=>f.name&&f.value);
   const timestamp=style.showDate!==false?dateLabel(article):undefined;
   const imageUrl=style.showImage!==false?webUrl(article.imageUrl,true):undefined;
+  const layout=style.imageLayout==='adaptive'?(article.imageWidth&&article.imageHeight&&(article.imageWidth<400||article.imageWidth/article.imageHeight<1.3)?'thumbnail':'wide'):style.imageLayout;
   const image=imageUrl&&!/^https:\/\/avatars\.githubusercontent\.com\//i.test(imageUrl)?{url:imageUrl}:null;
   const name=safe(style.webhookName,80).trim();if(name&&!/(discord|clyde)/i.test(name))fields.username=name;
   const avatar=webUrl(style.webhookAvatar,true);if(avatar)fields.avatar_url=avatar;
@@ -30,7 +31,7 @@
    const content=[],text=s=>({type:10,content:s}),gallery=image?{type:12,items:[{media:image,description:safe(article.title,150),spoiler:!!style.imageSpoiler}]}:null;
    const separator=()=>({type:14,divider:true,spacing:style.separatorSpacing==='large'?2:1});
    if(header)content.push(text('**'+plain(header)+'**'));
-   if(gallery&&style.imageLayout==='top')content.push(gallery);
+   if(gallery&&layout==='top')content.push(gallery);
    if(source&&style.sourcePlacement==='author')content.push(text('-# '+plain(source)));
    const heading=style.titleSize==='small'?'### ':style.titleSize==='large'?'# ':'## ';
    // Markdown links in Text Display work independently of the optional link button.
@@ -38,12 +39,12 @@
    const linkedTitle=style.linkTitle!==false&&markdownUrl&&markdownUrl.length<=2048;
    const titleBlock=text(heading+(linkedTitle?'['+plain(title)+']('+markdownUrl+')':plain(title)));
    const summary=description?text(plain(description)):null;
-   if(image&&style.imageLayout==='thumbnail'){
+   if(image&&layout==='thumbnail'){
     content.push({type:9,components:[titleBlock,...(summary?[summary]:[])],accessory:{type:11,media:image,spoiler:!!style.imageSpoiler}})
    }else{
     content.push(titleBlock);if(summary)content.push(summary);
    }
-   if(gallery&&style.imageLayout!=='top'&&style.imageLayout!=='thumbnail')content.push(gallery);
+   if(gallery&&layout!=='top'&&layout!=='thumbnail')content.push(gallery);
    if(categories)content.push(text('-# '+plain(categories)));
    for(const f of custom)content.push(text('**'+plain(f.name)+'** · '+plain(f.value)));
    if(style.separator!==false&&(button||footer||timestamp||source&&style.sourcePlacement!=='author'))content.push(separator());
@@ -71,8 +72,8 @@
   const extra=[...(categories?[{name:'Catégories',value:categories,inline:false}]:[]),...custom];if(extra.length)embed.fields=extra;
   const thumbnail=webUrl(style.thumbnailUrl,true);if(thumbnail)embed.thumbnail={url:thumbnail};
   if(image){
-   if(style.imageLayout==='top'){if(button)fields.components=[button];return {...fields,embeds:[{image,color:embed.color},embed]};}
-   embed[style.imageLayout==='thumbnail'?'thumbnail':'image']=image;
+   if(layout==='top'){if(button)fields.components=[button];return {...fields,embeds:[{image,color:embed.color},embed]};}
+   embed[layout==='thumbnail'?'thumbnail':'image']=image;
   }
   if(button)fields.components=[button];
   return {...fields,embeds:[embed]};
