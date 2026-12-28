@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:27:58.307Z",
+  "updatedAt": "2026-12-28T15:28:26.060Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -878,7 +878,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:28:26.060Z"
+      }
     },
     {
       "title": "Hermes Agent v1.1.1",
@@ -1329,7 +1334,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:28:26.060Z"
+      }
     },
     {
       "title": "Livres piratés - Meta rattrapé par son client BitTorrent",
@@ -1884,7 +1894,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:28:26.060Z"
+      }
     },
     {
       "title": "The Lost Painter gratuit sur itch.io",
@@ -1909,7 +1924,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T15:28:26.060Z"
+      }
     },
     {
       "title": "Assassin at Crimson Keep gratuit sur itch.io",
