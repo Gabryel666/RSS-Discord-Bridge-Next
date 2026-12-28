@@ -68,7 +68,8 @@
       ],
       "intervalMinutes": 30,
       "enabled": true,
-      "firstSync": "future"
+      "firstSync": "future",
+      "enrichImages": true
     },
     {
       "id": "cellule",
@@ -250,20 +251,6 @@
       "collectionIds": [],
       "sourceIds": [
         "fix"
-      ],
-      "destinationId": "news",
-      "mode": "auto",
-      "enabled": true,
-      "include": [],
-      "exclude": [],
-      "publishSince": "2026-12-24T10:55:42.125Z"
-    },
-    {
-      "id": "47dee5ff-bece-4149-b903-e251121c4256",
-      "name": "Actualités JDR",
-      "collectionIds": [],
-      "sourceIds": [
-        "grog"
       ],
       "destinationId": "news",
       "mode": "auto",
@@ -501,6 +488,22 @@
         "nightly"
       ],
       "publishSince": "2026-12-24T10:55:42.125Z"
+    },
+    {
+      "id": "67008151-b0a1-44db-917a-a6161c93c41c",
+      "name": "Le Grog → #actualites-jdr",
+      "collectionIds": [],
+      "sourceIds": [
+        "grog"
+      ],
+      "destinationId": "news",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [],
+      "publishSince": "2026-12-24T10:55:42.125Z",
+      "field": "title",
+      "match": "any"
     }
   ]
 }
