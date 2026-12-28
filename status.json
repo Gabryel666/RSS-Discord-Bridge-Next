@@ -1165,6 +1165,12 @@
           "updatedAt": "2026-12-28T13:35:56.310Z",
           "imageDelivery": "attached",
           "reason": "Article envoyé manuellement."
+        },
+        {
+          "requestId": "cbe4408a-9899-455e-9a18-d949718fdbb1",
+          "destinationId": "fvt",
+          "status": "sending",
+          "updatedAt": "2026-12-28T13:38:42.545Z"
         }
       ]
     },
