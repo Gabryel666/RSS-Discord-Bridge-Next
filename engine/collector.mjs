@@ -1,4 +1,4 @@
-import {articleKey,validate,plan} from './core.mjs';
+import {articleKey,validate,plan,collectionInterval} from './core.mjs';
 import {fetchFeed,fetchPageImage,chooseImage} from './fetch-feed.mjs';
 
 export const emptyState=()=>({schemaVersion:1,updatedAt:null,sources:{},articles:[],summary:{}});
@@ -17,7 +17,8 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
   state.articles=state.articles.filter(a=>bySource.has(a.sourceId));
   for(const a of state.articles){if(a.imageUrl&&!chooseImage([a.imageUrl],a.link)){a.imageUrl=null;a.imageSource=null;}}
   for(const id of Object.keys(state.sources))if(!bySource.has(id))delete state.sources[id];
-  const queue=config.sources.filter(s=>s.enabled!==false&&(force||!state.sources[s.id]?.lastCheck||state.sources[s.id]?.url!==s.url||now-Date.parse(state.sources[s.id].lastCheck)>=s.intervalMinutes*60000));
+  const queue=config.sources.filter(s=>s.enabled!==false&&(force||!state.sources[s.id]?.lastCheck||state.sources[s.id]?.url!==s.url||now-Date.parse(state.sources[s.id].lastCheck)>=collectionInterval(config,s)*60000));
+  queue.sort((a,b)=>String(state.sources[a.id]?.lastImageLookup||'').localeCompare(String(state.sources[b.id]?.lastImageLookup||'')));
   const results=[];
   let remainingImages=imageBudget;
   const existing=new Map(state.articles.map(a=>[JSON.stringify([a.sourceId,a.key]),a]));
@@ -37,16 +38,17 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
       // Prioritize new feed entries, then backfill known articles even on HTTP 304.
       // Failed lookups are retried at most weekly, with a small shared budget.
       const items=feed.notModified?[]:feed.items;
-      const candidates=[...items,...state.articles.filter(a=>a.sourceId===s.id)];
+      const candidates=[...items,...state.articles.filter(a=>a.sourceId===s.id)].sort((a,b)=>Number(existing.has(JSON.stringify([s.id,articleKey(s.id,a)])))-Number(existing.has(JSON.stringify([s.id,articleKey(s.id,b)])))||String(a.imageLookupAt||'').localeCompare(String(b.imageLookupAt||'')));
       if(imageFetcher&&s.enrichImages!==false){
         let attempts=0;const attempted=new Set();
         for(const a of candidates){
           const key=articleKey(s.id,a), oldArticle=existing.get(JSON.stringify([s.id,key]));
           if(attempts>=4||remainingImages<=0)break;
           if(!key||!a.link||a.imageUrl||oldArticle?.imageUrl||attempted.has(key)||Date.parse(oldArticle?.imageLookupAt||a.imageLookupAt)>+now-7*86400000)continue;
-          attempted.add(key);attempts++;remainingImages--;a.imageLookupAt=date;
+          attempted.add(key);attempts++;remainingImages--;a.imageLookupAt=date;next.lastImageLookup=date;
           if(oldArticle)oldArticle.imageLookupAt=date;
-          try{a.imageUrl=await imageFetcher(a.link)||null;if(a.imageUrl){a.imageSource='article';if(oldArticle){oldArticle.imageUrl=a.imageUrl;oldArticle.imageSource='article';}}}catch{}
+          try{a.imageUrl=await imageFetcher(a.link)||null;a.imageLookupStatus=a.imageUrl?'found':'not-found';if(a.imageUrl){a.imageSource='article';if(oldArticle){oldArticle.imageUrl=a.imageUrl;oldArticle.imageSource='article';}}}catch{a.imageLookupStatus='unavailable';}
+          if(oldArticle)oldArticle.imageLookupStatus=a.imageLookupStatus;
         }
       }
       if(!feed.notModified){next.feedKeys=items.map(a=>articleKey(s.id,a));next.imageCount=items.filter(a=>a.imageUrl||existing.get(JSON.stringify([s.id,articleKey(s.id,a)]))?.imageUrl).length;}
@@ -60,7 +62,7 @@ export async function collect(config,previous=emptyState(),{fetcher=fetchFeed,no
     state.sources[s.id]=next;
     for(const a of items){
       const key=articleKey(s.id,a);if(!key)continue;
-      const identity=JSON.stringify([s.id,key]);if(keys.has(identity)){const previous=keys.get(identity);if(a.imageUrl){previous.imageUrl=a.imageUrl;previous.imageSource=a.imageSource||'feed';}if(a.publishedAt)previous.publishedAt=a.publishedAt;continue;}
+      const identity=JSON.stringify([s.id,key]);if(keys.has(identity)){const previous=keys.get(identity);if(a.imageUrl){if(previous.imageUrl!==a.imageUrl)delete previous.imageValidation;previous.imageUrl=a.imageUrl;previous.imageSource=a.imageSource||'feed';}if(a.publishedAt)previous.publishedAt=a.publishedAt;continue;}
       added++;
       const routes=plan(config,{[s.id]:[a]}).map(r=>({destinationId:r.destinationId,ruleId:r.ruleId,status:r.status,mode:r.mode}));
       const entry={...a,imageSource:a.imageUrl?(a.imageSource||'feed'):null,key,sourceId:s.id,sourceName:s.name,observedAt:date,baseline:first&&s.firstSync==='future',routes};state.articles.push(entry);keys.set(identity,entry);if(!first)onArticle(entry);

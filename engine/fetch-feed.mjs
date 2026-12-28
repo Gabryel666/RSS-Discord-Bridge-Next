@@ -26,16 +26,16 @@ async function resolvePublic(u) {
   if (!results.length || results.some(x=>!publicAddress(x.address))) throw new Error('Adresse réseau privée ou réservée interdite.');
   return results[0];
 }
-function request(u,ip,headers){
+function request(u,ip,headers,{probe=false}={}){
   return new Promise((resolve,reject)=>{
     const lib=u.protocol==='https:'?https:http;
     const req=lib.get(u,{headers:{'User-Agent':'RSS-Discord-Bridge-Next/0.2 (+https://github.com/Gabryel666/RSS-Discord-Bridge-Next)','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, */*;q=0.1','Accept-Encoding':'identity',...headers},autoSelectFamily:false,lookup:(_host,options,cb)=>options.all?cb(null,[ip]):cb(null,ip.address,ip.family)},res=>{
       const status=res.statusCode||0;
-      if ([301,302,303,307,308].includes(status)||status===304||status!==200){res.destroy();resolve({status,headers:res.headers});return}
+      if ([301,302,303,307,308].includes(status)||status===304||(status!==200&&!(probe&&status===206))){res.destroy();resolve({status,headers:res.headers});return}
       if (res.headers['content-encoding'] && res.headers['content-encoding']!=='identity'){res.destroy();reject(new Error('Encodage de réponse non pris en charge.'));return;}
       let size=0; const chunks=[];
-      res.on('data',chunk=>{size+=chunk.length;if(size>MAX_BYTES){req.destroy(new Error('Flux trop volumineux (3 Mio maximum).'));return;}chunks.push(chunk)});
-      res.on('error',reject);res.on('end',()=>resolve({status,headers:res.headers,body:Buffer.concat(chunks).toString('utf8')}));
+      res.on('data',chunk=>{size+=chunk.length;if(probe){chunks.push(chunk.subarray(0,64));if(size>=32){resolve({status,headers:res.headers,bytes:Buffer.concat(chunks).subarray(0,64)});res.destroy();}return;}if(size>MAX_BYTES){req.destroy(new Error('Flux trop volumineux (3 Mio maximum).'));return;}chunks.push(chunk)});
+      res.on('error',reject);res.on('end',()=>resolve({status,headers:res.headers,...(probe?{bytes:Buffer.concat(chunks).subarray(0,64)}:{body:Buffer.concat(chunks).toString('utf8')})}));
     });
     const timer=setTimeout(()=>req.destroy(new Error('Délai de téléchargement dépassé.')),12000);
     req.on('error',reject); req.on('close',()=>clearTimeout(timer));
@@ -118,6 +118,22 @@ export async function fetchPageImage(raw){
   return pageImage(r.body,u.href);
  }
  return null;
+}
+export function isImageBytes(bytes){
+ const b=Buffer.from(bytes||[]);
+ return b.length>=12&&(b[0]===0xff&&b[1]===0xd8&&b[2]===0xff||b.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))||
+  ['GIF87a','GIF89a'].includes(b.subarray(0,6).toString('ascii'))||b.subarray(0,4).toString('ascii')==='RIFF'&&b.subarray(8,12).toString('ascii')==='WEBP'||
+  b.subarray(4,8).toString('ascii')==='ftyp'&&['avif','avis'].includes(b.subarray(8,12).toString('ascii')));
+}
+export async function probeImage(raw){
+ let u=checkUrl(raw);if(u.protocol!=='https:')throw Error('Illustration HTTPS requise.');
+ for(let n=0;n<4;n++){
+  const r=await request(u,await resolvePublic(u),{Accept:'image/avif,image/webp,image/png,image/jpeg,image/gif',Range:'bytes=0-65535'},{probe:true});
+  if([301,302,303,307,308].includes(r.status)&&r.headers.location){u=checkUrl(new URL(r.headers.location,u).href);if(u.protocol!=='https:')throw Error('Redirection non HTTPS');continue;}
+  if(![200,206].includes(r.status))return {status:'unavailable',reason:'HTTP '+r.status};
+  return isImageBytes(r.bytes)?{status:'verified',reason:'Format image reconnu'}:{status:'unavailable',reason:'Réponse sans image reconnue'};
+ }
+ return {status:'unavailable',reason:'Trop de redirections'};
 }
 export async function parseFeed(xml,base){
   if(/<!DOCTYPE|<!ENTITY/i.test(xml))throw Error('Déclaration XML DTD ou ENTITY interdite.');

@@ -4,7 +4,7 @@ import {execFileSync} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
 import {articleKey,validate} from './core.mjs';
 import {assertLedger,deliveryId,annotateStatus} from './delivery.mjs';
-import {formatDiscord,webhookUrl} from './discord.mjs';
+import {formatDiscord,webhookUrl,sendPayload} from './discord.mjs';
 
 export function manualTarget(config,state,{sourceId,key,destinationId,requestId}){
  if(validate(config).length||!state||!Array.isArray(state.articles))throw Error('Configuration ou journal invalide.');
@@ -33,7 +33,7 @@ export async function manualSend({config,state,ledger,input,secretName,webhook,c
  if(previous){auto.status='sending';auto.reason='Envoi manuel réservé.';auto.updatedAt=entry.updatedAt;}
  await checkpoint({beforeSend:true});
  let response;
- try{response=await send(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(formatDiscord(article,style)),redirect:'error',signal:AbortSignal.timeout(10000)})}catch{}
+ try{response=await sendPayload(send,url,formatDiscord(article,style))}catch{}
  entry.status=response?.ok?'sent':!response||response.status===408||response.status>=500?'uncertain':'failed';
  entry.reason=entry.status==='sent'?'Article envoyé manuellement.':entry.status==='uncertain'?'Réponse inconnue, vérifiez Discord avant de renvoyer.':'Discord a refusé le message (HTTP '+response.status+').';
  entry.updatedAt=new Date(now()).toISOString();

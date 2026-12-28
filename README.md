@@ -10,7 +10,7 @@
 
 [![Aperçu web](https://img.shields.io/badge/APER%C3%87U_WEB-24352b?style=flat-square&logo=rss)](https://gabryel666.github.io/RSS-Discord-Bridge-Next/)
 
-[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.5.1-41634f)
+[![Licence MIT](https://img.shields.io/badge/Licence-MIT-d4ae73)](LICENSE) [![GitHub Actions](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml/badge.svg)](https://github.com/Gabryel666/RSS-Discord-Bridge-Next/actions/workflows/ci.yml) ![Version](https://img.shields.io/badge/Version-0.6.0-41634f)
 
 [**Consulter l’aperçu web**](https://gabryel666.github.io/RSS-Discord-Bridge-Next/) · [Documentation et code](https://github.com/Gabryel666/RSS-Discord-Bridge-Next) · [English ↓](#english)
 
@@ -19,7 +19,7 @@
 ---
 
 > [!NOTE]
-> **Version 0.5.1.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
+> **Version 0.6.0.** La collecte RSS/Atom, le journal, les miniatures et les réglages sont disponibles. La gestion des secrets GitHub et le test Discord sont implémentés. L’envoi automatique des articles est désactivé par défaut ; démarrez-le dans Paramètres → Général.
 
 ## Votre veille, simplement
 
@@ -27,11 +27,12 @@
 |:---|:---|:---|
 | Ajoutez vos flux RSS, Atom, vidéos et releases. Choisissez leurs collections et salons Discord directement depuis Actions. | Consultez les articles réellement collectés, leurs images, leurs liens et leurs destinations et états de diffusion. | Configurez les collections, leurs modèles Discord et les webhooks protégés par GitHub Secrets. |
 
+- Les collections regroupent les destinations et la fréquence de collecte (12 h et 24 h incluses). Les flux sans collection conservent leurs réglages individuels. La cadence globale des GitHub Actions reste réglée dans le workflow.
 - Sources actives, date du dernier article et diagnostic de collecte : dernier succès, erreurs consécutives, nombre d’articles illustrés et relance manuelle.
 - Illustrations : récupération RSS/Atom puis métadonnées publiques des pages (12 recherches supplémentaires maximum par collecte, désactivable par flux). Les sites protégés ne sont pas contournés.
-- Atelier d’embed par collection : aperçu avec un article réel, couleur, préfixe, source en haut ou en bas, pied de page, longueur de résumé, catégories, date et disposition de l’illustration.
+- Atelier Discord par collection : carte moderne Components V2 ou embed classique, aperçu avec un article réel, couleur, préfixe, source en haut ou en bas, pied de page, longueur de résumé, catégories, date et disposition de l’illustration.
 - Envoi ponctuel d’un article vers un salon affecté, même si les envois automatiques sont désactivés : confirmation et journal de résultat.
-- Filtres de diffusion facultatifs par salon dans chaque flux (mots inclus/exclus, champ recherché, aperçu sur les articles connus).
+- Filtres de diffusion facultatifs par salon dans les collections (mots inclus/exclus, champ recherché, aperçu sur les articles connus).
 - Application Windows portable Tauri ; aperçu web disponible séparément.
 - Aucune IA, aucun serveur à maintenir pour la collecte.
 

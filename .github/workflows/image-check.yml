@@ -1,0 +1,38 @@
+name: Verify one article illustration
+on:
+  workflow_dispatch:
+    inputs:
+      source_id:
+        required: true
+        type: string
+      article_key:
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: feed-collector
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-slim
+    timeout-minutes: 4
+    env:
+      SOURCE_ID: ${{ inputs.source_id }}
+      ARTICLE_KEY: ${{ inputs.article_key }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - name: Verify the image without sending a Discord message
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin refs/heads/runtime:refs/remotes/origin/runtime
+          git worktree add --detach "$RUNNER_TEMP/rdb-runtime" origin/runtime
+          node engine/image-check.mjs "$RUNNER_TEMP/rdb-runtime"

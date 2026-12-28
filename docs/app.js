@@ -15,7 +15,7 @@ let revision=0,saveTimer=null;
 const authState=()=>token?'connected':'guest';
 async function nativeResponse(name,args){try{const r=await invoke(name,args);return {ok:r.status>=200&&r.status<300,status:r.status,json:async()=>JSON.parse(r.body)}}catch(e){throw Error(String(e))}}
 const dateFormat=v=>v&&!Number.isNaN(Date.parse(v))?new Date(v).toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short'}):'—';
-const defaults={format:'embed',color:'#41634f',prefix:'',showSource:true,showDescription:true,showDate:true,showImage:true,imageLayout:'wide',sourcePlacement:'footer',footerText:'',descriptionLimit:1200,linkTitle:true,showCategories:false};
+const defaults={format:'embed',color:'#41634f',prefix:'',showSource:true,showDescription:true,showDate:true,showImage:true,imageLayout:'wide',sourcePlacement:'footer',footerText:'',descriptionLimit:1200,linkTitle:true,showCategories:false,headerText:'',webhookName:'',webhookAvatar:'',authorIcon:'',footerIcon:'',thumbnailUrl:'',showButton:false,buttonLabel:'Lire l’article',separator:true,separatorSpacing:'small',imageSpoiler:false,silent:false,titleSize:'normal',customFields:[]};
 const styleOf=c=>({...defaults,...c?.style});
 const nav=[['overview','◫','Vue d’ensemble'],['sources','◉','Flux RSS'],['publications','▤','Publications'],['settings','⚙','Paramètres']];
 let sourceCollection='',sourceHealth='',publicationCollection='',publicationQuery='',publicationMode='cards';
@@ -38,13 +38,6 @@ $('#editor-close').onclick=closeEditor;$('#editor-cancel').onclick=closeEditor;
 $('#editor-form').addEventListener('submit',async e=>{e.preventDefault();const submit=$('#editor-save');submit.disabled=true;$('#editor-error').textContent='';try{await editorAction(new FormData(e.target));submit.disabled=false;closeEditor();draw()}catch(error){$('#editor-error').textContent=error.message||'Opération impossible.'}finally{submit.disabled=false}});
 function validConfig(d){return d?.schemaVersion===1&&['sources','collections','destinations','rules'].every(k=>Array.isArray(d[k]))}
 function routingFor(s){return cfg.rules.filter(r=>r.enabled!==false&&(r.sourceIds.includes(s.id)||s.collectionIds.some(id=>r.collectionIds.includes(id))))}
-function directRouting(){
- const rules=[];
- for(const s of cfg.sources)for(const r of cfg.rules){
-  if(r.sourceIds.includes(s.id)||s.collectionIds.some(id=>r.collectionIds.includes(id)))rules.push({...r,id:r.sourceIds.length===1&&r.sourceIds[0]===s.id&&!r.collectionIds.length?r.id:crypto.randomUUID(),sourceIds:[s.id],collectionIds:[]})
- }
- cfg.rules=rules;
-}
 function updateHeader(){
  $('#sync').hidden=!token||desktop&&!dirty;$('#sync').disabled=!dirty||remoteBusy;$('#sync').textContent=desktop?'Réessayer l’enregistrement':'Enregistrer sur GitHub';
  $('#connection-status').textContent=token?(remoteBusy?'Synchronisation…':dirty?'Modifications en attente':'GitHub connecté'):'Non connecté';$('#connection-status').classList.toggle('online',!!token);
@@ -53,7 +46,7 @@ function updateHeader(){
 
 }
 async function loadRuntime(){
- if(!token&&!localChanges)try{const r=desktop?await nativeResponse('github_request',{repo,path:'/contents/config/live.json?ref=main',method:'GET',authenticated:false}):await fetch(raw()+'/main/config/live.json',{cache:'no-store'});if(r.ok){const p=await r.json(),d=desktop?JSON.parse(decode64(p.content)):p;if(validConfig(d)&&!token&&!localChanges)cfg=d}}catch{}
+ if(!token&&!localChanges)try{const r=desktop?await nativeResponse('github_request',{repo,path:'/contents/config/live.json?ref=main',method:'GET',authenticated:false}):await fetch(raw()+'/main/config/live.json',{cache:'no-store'});if(r.ok){const p=await r.json(),d=desktop?JSON.parse(decode64(p.content)):p;if(validConfig(d)&&!token&&!localChanges)cfg=RDBPolicy.consolidate(d)}}catch{}
  try{const r=desktop?await nativeResponse('github_request',{repo,path:'/contents/status.json?ref=runtime',method:'GET',authenticated:!!token}):await fetch(raw()+'/runtime/status.json',{cache:'no-store'});if(!r.ok)throw Error();const d=await r.json();if(d.schemaVersion!==1||!Array.isArray(d.articles)||!d.sources)throw Error();runtime=d;runtimeMessage='Dernière collecte : '+dateFormat(d.updatedAt)}catch{runtimeMessage='Journal momentanément indisponible.'}
  if(!$('#editor').open)draw()
 }
@@ -72,7 +65,7 @@ async function refreshSecrets(){
 async function acceptConnection(response){
  if(!response.ok)throw Error('Connexion impossible (HTTP '+response.status+').');
  const p=await response.json(),d=JSON.parse(decode64(p.content));if(!validConfig(d))throw Error('Configuration incompatible.');
- remoteSha=p.sha;cfg=d;dirty=false;localChanges=false;safeStorage.remove(storageKey);await refreshSecrets();
+ remoteSha=p.sha;cfg=RDBPolicy.consolidate(d);dirty=false;localChanges=false;safeStorage.remove(storageKey);await refreshSecrets();
 }
 function connectDialog(){
  openEditor('Connexion GitHub',[
@@ -118,45 +111,50 @@ function lastArticle(s){
  if(value)return value;
  return (runtime?.articles||[]).filter(a=>a.sourceId===s.id&&a.publishedAt).map(a=>a.publishedAt).sort().at(-1)||null;
 }
-function openSource(source){
- const old=source||{};const assigned=new Map((source?routingFor(source):[]).map(r=>[r.destinationId,r]));
- const destFields=cfg.destinations.map(d=>{
+const intervalChoices=[['30','30 minutes'],['60','1 heure'],['120','2 heures'],['360','6 heures'],['720','12 heures'],['1440','24 heures'],['15','15 minutes']];
+function routeFields(assigned){
+ return cfg.destinations.map(d=>{
   const r=assigned.get(d.id), enabled=check('dest:'+d.id,d.name,!!r);
-  const filters=el('details',{class:'route-detail',open:r?.include?.length||r?.exclude?.length?'':null},el('summary',{},'Filtrer les articles envoyés à ce salon'+(r?.include?.length||r?.exclude?.length?' · actif':'')),
-   el('p',{class:'sub'},'Facultatif. Par exemple, exclure beta, alpha, nightly pour ne recevoir que les versions stables. Les autres articles restent visibles dans Publications.'),
+  const filters=el('details',{class:'route-detail',open:r?.include?.length||r?.exclude?.length?'':null},el('summary',{},'Filtrer les articles'+(r?.include?.length||r?.exclude?.length?' · actif':'')),
    el('div',{class:'route-filters'},field('inc:'+d.id,'Contient (virgules)','text',(r?.include||[]).join(', ')),field('exc:'+d.id,'Ne contient pas (virgules)','text',(r?.exclude||[]).join(', '))),
    dropdown('field:'+d.id,'Chercher dans',[['title','Titre'],['description','Description'],['all','Titre, description et catégories']],r?.field||'title'),
    dropdown('match:'+d.id,'Mots à inclure',[['any','Au moins un mot'],['all','Tous les mots']],r?.match||'any'));
-  const info=el('p',{class:'sub','aria-live':'polite'});filters.append(info);
-  const refresh=()=>{
-   filters.hidden=!enabled.querySelector('input').checked;
-   const val=n=>filters.querySelector('[name="'+n+':'+d.id+'"]').value;
-   const split=v=>v.split(',').map(x=>x.normalize('NFKC').toLocaleLowerCase('fr').trim()).filter(Boolean),inc=split(val('inc')),exc=split(val('exc')),field=val('field'),match=val('match');
-   const articles=(runtime?.articles||[]).filter(a=>a.sourceId===source?.id);
-   const count=articles.filter(a=>{const hay=String(field==='all'?[a.title,a.description,...(a.categories||[])].join(' '):a[field]||'').normalize('NFKC').toLocaleLowerCase('fr');return !exc.some(x=>hay.includes(x))&&(!inc.length||(match==='all'?inc.every(x=>hay.includes(x)):inc.some(x=>hay.includes(x))))}).length;
-   info.textContent=articles.length?count+' sur '+articles.length+' articles connus passeraient ce filtre. Aucun renvoi des anciens articles.':'Aucun article connu pour tester ce filtre.';
-  };
-  enabled.addEventListener('change',refresh);filters.addEventListener('input',refresh);refresh();
+  const refresh=()=>filters.hidden=!enabled.querySelector('input').checked;enabled.addEventListener('change',refresh);refresh();
   return el('div',{class:'route-card'},enabled,filters)
  });
+}
+function saveRules(f,assigned,name,sourceIds,collectionIds){
+ const split=v=>String(v||'').split(',').map(s=>s.trim()).filter(Boolean);
+ for(const d of cfg.destinations)if(f.has('dest:'+d.id)){
+  const old=assigned.get(d.id)||{};
+  cfg.rules.push({...old,id:crypto.randomUUID(),name:name+' → '+d.name,sourceIds,collectionIds,destinationId:d.id,...RDBDelivery.routeMode(old),enabled:true,include:split(f.get('inc:'+d.id)),exclude:split(f.get('exc:'+d.id)),field:f.get('field:'+d.id)||'title',match:f.get('match:'+d.id)||'any'})
+ }
+}
+function openSource(source){
+ const old=source||{},direct=source?cfg.rules.filter(r=>r.sourceIds.includes(source.id)):[];
+ const assigned=new Map(direct.map(r=>[r.destinationId,r]));
+ const collection=select('collection',[['','Sans collection'],...cfg.collections.map(c=>[c.id,c.name])],old.collectionIds?.[0]||'');
+ const inherited=el('div',{class:'inherit-card'}),standalone=el('section',{class:'editor-section'},el('h3',{},'Réglages du flux sans collection'),dropdown('interval','Fréquence de collecte',intervalChoices,String(old.intervalMinutes||30)),...routeFields(assigned));
+ const refresh=()=>{
+  const c=cfg.collections.find(x=>x.id===collection.value);standalone.hidden=!!c;inherited.hidden=!c;
+  if(c){const names=cfg.rules.filter(r=>r.enabled!==false&&r.collectionIds.includes(c.id)).map(r=>cfg.destinations.find(d=>d.id===r.destinationId)?.name).filter(Boolean);
+   inherited.replaceChildren(el('strong',{},'Réglages hérités de '+c.name),el('p',{},'Collecte : '+(c.intervalMinutes||old.intervalMinutes||30)+' min · Discord : '+(names.join(', ')||'aucun salon configuré')),el('p',{class:'sub'},'Modifiez ces réglages dans Paramètres → Collections et présentation.'),direct.length&&old.collectionIds?.includes(c.id)?check('removeDirect','Supprimer les anciennes affectations individuelles et utiliser uniquement la collection',false):'');
+  }
+ };collection.addEventListener('change',refresh);refresh();
  openEditor(source?'Modifier '+source.name:'Ajouter un flux',[
- field('name','Nom','text',old.name||'',{required:'',maxlength:'120'}),field('url','Adresse du flux','url',old.url||'',{required:''}),
- dropdown('collection','Collection',[['','Sans collection'],...cfg.collections.map(c=>[c.id,c.name])],old.collectionIds?.[0]||''),
+ field('name','Nom','text',old.name||'',{required:'',maxlength:'120'}),field('url','Adresse du flux','url',old.url||'',{required:''}),el('label',{},'Collection',collection),inherited,standalone,
  check('enrichImages','Chercher une illustration sur la page de l’article si elle manque',old.enrichImages!==false),
- dropdown('interval','Fréquence de collecte',[['15','15 minutes'],['30','30 minutes'],['60','1 heure'],['1440','1 jour']],String(old.intervalMinutes||30)),
- el('section',{class:'editor-section'},el('h3',{},'Salons Discord'),el('p',{class:'sub'},'Cochez les salons qui doivent recevoir les nouveaux articles de ce flux. Les envois commencent quand vous les activez dans Paramètres.'),...destFields,cfg.destinations.length?'':el('p',{class:'sub'},'Créez une destination dans Paramètres.')),
- source?el('div',{class:'actions editor-section'},button(source.enabled?'Suspendre le flux':'Réactiver le flux',()=>{source.enabled=!source.enabled;markChanged();closeEditor();draw()}),button('Supprimer',()=>{if(confirm('Supprimer ce flux et ses liens vers les salons ?')){directRouting();cfg.sources=cfg.sources.filter(s=>s.id!==source.id);cfg.rules=cfg.rules.filter(r=>!r.sourceIds.includes(source.id));markChanged();closeEditor();draw()}},'danger small')):''
+ source?el('div',{class:'actions editor-section'},button(source.enabled?'Suspendre le flux':'Réactiver le flux',()=>{source.enabled=!source.enabled;markChanged();closeEditor();draw()}),button('Supprimer',()=>{if(confirm('Supprimer ce flux ?')){cfg.sources=cfg.sources.filter(s=>s.id!==source.id);cfg.rules=cfg.rules.map(r=>({...r,sourceIds:r.sourceIds.filter(id=>id!==source.id)})).filter(r=>r.sourceIds.length||r.collectionIds.length);markChanged();closeEditor();draw()}},'danger small')):''
  ],async f=>{
   let url;try{url=new URL(f.get('url'));if(!['http:','https:'].includes(url.protocol)||url.username||url.password||[...url.searchParams.keys()].some(k=>/^(token|access_token|api_key|apikey|password|secret|key)$/i.test(k)))throw Error()}catch{throw Error('Utilisez une URL HTTP ou HTTPS publique, sans identifiant ni clé secrète.')}
   const name=String(f.get('name')).trim();if(!name)throw Error('Le nom est obligatoire.');
-  RDBDelivery.beforeChangingDestinations(cfg);directRouting();
-  const id=old.id||crypto.randomUUID();const update={id,name,url:url.href,collectionIds:f.get('collection')?[f.get('collection')]:[],intervalMinutes:Number(f.get('interval')),enabled:old.enabled??true,firstSync:old.firstSync??'future',enrichImages:f.has('enrichImages')};
+  RDBDelivery.beforeChangingDestinations(cfg);
+  const id=old.id||crypto.randomUUID(),c=cfg.collections.find(x=>x.id===f.get('collection')),changed=(old.collectionIds?.[0]||'')!==(c?.id||'');
+  const update={id,name,url:url.href,collectionIds:c?[c.id]:[],intervalMinutes:c?(c.intervalMinutes||old.intervalMinutes||30):Number(f.get('interval')),enabled:old.enabled??true,firstSync:old.firstSync??'future',enrichImages:f.has('enrichImages')};
   if(source)Object.assign(source,update);else cfg.sources.push(update);
-  cfg.rules=cfg.rules.filter(r=>!r.sourceIds.includes(id));
-  const split=v=>String(v||'').split(',').map(s=>s.trim()).filter(Boolean);
-  for(const d of cfg.destinations)if(f.has('dest:'+d.id)){
-   const existing=assigned.get(d.id)||{};
-   cfg.rules.push({...existing,id:crypto.randomUUID(),name:name+' → '+d.name,sourceIds:[id],collectionIds:[],destinationId:d.id,...RDBDelivery.routeMode(existing),enabled:true,include:split(f.get('inc:'+d.id)),exclude:split(f.get('exc:'+d.id)),field:f.get('field:'+d.id)||'title',match:f.get('match:'+d.id)||'any'})
+  if(!c||changed||f.has('removeDirect')){
+   cfg.rules=cfg.rules.map(r=>({...r,sourceIds:r.sourceIds.filter(sid=>sid!==id)})).filter(r=>r.sourceIds.length||r.collectionIds.length);
+   if(!c)saveRules(f,assigned,name,[id],[]);
   }
   markChanged();notify(localOrRemote());current='sources';
  })
@@ -185,23 +183,42 @@ function preview(style,sample=sampleArticle){
    if(embed.footer||embed.timestamp)inner.append(el('small',{},[embed.footer?.text,embed.timestamp?dateFormat(embed.timestamp):''].filter(Boolean).join(' · ')));
    return inner;
   });
-  content.replaceChildren(el('div',{class:'discord-author'},el('span',{class:'discord-avatar'},'R'),'RSS Discord Bridge'),...(payload.content?[el('div',{class:'discord-plain'},payload.content)]:blocks));
+  const renderComponent=c=>{
+   if(c.type===17){const container=el('div',{class:'discord-message embedded modern-card'},...c.components.map(renderComponent));container.style.borderLeftColor='#'+c.accent_color.toString(16).padStart(6,'0');return container;}
+   if(c.type===12)return el('div',{class:'modern-gallery'},...c.items.map(i=>image(i.media.url,'wide')));
+   if(c.type===9)return el('div',{class:'embed-body'},el('div',{class:'embed-copy'},...c.components.map(renderComponent)),image(c.accessory.media.url,'mini'));
+   if(c.type===14)return el('div',{class:'modern-divider '+(c.spacing===2?'large':'')});
+   if(c.type===1)return el('div',{class:'modern-buttons'},...c.components.map(b=>el('span',{class:'modern-link-button'},b.label+' ↗')));
+   if(c.type===10){const raw=c.content,heading=raw.match(/^#{1,3} /),small=raw.startsWith('-# ');return el(heading?'strong':small?'small':'div',{class:heading?'modern-title':small?'modern-meta':'modern-text'},raw.replace(/^#{1,3} |^-# /,'').replace(/\*\*/g,'').replace(/\\([\`*_~|\[\]<>])/g,'$1').replace(/<t:(\d+):f>/g,(_,n)=>dateFormat(new Date(Number(n)*1000).toISOString())));}
+   return el('span',{});
+  };
+  if(payload.flags&32768)blocks.splice(0,blocks.length,...payload.components.map(renderComponent));else if(payload.components)blocks.push(...payload.components.map(renderComponent));
+  const icon=payload.avatar_url?el('img',{src:payload.avatar_url,class:'discord-avatar',alt:'',referrerpolicy:'no-referrer'}):el('span',{class:'discord-avatar'},'R');
+  content.replaceChildren(el('div',{class:'discord-author'},icon,payload.username||'RSS Discord Bridge'),...(payload.content?[el('div',{class:'discord-plain'},payload.content),...blocks]:blocks));
  };
  render();return {content,render,setArticle(a){article=a||sampleArticle;render()}}
 }
 function editCollection(collection){
- const c=collection||{},style=styleOf(c),articles=collectionArticles(c),p=preview(style,articles[0]||sampleArticle);
+ const c=collection||{},style=collection?styleOf(c):{...styleOf(c),format:'components',imageLayout:'top',showButton:true},articles=collectionArticles(c),p=preview(style,articles[0]||sampleArticle),assigned=new Map(cfg.rules.filter(r=>r.collectionIds.includes(c.id)).map(r=>[r.destinationId,r]));
  const sampleSelect=select('previewArticle',[['example','Article fictif'],...articles.map((a,i)=>[String(i),a.title.slice(0,100)+(a.imageUrl?' · image':'')])],articles.length?'0':'example');
  const controls=el('div',{class:'embed-controls'},
   field('name','Nom de la collection','text',c.name||'',{required:'',maxlength:'100'}),
-  el('section',{class:'editor-section'},el('h3',{},'Format et identité'),dropdown('format','Format',[['embed','Embed Discord'],['compact','Texte compact']],style.format),field('color','Couleur de la bordure','color',style.color),field('prefix','Préfixe du titre','text',style.prefix,{maxlength:'80',placeholder:'Ex. Nouvelle version'}),field('footerText','Texte de pied de page','text',style.footerText,{maxlength:'150',placeholder:'Ex. Ma veille JDR'}),check('linkTitle','Titre cliquable vers l’article',style.linkTitle)),
-  el('section',{class:'editor-section'},el('h3',{},'Informations'),check('showSource','Afficher la source',style.showSource),dropdown('sourcePlacement','Position de la source',[['author','En haut (auteur)'],['footer','En bas (pied de page)']],style.sourcePlacement),check('showDescription','Afficher le résumé',style.showDescription),dropdown('descriptionLimit','Longueur maximale du résumé',[['200','200 caractères'],['500','500 caractères'],['800','800 caractères'],['1200','1 200 caractères'],['2000','2 000 caractères']],String(style.descriptionLimit)),check('showDate','Afficher la date',style.showDate),check('showCategories','Afficher les catégories du flux',style.showCategories)),
-  el('section',{class:'editor-section'},el('h3',{},'Illustration'),check('showImage','Afficher une illustration',style.showImage),dropdown('imageLayout','Disposition',[['top','Image en premier (2 embeds)'],['wide','Grande image sous le texte'],['thumbnail','Petite miniature à droite']],style.imageLayout)));
- const panel=el('div',{class:'embed-live'},el('h3',{},'Aperçu Discord'),el('label',{},'Article de démonstration',sampleSelect),p.content,el('p',{class:'sub'},'Aperçu construit avec le même format que le message envoyé. Discord adapte la largeur à l’écran ; la présentation image en premier utilise deux embeds.'));
- const readStyle=f=>{for(const k of ['format','color','prefix','imageLayout','sourcePlacement','footerText'])style[k]=f.get(k);style.descriptionLimit=Number(f.get('descriptionLimit'));for(const k of ['showSource','showDescription','showDate','showImage','showCategories','linkTitle'])style[k]=f.has(k)};
+  el('section',{class:'editor-section'},el('h3',{},'Collecte et destinations'),dropdown('collectionInterval','Fréquence des flux',[['','Fréquences historiques'],...intervalChoices],String(c.intervalMinutes??(collection?'':30))),el('p',{class:'sub'},'Les flux de cette collection héritent des salons et de la fréquence.'),...routeFields(assigned)),
+  el('section',{class:'editor-section'},el('h3',{},'Format et identité'),dropdown('format','Format',[['components','Carte moderne (Components V2)'],['embed','Embed classique'],['compact','Texte compact']],style.format),field('color','Couleur de la bordure','color',style.color),field('webhookName','Nom du bot affiché (facultatif)','text',style.webhookName,{maxlength:'80'}),field('webhookAvatar','URL de son avatar (HTTPS)','url',style.webhookAvatar),field('headerText','Texte au-dessus du titre','text',style.headerText,{maxlength:'200'}),field('prefix','Préfixe du titre','text',style.prefix,{maxlength:'80',placeholder:'Ex. Nouvelle version'}),field('footerText','Texte de pied de page','text',style.footerText,{maxlength:'150',placeholder:'Ex. Ma veille JDR'}),check('linkTitle','Lien vers l’article',style.linkTitle),check('showButton','Bouton de lecture',style.showButton),field('buttonLabel','Libellé du bouton','text',style.buttonLabel,{maxlength:'80'}),check('silent','Ne pas envoyer de notification sonore',style.silent)),
+  el('section',{class:'editor-section'},el('h3',{},'Informations'),check('showSource','Afficher la source',style.showSource),dropdown('sourcePlacement','Position de la source',[['author','En haut (auteur)'],['footer','En bas (pied de page)']],style.sourcePlacement),check('showDescription','Afficher le résumé',style.showDescription),dropdown('descriptionLimit','Longueur maximale du résumé',[['200','200 caractères'],['500','500 caractères'],['800','800 caractères'],['1200','1 200 caractères'],['1600','1 600 caractères'],['2000','2 000 caractères'],['3000','3 000 caractères (embed classique)']],String(style.descriptionLimit)),check('showDate','Afficher la date',style.showDate),check('showCategories','Afficher les catégories du flux',style.showCategories),dropdown('titleSize','Taille du titre (carte moderne)',[['small','Petite'],['normal','Normale'],['large','Grande']],style.titleSize),check('separator','Séparer les informations et le bouton (carte moderne)',style.separator),dropdown('separatorSpacing','Espacement du séparateur',[['small','Compact'],['large','Aéré']],style.separatorSpacing)),
+  el('section',{class:'editor-section'},el('h3',{},'Champs personnalisés'),el('p',{class:'sub'},'Variables disponibles : {{title}}, {{source}}, {{categories}}, {{date}}, {{link}}.'),...Array.from({length:4},(_,i)=>el('div',{class:'custom-field'},field('customName'+i,'Libellé '+(i+1),'text',style.customFields?.[i]?.name||'',{maxlength:'80'}),field('customValue'+i,'Valeur','text',style.customFields?.[i]?.value||'',{maxlength:'200'}),check('customInline'+i,'Sur une ligne (embed classique)',style.customFields?.[i]?.inline)))), 
+  el('details',{class:'editor-section'},el('summary',{},'Icônes et miniature complémentaires (embed classique)'),field('authorIcon','URL de l’icône auteur (HTTPS)','url',style.authorIcon),field('footerIcon','URL de l’icône du pied de page (HTTPS)','url',style.footerIcon),field('thumbnailUrl','URL de miniature supplémentaire (HTTPS)','url',style.thumbnailUrl)),
+  el('section',{class:'editor-section'},el('h3',{},'Illustration'),check('showImage','Afficher une illustration',style.showImage),dropdown('imageLayout','Disposition',[['top','Image en premier'],['wide','Grande image sous le texte'],['thumbnail','Petite miniature à droite']],style.imageLayout),check('imageSpoiler','Masquer l’image derrière un spoiler (carte moderne)',style.imageSpoiler)));
+ const panel=el('div',{class:'embed-live'},el('h3',{},'Aperçu Discord'),el('label',{},'Article de démonstration',sampleSelect),p.content,el('p',{class:'sub'},'Aperçu construit avec le même format que le message envoyé. Discord adapte la largeur à l’écran. La carte moderne affiche l’image en premier dans un seul conteneur ; l’embed classique utilise deux blocs.'));
+ const readStyle=f=>{for(const k of ['format','color','prefix','imageLayout','sourcePlacement','footerText','headerText','webhookName','webhookAvatar','authorIcon','footerIcon','thumbnailUrl','buttonLabel','separatorSpacing','titleSize'])style[k]=f.get(k);style.descriptionLimit=Number(f.get('descriptionLimit'));for(const k of ['showSource','showDescription','showDate','showImage','showCategories','linkTitle','showButton','separator','imageSpoiler','silent'])style[k]=f.has(k);style.customFields=Array.from({length:4},(_,i)=>({name:f.get('customName'+i),value:f.get('customValue'+i),inline:f.has('customInline'+i)})).filter(x=>x.name&&x.value)};
  openEditor(collection?'Personnaliser l’embed · '+c.name:'Nouvelle collection',[el('div',{class:'embed-workbench'},controls,panel)],async f=>{
   const name=String(f.get('name')).trim();if(!name)throw Error('Le nom est obligatoire.');
-  readStyle(f);const result={id:c.id||crypto.randomUUID(),name,style:{...style}};if(collection)Object.assign(collection,result);else cfg.collections.push(result);markChanged();notify(localOrRemote())
+  readStyle(f);RDBDelivery.beforeChangingDestinations(cfg);
+  const id=c.id||crypto.randomUUID(),result={id,name,style:{...style},...(f.get('collectionInterval')?{intervalMinutes:Number(f.get('collectionInterval'))}:{})};
+  if(collection){if(!f.get('collectionInterval'))delete collection.intervalMinutes;Object.assign(collection,result);}else cfg.collections.push(result);
+  if(result.intervalMinutes)for(const source of cfg.sources.filter(s=>s.collectionIds.includes(id)))source.intervalMinutes=RDBPolicy.interval(cfg,source);
+  cfg.rules=cfg.rules.map(r=>({...r,collectionIds:r.collectionIds.filter(cid=>cid!==id)})).filter(r=>r.sourceIds.length||r.collectionIds.length);
+  saveRules(f,assigned,name,[],[id]);markChanged();notify(localOrRemote())
  });
  $('#editor').classList.add('wide-editor');
  $('#editor-fields').addEventListener('input',()=>{
@@ -258,7 +275,7 @@ function deliverySettings(){
  const summary=state.configured?'Les nouveaux articles sont destinés aux salons cochés dans vos flux.':'Aucun salon n’est encore choisi dans vos flux. Ajoutez un salon Discord, puis cochez-le dans les réglages du flux.';
  return el('section',{class:'card form-section'},el('h2',{},'Envoi des articles vers Discord'),pill(label,!state.started),el('p',{class:'sub'},summary),el('p',{class:'sub'},'Les envois fonctionnent même lorsque votre ordinateur est éteint. Mettre les envois en pause ne stoppe pas la collecte des flux.'),el('div',{class:'actions'},button(state.started?'Mettre les envois en pause':'Démarrer les envois',toggleDelivery,'primary',!token||(!state.started&&!state.configured)),state.partial?button('Mettre les envois en pause',()=>{if(confirm('Suspendre tous les envois vers Discord ?')){RDBDelivery.pause(cfg);markChanged();draw()}}):'',el('a',{href:'https://github.com/'+repo+'/actions/workflows/collect.yml',target:'_blank',rel:'noopener noreferrer'},'Voir l’activité sur GitHub ↗')));
 }
-const APP_VERSION='0.5.1';
+const APP_VERSION='0.6.0';
 let updateInfo=null,updateChecked=null,updateBusy=false,updateError='';
 const updateAvailable=()=>updateInfo?.status==='available';
 const updateLabel=()=>({available:'Nouvelle version disponible',current:'Application à jour',unavailable:'Aucune release accessible sur GitHub',incomplete:'Release publiée, exécutable vérifiable indisponible'}[updateInfo?.status]||'Pas encore vérifié');
@@ -290,7 +307,7 @@ function setupSettings(v){
  }else if(settingsPage==='collections'){
   v.append(el('div',{class:'section-head'},el('h2',{},'Collections'),button('Nouvelle collection',()=>editCollection(),'primary')),el('div',{class:'grid collection-grid'},...cfg.collections.map(c=>{
    const style=styleOf(c),count=cfg.sources.filter(s=>s.collectionIds.includes(c.id)).length;const p=preview(style,collectionArticles(c)[0]||sampleArticle);
-   return el('article',{class:'card'},el('div',{class:'section-head'},el('h2',{},c.name),pill(count+' flux')),p.content,el('div',{class:'actions'},button('Personnaliser l’embed',()=>editCollection(c),'primary'),button('Supprimer',()=>{if(count){notify('Retirez cette collection des sources avant de la supprimer.');return}if(confirm('Supprimer la collection ?')){cfg.collections=cfg.collections.filter(x=>x.id!==c.id);cfg.rules=cfg.rules.map(r=>({...r,collectionIds:r.collectionIds.filter(id=>id!==c.id)}));markChanged();draw()}},'danger small')))
+   return el('article',{class:'card'},el('div',{class:'section-head'},el('h2',{},c.name),pill(count+' flux')),el('p',{class:'sub'},(c.intervalMinutes?c.intervalMinutes+' min':'Fréquences historiques')+' · '+(cfg.rules.filter(r=>r.collectionIds.includes(c.id)&&r.enabled!==false).map(r=>cfg.destinations.find(d=>d.id===r.destinationId)?.name).filter(Boolean).join(', ')||'Aucun salon')),p.content,el('div',{class:'actions'},button('Configurer la collection',()=>editCollection(c),'primary'),button('Supprimer',()=>{if(count){notify('Retirez cette collection des sources avant de la supprimer.');return}if(confirm('Supprimer la collection ?')){cfg.collections=cfg.collections.filter(x=>x.id!==c.id);cfg.rules=cfg.rules.map(r=>({...r,collectionIds:r.collectionIds.filter(id=>id!==c.id)})).filter(r=>r.collectionIds.length||r.sourceIds.length);markChanged();draw()}},'danger small')))
   })))
  }else{
   v.append(el('div',{class:'section-head'},el('h2',{},'Salons Discord'),button('Ajouter un salon',()=>editDestination(),'primary')),el('p',{class:'sub'},token?secretMessage||'Les liens de connexion de vos salons sont protégés. Envoyez un test pour vérifier que chaque salon reçoit bien les messages.':'Connectez GitHub pour enregistrer les salons et envoyer un message de test.'),panel(...cfg.destinations.map(d=>{
@@ -314,7 +331,7 @@ function sourceTable(v){
  const search=el('input',{placeholder:'Rechercher une source…','aria-label':'Rechercher une source'});search.value=query;const tbody=el('tbody'),collectionFilter=select('sourceCollection',[['','Toutes les collections'],...cfg.collections.map(c=>[c.id,c.name])],sourceCollection),healthFilter=select('sourceHealth',[['','Tous les états'],['ok','Opérationnelles'],['error','En erreur'],['paused','En pause']],sourceHealth);collectionFilter.setAttribute('aria-label','Filtrer les collections');healthFilter.setAttribute('aria-label','Filtrer les états');
  function renderRows(){tbody.replaceChildren(...cfg.sources.filter(s=>(s.name+' '+s.url).toLowerCase().includes(query.toLowerCase())&&(!sourceCollection||s.collectionIds.includes(sourceCollection))&&(!sourceHealth||(sourceHealth==='paused'?!s.enabled:s.enabled&&runtime?.sources?.[s.id]?.status===sourceHealth))).map(s=>{
  const health=runtime?.sources?.[s.id],status=health?.status==='ok'?'Collecté '+dateFormat(health.lastCheck):health?.error||'En attente';
- return el('tr',{},el('td',{},el('div',{class:'source-name'},s.name),el('div',{class:'source-url',title:s.url},s.url)),el('td',{},s.collectionIds.map(id=>cfg.collections.find(c=>c.id===id)?.name).filter(Boolean).join(', ')||'—'),el('td',{},destinationNames(s).map(n=>pill(n)),destinationNames(s).length?'':'—'),el('td',{},dateFormat(lastArticle(s))),el('td',{},s.intervalMinutes+' min'),el('td',{},pill(s.enabled?(health?.status==='error'?'Erreur':'Active'):'Pause',!s.enabled||health?.status==='error'),el('div',{class:'source-url'},status)),el('td',{},el('div',{class:'source-actions'},button('Modifier',()=>openSource(s)),button('Diagnostic',()=>sourceDiagnostic(s)))))
+ return el('tr',{},el('td',{},el('div',{class:'source-name'},s.name),el('div',{class:'source-url',title:s.url},s.url)),el('td',{},s.collectionIds.map(id=>cfg.collections.find(c=>c.id===id)?.name).filter(Boolean).join(', ')||'—'),el('td',{},destinationNames(s).map(n=>pill(n)),destinationNames(s).length?'':'—'),el('td',{},dateFormat(lastArticle(s))),el('td',{},RDBPolicy.interval(cfg,s)+' min'),el('td',{},pill(s.enabled?(health?.status==='error'?'Erreur':'Active'):'Pause',!s.enabled||health?.status==='error'),el('div',{class:'source-url'},status)),el('td',{},el('div',{class:'source-actions'},button('Modifier',()=>openSource(s)),button('Diagnostic',()=>sourceDiagnostic(s)))))
  }));if(!tbody.children.length)tbody.append(el('tr',{},el('td',{colspan:'7',class:'empty'},'Aucune source trouvée.')))}
  search.addEventListener('input',()=>{query=search.value;renderRows()});collectionFilter.onchange=()=>{sourceCollection=collectionFilter.value;renderRows()};healthFilter.onchange=()=>{sourceHealth=healthFilter.value;renderRows()};renderRows();
  v.append(heading('Flux RSS','Choisissez les sites que vous suivez et les salons qui recevront leurs articles.',button('Ajouter un flux',()=>openSource(),'primary')),panel(el('div',{class:'panel-head filter-bar'},search,collectionFilter,healthFilter,el('span',{class:'muted'},cfg.sources.length+' sources')),el('div',{class:'table-wrap'},el('table',{},el('thead',{},el('tr',{},...['Flux','Collection','Salons Discord','Dernier article','Fréquence','État',''].map(x=>el('th',{},x)))),tbody))))
@@ -344,6 +361,17 @@ function manualBadges(a){
  const last=new Map();for(const e of a.manualDeliveries||[])last.set(e.destinationId,e);
  return [...last.values()].map(e=>pill((cfg.destinations.find(d=>d.id===e.destinationId)?.name||e.destinationId)+' · '+({sent:'Envoyé manuellement',sending:'Envoi réservé',uncertain:'Envoi à vérifier',failed:'Envoi refusé'}[e.status]||e.status)+' · '+dateFormat(e.updatedAt),e.status!=='sent'));
 }
+const imagePending=new Set();
+async function verifyImage(a){
+ if(!token||!a.key)return;
+ const key=a.sourceId+'|'+a.key;if(imagePending.has(key))return;
+ imagePending.add(key);draw();
+ try{
+  await github('/actions/workflows/image-check.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main',inputs:{source_id:a.sourceId,article_key:a.key}})});
+  notify('Vérification de l’illustration demandée. Aucun envoi Discord.');
+  let count=0;const timer=setInterval(async()=>{await loadRuntime();const latest=runtime?.articles?.find(x=>x.sourceId===a.sourceId&&x.key===a.key)?.imageValidation;if(latest?.checkedAt&&latest.checkedAt!==a.imageValidation?.checkedAt||++count>=12){clearInterval(timer);imagePending.delete(key);if(!$('#editor').open)draw();notify(latest?.checkedAt!==a.imageValidation?.checkedAt?latest?.reason||'Vérification terminée':'Résultat en attente, actualisez le journal.');}},10000);
+ }catch(e){imagePending.delete(key);notify(e.message);draw()}
+}
 function displayPublications(v){
  const entries=[...(runtime?.articles||[])].sort((a,b)=>(Date.parse(b.publishedAt||b.observedAt)||0)-(Date.parse(a.publishedAt||a.observedAt)||0)),search=el('input',{placeholder:'Rechercher un article…','aria-label':'Rechercher un article'}),results=el('div',{class:'publications '+publicationMode}),collectionFilter=select('publicationCollection',[['','Toutes les collections'],...cfg.collections.map(c=>[c.id,c.name])],publicationCollection),count=el('span',{class:'muted'});search.value=publicationQuery;collectionFilter.setAttribute('aria-label','Filtrer les publications par collection');
  function render(){
@@ -352,7 +380,7 @@ function displayPublications(v){
    const s=cfg.sources.find(s=>s.id===a.sourceId),c=cfg.collections.find(c=>s?.collectionIds.includes(c.id));let href;try{const u=new URL(a.link);if(['http:','https:'].includes(u.protocol))href=u.href}catch{}
    const card=el('article',{class:'entry article'},el('div',{class:'article-copy'},el('div',{class:'article-meta'},el('span',{},a.sourceName+' · '+dateFormat(a.publishedAt||a.observedAt)),c?pill(c.name):'',pill(a.baseline?'Article déjà présent':'Nouvel article'),a.imageSource==='article'?pill('Image trouvée sur le site'):a.imageUrl?pill('Image du flux'):pill('Sans illustration',true)),href?el('a',{href,target:'_blank',rel:'noopener noreferrer',class:'article-title'},a.title):el('strong',{},a.title),el('p',{},a.description||''),el('div',{class:'actions'},...(a.routes||[]).map(r=>pill((cfg.destinations.find(d=>d.id===r.destinationId)?.name||r.destinationId)+' · '+(r.status==='filtered'?'Ignoré par le filtre':({pending:'En attente d’envoi',sending:'Envoi en cours',sent:'Publié',retry:'Nouvel essai prévu',uncertain:'À vérifier dans Discord',failed:'Échec d’envoi',cancelled:'Envoi annulé'}[r.deliveryStatus]||'Non envoyé'))+(r.deliveryReason?' · '+r.deliveryReason:''),r.status==='filtered'||['uncertain','failed'].includes(r.deliveryStatus))))));
    const pending=manualPending.has(a.sourceId+'|'+a.key);
-   card.querySelector('.article-copy').append(el('div',{class:'actions article-manual'},...manualBadges(a),button(pending?'Envoi demandé…':'Envoyer sur Discord',()=>manualDialog(a),'secondary small',pending||!token||dirty||remoteBusy||!manualDestinations(a).length)));
+   card.querySelector('.article-copy').append(el('div',{class:'actions article-manual'},...manualBadges(a),a.imageValidation?pill((a.imageValidation.status==='verified'?'Image vérifiée':'Image non confirmée')+' · '+a.imageValidation.reason,a.imageValidation.status!=='verified'):'',button(imagePending.has(a.sourceId+'|'+a.key)?'Vérification…':'Vérifier l’image',()=>verifyImage(a),'secondary small',!token||imagePending.has(a.sourceId+'|'+a.key)),button(pending?'Envoi demandé…':'Envoyer sur Discord',()=>manualDialog(a),'secondary small',pending||!token||dirty||remoteBusy||!manualDestinations(a).length)));
    if(c)card.style.borderLeft='3px solid '+(/^#[0-9a-f]{6}$/i.test(styleOf(c).color)?styleOf(c).color:defaults.color);
    if(a.imageUrl&&/^https:\/\//i.test(a.imageUrl)&&!/^https:\/\/avatars\.githubusercontent\.com\//i.test(a.imageUrl)){
     const img=el('img',{src:a.imageUrl,alt:'',loading:'lazy',referrerpolicy:'no-referrer',class:'article-thumb',onerror:()=>img.replaceWith(el('div',{class:'article-thumb image-unavailable'},'Image inaccessible'))});card.append(img)
@@ -378,4 +406,4 @@ $('#theme').onclick=()=>{const dark=document.body.classList.toggle('dark');safeS
 $('#sync').onclick=saveRemote;$('#connection-status').onclick=()=>{current='settings';settingsPage='general';draw()};
 if(desktop)document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(a&&/^https?:/.test(a.href)){e.preventDefault();invoke('open_link',{url:a.href}).catch(x=>notify(String(x)))}});
 if(desktop)window.addEventListener('beforeunload',e=>{if(dirty||remoteBusy){e.preventDefault();e.returnValue=''}});
-draw();(async()=>{await restoreConnection();await loadRuntime();if(desktop)await checkUpdates(true)})();
+RDBPolicy.consolidate(cfg);draw();(async()=>{await restoreConnection();await loadRuntime();if(desktop)await checkUpdates(true)})();

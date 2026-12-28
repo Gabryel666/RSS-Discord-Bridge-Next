@@ -1,6 +1,6 @@
 import {createHash} from 'node:crypto';
 import {articleKey, plan, validate} from './core.mjs';
-import {formatDiscord, webhookUrl} from './discord.mjs';
+import {formatDiscord, webhookUrl, sendPayload} from './discord.mjs';
 
 export const emptyDelivery = () => ({schemaVersion:1, entries:{}});
 export const deliveryId = (key,destId) => createHash('sha256').update(JSON.stringify([key,destId])).digest('hex');
@@ -62,7 +62,7 @@ export async function publishDestination({config,ledger,destinationId,secretName
   // Persist the reservation BEFORE sending. Ambiguous results never auto-retry.
   e.attempts++;setStatus(e,'sending','Envoi réservé.',time);await checkpoint({beforeSend:true});
   let response;
-  try{response=await send(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(formatDiscord(e.article,target.style)),redirect:'error',signal:AbortSignal.timeout(10000)})}
+  try{response=await sendPayload(send,url,formatDiscord(e.article,target.style))}
   catch{setStatus(e,'uncertain','Réponse Discord inconnue, vérifier le salon avant toute reprise.',now());await checkpoint();continue}
   if(response.ok){setStatus(e,'sent','Message accepté par Discord.',now());await checkpoint();continue}
   if(response.status===429){

@@ -1,3 +1,5 @@
+import '../docs/collection-policy.js';
+export const collectionInterval=globalThis.RDBPolicy.interval;
 export const normalize = value => String(value ?? '').normalize('NFKC').toLocaleLowerCase('fr').trim();
 export function canonicalUrl(value) {
   try {
@@ -41,6 +43,7 @@ export function validate(config) {
   const sourceIds = new Set(config.sources.map(x=>x.id));
   const collectionIds = new Set(config.collections.map(x=>x.id));
   const destIds = new Set(config.destinations.map(x=>x.id));
+  for (const c of config.collections) if(c.intervalMinutes!==undefined&&(!Number.isInteger(c.intervalMinutes)||c.intervalMinutes<15||c.intervalMinutes>10080))errors.push(c.id+': invalid collection interval');
   for (const source of config.sources) {
     if (!canonicalUrl(source.url)) errors.push(source.id + ': invalid feed URL');
     if (!Number.isInteger(source.intervalMinutes) || source.intervalMinutes < 15) errors.push(source.id + ': invalid interval');

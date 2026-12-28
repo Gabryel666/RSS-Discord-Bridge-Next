@@ -8,10 +8,16 @@ export function webhookUrl(value){
 }
 import '../docs/discord-format.js';
 export const formatDiscord=globalThis.RDBDiscord.formatDiscord;
+export function discordRequest(url,payload){
+ const target=new URL(url);if(payload.components?.length)target.searchParams.set('with_components','true');
+ return {url:target,options:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload),redirect:'error',signal:AbortSignal.timeout(10000)}};
+}
+export function sendPayload(send,url,payload){const r=discordRequest(url,payload);return send(r.url,r.options);}
+
 export async function sendTest(raw,style={},send=fetch){
  const url=webhookUrl(raw);url.searchParams.set('wait','true');
  const message=formatDiscord({title:'Test de connexion réussi',sourceName:'RSS Discord Bridge Next',description:'Ce message confirme que votre destination Discord est configurée. Aucun article RSS n’a été envoyé.',publishedAt:new Date().toISOString()},style);
- let response;try{response=await send(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(message),redirect:'error',signal:AbortSignal.timeout(10000)})}catch{throw Error('Connexion Discord impossible.')}
+ let response;try{response=await sendPayload(send,url,message)}catch{throw Error('Connexion Discord impossible.')}
  if(!response.ok)throw Error('Discord a répondu HTTP '+response.status+'.');
  return true;
 }
