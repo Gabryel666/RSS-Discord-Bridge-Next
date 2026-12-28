@@ -1884,7 +1884,7 @@
       "title": "World of Warcraft - DM's screen",
       "link": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
       "guid": "https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
-      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11567.jpg",
+      "imageUrl": "https://www.legrog.org/visuels/details/22483.jpg",
       "description": "Wizards of the Coast - D&D5 . C’est le moment de se libérer de vos écrans d’ordinateurs !",
       "publishedAt": "2026-12-27T20:20:00.000Z",
       "categories": [],
@@ -1903,7 +1903,14 @@
           "deliveryReason": "Message accepté par Discord."
         }
       ],
-      "imageSource": "feed"
+      "imageSource": "article",
+      "imageWidth": 1350,
+      "imageHeight": 264,
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-28T14:24:22.867Z"
+      }
     },
     {
       "title": "Arcana Unleashed Map Pack",
