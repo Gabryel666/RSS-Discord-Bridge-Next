@@ -150,17 +150,6 @@
       "enrichImages": true
     },
     {
-      "id": "csb",
-      "name": "Custom System Builder",
-      "url": "https://gitlab.com/custom-system-builder/custom-system-builder/-/releases.atom",
-      "collectionIds": [
-        "foundry"
-      ],
-      "intervalMinutes": 30,
-      "enabled": true,
-      "firstSync": "future"
-    },
-    {
       "id": "fvt-systeme-agone",
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
