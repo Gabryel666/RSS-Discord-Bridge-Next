@@ -68,6 +68,7 @@
         "footerIcon": "",
         "thumbnailUrl": "",
         "showButton": false,
+        "showMediaLink": false,
         "buttonLabel": "Lire l’article",
         "separator": true,
         "separatorSpacing": "small",
@@ -76,7 +77,7 @@
         "titleSize": "normal",
         "customFields": []
       },
-      "intervalMinutes": 720
+      "intervalMinutes": 1440
     },
     {
       "id": "8d8215e3-df8e-485f-a6a9-6c19417846ab",
@@ -230,7 +231,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future"
     },
@@ -241,7 +242,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future"
     },
@@ -252,7 +253,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future"
     },
@@ -263,7 +264,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future"
     },
@@ -274,7 +275,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future"
     },
@@ -285,7 +286,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future"
     },
@@ -296,7 +297,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future"
     },
@@ -307,7 +308,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future"
     },
@@ -318,7 +319,7 @@
       "collectionIds": [
         "foundry"
       ],
-      "intervalMinutes": 720,
+      "intervalMinutes": 1440,
       "enabled": true,
       "firstSync": "future"
     },
@@ -399,26 +400,6 @@
   ],
   "rules": [
     {
-      "id": "96a1fd41-576e-4a1a-8b4d-20272405ca4f",
-      "name": "Foundry VTT → 🔹𝖥𝗈𝗎𝗇𝖽𝗋𝗒",
-      "collectionIds": [
-        "foundry"
-      ],
-      "sourceIds": [],
-      "destinationId": "fvt",
-      "mode": "auto",
-      "enabled": true,
-      "include": [],
-      "exclude": [
-        "beta",
-        "alpha",
-        "nightly"
-      ],
-      "publishSince": "2026-12-24T10:55:42.125Z",
-      "field": "title",
-      "match": "any"
-    },
-    {
       "id": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
       "name": "Jeux gratuits → 🔸𝖠𝖼𝗍𝗎𝖺𝗅𝗂𝗍𝖾́𝗌",
       "sourceIds": [],
@@ -482,6 +463,26 @@
         "rc",
         "canary"
       ],
+      "field": "title",
+      "match": "any"
+    },
+    {
+      "id": "3841e20b-634f-4f72-8a7c-07381a54cb12",
+      "name": "Foundry VTT → 🔹𝖥𝗈𝗎𝗇𝖽𝗋𝗒",
+      "collectionIds": [
+        "foundry"
+      ],
+      "sourceIds": [],
+      "destinationId": "fvt",
+      "mode": "auto",
+      "enabled": true,
+      "include": [],
+      "exclude": [
+        "beta",
+        "alpha",
+        "nightly"
+      ],
+      "publishSince": "2026-12-24T10:55:42.125Z",
       "field": "title",
       "match": "any"
     }
