@@ -690,6 +690,14 @@
           "deliveryReason": "Message accepté par Discord.",
           "imageDelivery": "attached"
         }
+      ],
+      "manualDeliveries": [
+        {
+          "requestId": "7ce44d6e-059f-421f-8ad5-2e83ab3fadc0",
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "status": "sending",
+          "updatedAt": "2026-12-28T13:14:45.335Z"
+        }
       ]
     },
     {
