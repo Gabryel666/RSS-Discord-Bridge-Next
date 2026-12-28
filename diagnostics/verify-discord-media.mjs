@@ -3,12 +3,15 @@ import {webhookUrl} from '../engine/discord.mjs';
 try{
  const url=webhookUrl(process.env.WEBHOOK_URL);url.pathname+='/messages/1587095799966474252';
  const response=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(15000)});
- if(!response.ok)throw Error('Message unavailable');
+ console.log('GET_STATUS',response.status);
+ if(!response.ok){console.log('GET_FAILED',response.status);process.exit(1);}
  const message=await response.json();
  const gallery=(message.components||[]).flatMap(c=>c.type===17?c.components:[c]).flatMap(c=>c.type===12?(c.items||[]).map(i=>i.media):c.type===9?[c.accessory?.media]:[]).filter(Boolean);
- const media=gallery.find(m=>m.width>0&&m.height>0&&m.attachment_id);
- if(!media)throw Error('Media unavailable');
+ console.log('GALLERY',JSON.stringify(gallery.map(m=>({width:m.width,height:m.height,hasAttachment:!!m.attachment_id,hasURL:!!m.url,hasProxy:!!m.proxy_url,contentType:m.content_type}))));
+ const media=gallery.find(m=>m.width>0&&m.height>0);
+ if(!media){console.log('MEDIA_UNAVAILABLE');process.exit(1);}
  console.log('MEDIA',JSON.stringify({width:media.width,height:media.height,contentType:media.content_type,hasAttachment:!!media.attachment_id,hasProxy:!!media.proxy_url}));
+ process.exitCode=1;
  for(const raw of [media.url,media.proxy_url]){
   if(!raw?.startsWith('https://'))continue;const u=new URL(raw);
   if(!['cdn.discordapp.com','media.discordapp.net'].includes(u.hostname))continue;
