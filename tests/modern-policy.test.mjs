@@ -33,3 +33,19 @@ test('heterogeneous source rules are not silently changed',()=>{
  for(const [i,s] of members.entries())c.rules.push({id:'r-'+s.id,name:s.name,sourceIds:[s.id],collectionIds:[],destinationId:'news',mode:'auto',enabled:true,include:[],exclude:i?['beta']:[]});
  globalThis.RDBPolicy.consolidate(c);assert.equal(c.rules.filter(r=>r.sourceIds.some(id=>members.some(s=>s.id===id))).length,2);
 });
+
+test('modern card title links to the article independently of the read button',()=>{
+ const a={title:'News [update] (v2)',link:'https://example.org/a(b)?x=1&y=2',imageUrl:'https://example.org/image.png'};
+ for(const imageLayout of ['top','wide','thumbnail'])for(const showButton of [true,false]){
+  const p=formatDiscord(a,{format:'components',imageLayout,linkTitle:true,showButton});
+  const children=p.components[0].components;
+  const h=(children.find(c=>c.type===9)?.components||children).find(c=>c.type===10&&c.content.startsWith('## '));
+  assert.equal(h.content,'## [News \\[update\\] (v2)](https://example.org/a%28b%29?x=1&y=2)');
+  assert.equal(children.some(c=>c.type===1),showButton);
+ }
+ const noLink=formatDiscord(a,{format:'components',linkTitle:false,showButton:true}).components[0].components;
+ assert.equal(noLink.find(c=>c.type===10).content,'## News \\[update\\] (v2)');
+ assert.equal(noLink.at(-1).components[0].url,a.link);
+ const invalid=formatDiscord({...a,link:'javascript:alert(1)'},{format:'components',linkTitle:true}).components[0].components;
+ assert.ok(!JSON.stringify(invalid).includes('javascript:'));
+});

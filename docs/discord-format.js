@@ -32,7 +32,10 @@
    if(gallery&&style.imageLayout==='top')content.push(gallery);
    if(source&&style.sourcePlacement==='author')content.push(text('-# '+plain(source)));
    const heading=style.titleSize==='small'?'### ':style.titleSize==='large'?'# ':'## ';
-   const titleBlock=text(heading+plain(title));
+   // Markdown links in Text Display work independently of the optional link button.
+   const markdownUrl=url?.replace(/[()\\]/g,m=>'%'+m.charCodeAt(0).toString(16).toUpperCase());
+   const linkedTitle=style.linkTitle!==false&&markdownUrl&&markdownUrl.length<=2048;
+   const titleBlock=text(heading+(linkedTitle?'['+plain(title)+']('+markdownUrl+')':plain(title)));
    const summary=description?text(plain(description)):null;
    if(image&&style.imageLayout==='thumbnail'){
     content.push({type:9,components:[titleBlock,...(summary?[summary]:[])],accessory:{type:11,media:image,spoiler:!!style.imageSpoiler}})
@@ -45,7 +48,7 @@
    if(style.separator!==false&&(button||footer||timestamp||source&&style.sourcePlacement!=='author'))content.push(separator());
    const tail=[style.sourcePlacement==='author'?'':source,footer,timestamp?'<t:'+Math.floor(Date.parse(timestamp)/1000)+':f>':''].filter(Boolean).map(x=>x.startsWith('<t:')?x:plain(x)).join(' · ');
    if(tail)content.push(text('-# '+tail));
-   if(button)content.push(button);else if(url&&style.linkTitle!==false)content.push(text('[Lire l’article]('+url.replace(/[()]/g,m=>encodeURIComponent(m))+')'));
+   if(button)content.push(button);
    // Escape expansion can increase length; protect Discord's 4000-character total.
    let remaining=4000;
    function bound(component){if(component.type===10){component.content=component.content.slice(0,remaining);remaining-=component.content.length;}else if(component.type===9)component.components.forEach(bound);}

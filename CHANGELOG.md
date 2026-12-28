@@ -1,3 +1,8 @@
+## 0.6.2 — Titre cliquable des cartes Discord V2
+
+- L’option « Titre cliquable vers l’article » ouvre directement l’article, avec ou sans bouton de lecture.
+- Aperçu fidèle du lien dans l’éditeur de collection.
+
 ## 0.6.1 — Envois fiables et illustrations
 
 - File d’attente GitHub conservée : une nouvelle action ne remplace plus un envoi manuel en attente.
