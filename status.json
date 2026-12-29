@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T22:21:03.436Z",
+  "updatedAt": "2026-12-29T22:40:33.887Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -756,7 +756,12 @@
         }
       ],
       "imageWidth": 1920,
-      "imageHeight": 1080
+      "imageHeight": 1080,
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T22:40:33.887Z"
+      }
     },
     {
       "title": "Hermes Agent canary canary.20261229T064713Z-v1.1.2",
@@ -10043,8 +10048,8 @@
     }
   ],
   "summary": {
-    "checked": 8,
-    "newArticles": 3,
+    "checked": 0,
+    "newArticles": 0,
     "stored": 324,
     "active": 17,
     "errors": 0
