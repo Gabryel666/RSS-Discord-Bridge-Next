@@ -216,8 +216,10 @@
           }
         ]
       },
-      "status": "pending",
-      "attempts": 0
+      "status": "sending",
+      "attempts": 1,
+      "reason": "Envoi réservé.",
+      "updatedAt": "2026-12-29T08:08:33.763Z"
     }
   }
 }
