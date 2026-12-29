@@ -128,42 +128,11 @@
     "2e2aa7e10e7dc913f5ecc43f56662fe8537ba874695403d6e4df849f744c78fe": {
       "destinationId": "news",
       "articleKey": "url:https://korben.info/jeux-gratuits/alien-isolation/",
-      "article": {
-        "title": "Alien: Isolation gratuit sur Epic Games",
-        "link": "https://korben.info/jeux-gratuits/alien-isolation/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
-        "guid": "korben-jeux-epic-alien-isolation-20261228",
-        "imageUrl": "https://korben.info/img/jeux/epic-alien-isolation-large-3a48c0d3_hu_7929c26002c1b9b.jpg",
-        "description": "Découvrez le vrai sens de la peur dans Alien: Isolation, un survival horror se déroulant dans une atmosphère d’épouvante et de danger constants. Créé avec le moteur CATHODE™. Gratuit jusqu’au mardi 29 décembre à 17 h, heure de Paris (39,99 € d’habitude)",
-        "publishedAt": "2026-12-28T16:00:00.000Z",
-        "categories": [
-          "Epic Games"
-        ],
-        "imageSource": "feed",
-        "key": "url:https://korben.info/jeux-gratuits/alien-isolation/",
-        "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
-        "sourceName": "Jeux gratuits",
-        "observedAt": "2026-12-29T00:58:18.855Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "news",
-            "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ],
-        "imageValidation": {
-          "status": "verified",
-          "reason": "Format image reconnu",
-          "checkedAt": "2026-12-29T00:58:18.855Z"
-        }
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-29T00:58:39.936Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-29T00:58:42.003Z",
+      "imageDelivery": "attached"
     }
   }
 }

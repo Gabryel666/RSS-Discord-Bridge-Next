@@ -665,15 +665,18 @@
           "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
       ],
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-29T00:58:18.855Z"
-      }
+      },
+      "imageWidth": 1200,
+      "imageHeight": 630
     },
     {
       "title": "GPT-6.3 Astra, l'IA dingue qui bosse seule 24h !",
