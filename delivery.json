@@ -137,45 +137,11 @@
     "4a406488476669eca268519267e0f1d176ebae10859821f9fb039328456c9f8a": {
       "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
       "articleKey": "url:https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
-      "article": {
-        "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
-        "link": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
-        "guid": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
-        "imageUrl": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle-1-24a764cb.webp",
-        "description": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon test qui montre pourquoi il vaut mieux chercher en anglais.",
-        "publishedAt": "2026-12-29T07:26:22.000Z",
-        "categories": [
-          "intelligence-artificielle/generation-images",
-          "gestion de photos",
-          "rclip",
-          "recherche d'images IA"
-        ],
-        "imageSource": "feed",
-        "key": "url:https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
-        "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
-        "sourceName": "Korben",
-        "observedAt": "2026-12-29T08:07:45.729Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
-            "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ],
-        "imageValidation": {
-          "status": "verified",
-          "reason": "Format image reconnu",
-          "checkedAt": "2026-12-29T08:07:45.729Z"
-        }
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-29T08:09:06.515Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-29T08:09:09.257Z",
+      "imageDelivery": "attached"
     },
     "3bc6415dac9eee142f12f41aaf95c9fa222f585d935b448bbaa02f82866dbcfa": {
       "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
