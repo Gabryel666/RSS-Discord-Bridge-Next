@@ -211,8 +211,10 @@
           "checkedAt": "2026-12-29T22:21:03.436Z"
         }
       },
-      "status": "pending",
-      "attempts": 0
+      "status": "sending",
+      "attempts": 1,
+      "reason": "Envoi réservé.",
+      "updatedAt": "2026-12-29T22:22:10.979Z"
     },
     "fbb368ee250c2d6876f3a9b4300f9084918076d95a46c12b58ebb69f5cd0cdda": {
       "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
