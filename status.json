@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T08:07:45.729Z",
+  "updatedAt": "2026-12-29T15:55:38.877Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-29T08:07:45.729Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T08:07:45.729Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-29T08:07:45.729Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T08:07:45.729Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-29T08:07:45.729Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T08:07:45.729Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -130,10 +130,10 @@
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -160,10 +160,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -185,10 +185,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -216,10 +216,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -242,10 +242,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -342,10 +342,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -373,10 +373,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -404,10 +404,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -435,10 +435,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -500,17 +500,17 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-29T08:07:45.729Z",
+      "lastCheck": "2026-12-29T15:55:38.877Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T08:07:45.729Z",
+      "lastSuccess": "2026-12-29T15:55:38.877Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Tue, 29 Dec 2026 07:56:33 GMT",
+      "lastModified": "Tue, 29 Dec 2026 15:45:00 GMT",
       "feedTitle": "Jeux vidéo gratuits - Korben",
-      "itemCount": 28,
+      "itemCount": 27,
       "lastArticleAt": "2026-12-28T16:00:00.000Z",
       "feedKeys": [
         "url:https://korben.info/jeux-gratuits/alien-isolation/",
@@ -526,8 +526,8 @@
         "url:https://korben.info/jeux-gratuits/dire-echo/",
         "url:https://korben.info/jeux-gratuits/rulebound/",
         "url:https://korben.info/jeux-gratuits/hotdog-killer-full-game/",
-        "url:https://korben.info/jeux-gratuits/liminal-lane/",
         "url:https://korben.info/jeux-gratuits/sleep-demon/",
+        "url:https://korben.info/jeux-gratuits/liminal-lane/",
         "url:https://korben.info/jeux-gratuits/liminal-space-holiday/",
         "url:https://korben.info/jeux-gratuits/the-lost-painter/",
         "url:https://korben.info/jeux-gratuits/assassin-at-crimson-keep/",
@@ -539,10 +539,9 @@
         "url:https://korben.info/jeux-gratuits/madness-inside/",
         "url:https://korben.info/jeux-gratuits/exit-limbo-opening/",
         "url:https://korben.info/jeux-gratuits/gigabash/",
-        "url:https://korben.info/jeux-gratuits/my-darkest-witch/",
         "url:https://korben.info/jeux-gratuits/mysterious-house/"
       ],
-      "imageCount": 28,
+      "imageCount": 27,
       "resolvedFeedUrl": "https://korben.info/jeux-gratuits/feed"
     },
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
@@ -781,7 +780,12 @@
         }
       ],
       "imageWidth": 1200,
-      "imageHeight": 600
+      "imageHeight": 600,
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T15:55:38.877Z"
+      }
     },
     {
       "title": "Alien: Isolation gratuit sur Epic Games",
@@ -979,7 +983,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T15:55:38.877Z"
+      }
     },
     {
       "title": "Le remplacement par l'IA est-il encore un choix ?",
@@ -1002,7 +1011,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T15:55:38.877Z"
+      }
     },
     {
       "title": "On arrive déjà à la fin du game de l'IA ! Qui gagne ?",
@@ -1025,7 +1039,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T15:55:38.877Z"
+      }
     },
     {
       "title": "Jensen is back, la Super-Intelligence aussi ! L'actu IA est dingue",
@@ -9886,8 +9905,8 @@
     }
   ],
   "summary": {
-    "checked": 8,
-    "newArticles": 4,
+    "checked": 13,
+    "newArticles": 0,
     "stored": 321,
     "active": 17,
     "errors": 0
