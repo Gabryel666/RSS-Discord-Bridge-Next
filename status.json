@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:05:33.818Z",
+  "updatedAt": "2026-12-29T00:58:18.855Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
-      "status": "ok",
+      "lastCheck": "2026-12-29T00:58:18.855Z",
+      "status": "error",
       "lastSuccess": "2026-12-28T14:54:43.536Z",
-      "error": null,
+      "error": "HTTP 415",
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
       "feedTitle": "Le Fix",
       "itemCount": 10,
       "parserVersion": 3,
       "lastArticleAt": "2026-12-21T06:38:45.000Z",
-      "consecutiveErrors": 0,
-      "lastResult": "unchanged",
+      "consecutiveErrors": 1,
+      "lastResult": "error",
       "feedKeys": [
         "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
         "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T00:58:18.855Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T00:58:18.855Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T00:58:18.855Z",
       "status": "ok",
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T00:58:18.855Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -498,21 +498,21 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T00:58:18.855Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T00:58:18.855Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Mon, 28 Dec 2026 14:06:13 GMT",
+      "lastModified": "Tue, 29 Dec 2026 00:02:36 GMT",
       "feedTitle": "Jeux gratuits - Korben",
       "itemCount": 28,
-      "lastArticleAt": "2026-12-27T23:00:00.000Z",
+      "lastArticleAt": "2026-12-28T16:00:00.000Z",
       "feedKeys": [
+        "url:https://korben.info/jeux-gratuits/alien-isolation/",
         "url:https://korben.info/jeux-gratuits/two-skateboards-driving-simulator/",
-        "url:https://korben.info/jeux-gratuits/monument-valley-3/",
         "url:https://korben.info/jeux-gratuits/together-after-dark/",
         "url:https://korben.info/jeux-gratuits/the-seven-enchantments/",
         "url:https://korben.info/jeux-gratuits/calico/",
@@ -643,6 +643,38 @@
     }
   },
   "articles": [
+    {
+      "title": "Alien: Isolation gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/alien-isolation/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-alien-isolation-20261228",
+      "imageUrl": "https://korben.info/img/jeux/epic-alien-isolation-large-3a48c0d3_hu_7929c26002c1b9b.jpg",
+      "description": "Découvrez le vrai sens de la peur dans Alien: Isolation, un survival horror se déroulant dans une atmosphère d’épouvante et de danger constants. Créé avec le moteur CATHODE™. Gratuit jusqu’au mardi 29 décembre à 17 h, heure de Paris (39,99 € d’habitude)",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/alien-isolation/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-29T00:58:18.855Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T00:58:18.855Z"
+      }
+    },
     {
       "title": "GPT-6.3 Astra, l'IA dingue qui bosse seule 24h !",
       "link": "https://www.youtube.com/watch?v=jzzH7I8S37w",
@@ -1299,7 +1331,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T00:58:18.855Z"
+      }
     },
     {
       "title": "Nvidia traque ses propres puces",
@@ -1322,7 +1359,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T00:58:18.855Z"
+      }
     },
     {
       "title": "IA : Musk avait prévenu Obama",
@@ -1345,7 +1387,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T00:58:18.855Z"
+      }
     },
     {
       "title": "RSS Discord Bridge Next v0.6.4",
@@ -9671,10 +9718,10 @@
     }
   ],
   "summary": {
-    "checked": 0,
-    "newArticles": 0,
-    "stored": 316,
+    "checked": 4,
+    "newArticles": 1,
+    "stored": 317,
     "active": 17,
-    "errors": 0
+    "errors": 1
   }
 }
