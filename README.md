@@ -32,13 +32,70 @@ L'application Windows sert à piloter la veille. GitHub Actions collecte et diff
 
 **Compatible avec les dépôts GitHub publics et privés.** L'aperçu web est facultatif ; l'application Windows est le mode d'administration recommandé.
 
+### Application Windows en images
+
 <div align="center">
 
-<img src=".github/readme/discord-preview.jpg" alt="Atelier de présentation Discord avec aperçu en temps réel d’une carte moderne" width="900">
+<a href=".github/readme/desktop-publications.webp"><img src=".github/readme/desktop-publications.webp" alt="Journal des publications avec images, états de diffusion et articles exclus / Publication journal with images, delivery statuses and excluded articles" width="1000"></a>
 
-*Atelier Discord — capture réelle de l'interface 0.6.6 avec un article fictif.*
+*Le journal des publications — Publication journal*
 
 </div>
+
+<table>
+<tr>
+<td align="center" valign="top">
+<a href=".github/readme/desktop-overview.webp"><img src=".github/readme/desktop-overview.webp" alt="Vue d'ensemble / Overview" width="450"></a>
+<br><strong>Vue d'ensemble</strong><br><em>Overview</em>
+</td>
+<td align="center" valign="top">
+<a href=".github/readme/desktop-feeds.webp"><img src=".github/readme/desktop-feeds.webp" alt="Gestion des flux / Feed management" width="450"></a>
+<br><strong>Gestion des flux</strong><br><em>Feed management</em>
+</td>
+</tr>
+<tr>
+<td align="center" valign="top">
+<a href=".github/readme/desktop-collections.webp"><img src=".github/readme/desktop-collections.webp" alt="Collections et fréquences / Collections and schedules" width="450"></a>
+<br><strong>Collections et fréquences</strong><br><em>Collections and schedules</em>
+</td>
+<td align="center" valign="top">
+<a href=".github/readme/desktop-settings.webp"><img src=".github/readme/desktop-settings.webp" alt="Paramètres et mises à jour / Settings and updates" width="450"></a>
+<br><strong>Paramètres et mises à jour</strong><br><em>Settings and updates</em>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Autres écrans : salons Discord et configuration des flux / More screenshots: Discord channels and feed settings</strong></summary>
+
+<div align="center">
+
+<a href=".github/readme/desktop-channels.webp"><img src=".github/readme/desktop-channels.webp" alt="Salons Discord et tests de connexion / Discord channels and connection tests" width="900"></a>
+
+*Gestion des salons Discord — Discord channel management*
+
+</div>
+
+<table>
+<tr>
+<td align="center" valign="top">
+<a href=".github/readme/desktop-source-editor.webp"><img src=".github/readme/desktop-source-editor.webp" alt="Source et illustration / Source and image settings" width="300"></a>
+<br><strong>Source et illustration</strong><br><em>Source and image settings</em>
+</td>
+<td align="center" valign="top">
+<a href=".github/readme/desktop-source-filters.webp"><img src=".github/readme/desktop-source-filters.webp" alt="Filtres éditoriaux / Editorial filters" width="300"></a>
+<br><strong>Filtres éditoriaux</strong><br><em>Editorial filters</em>
+</td>
+<td align="center" valign="top">
+<a href=".github/readme/desktop-source-routing.webp"><img src=".github/readme/desktop-source-routing.webp" alt="Diffusion héritée de la collection / Inherited collection delivery" width="300"></a>
+<br><strong>Diffusion héritée de la collection</strong><br><em>Inherited collection delivery</em>
+</td>
+</tr>
+</table>
+
+</details>
+
+*Captures de l'application Windows v0.6.6, dans un exemple réel d'utilisation. Cliquez sur une image pour l'afficher en grand. / Screenshots of Windows v0.6.6 in a real-world setup. Click any image to enlarge it.*
 
 ### Ce que vous pouvez faire
 
@@ -161,6 +218,14 @@ Un envoi manuel vers un salon affecté peut contourner le filtre de diffusion de
 
 Dans **Paramètres → Collections → Présentation Discord**, personnalisez la couleur, le nom et l'avatar du webhook, le titre cliquable, le préfixe, la longueur du résumé, la position de la source, la date, les catégories, le pied de page et jusqu'à quatre champs supplémentaires. Selon le format, choisissez les séparateurs, les icônes, le bouton de lecture, le lien sous le média, l'affichage silencieux ou le spoiler.
 
+<div align="center">
+
+<img src=".github/readme/discord-preview.jpg" alt="Atelier de présentation Discord avec aperçu en temps réel d’une carte moderne" width="900">
+
+*Atelier Discord — capture réelle de l'interface 0.6.6 avec un article fictif.*
+
+</div>
+
 L'aperçu utilise un article fictif ou un article réellement collecté. La largeur et le rendu final dépendent du client Discord ; l'application ne peut pas rendre directement cliquable l'image d'un embed vers une autre URL, mais propose un titre cliquable et un lien de lecture sous le média.
 
 **Illustrations.** Le moteur exploite les médias du flux puis, si autorisé, les métadonnées publiques de l'article, avec un budget limité de recherches. Il privilégie les images adaptées et peut améliorer l'illustration au moment de publier. Les fichiers admissibles peuvent être joints au message (jusqu'à 3 Mio), avec repli vers une URL distante en cas de refus explicite. Les sites protégés, fichiers indisponibles et restrictions Discord peuvent empêcher l'affichage. Le moteur ne contourne pas les protections d'accès.
@@ -233,7 +298,7 @@ The Windows application is your control center. GitHub Actions collects and deli
 
 **Works with both public and private GitHub repositories.** The web preview is optional; the Windows application is the recommended administration interface.
 
-The application currently uses French interface labels; their English meanings are provided throughout this guide. See the [Discord live preview](.github/readme/discord-preview.jpg) and [editorial filters](.github/readme/editorial-filters.jpg) screenshots above.
+The application currently uses French interface labels; their English meanings are provided throughout this guide. Explore the [Windows screenshot gallery](#application-windows-en-images) above (with bilingual captions), the [Discord live preview](.github/readme/discord-preview.jpg) and [editorial filters](.github/readme/desktop-source-filters.webp).
 
 ### What you can do
 
