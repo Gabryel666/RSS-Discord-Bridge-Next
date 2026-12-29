@@ -178,44 +178,11 @@
     "3bc6415dac9eee142f12f41aaf95c9fa222f585d935b448bbaa02f82866dbcfa": {
       "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
       "articleKey": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
-      "article": {
-        "title": "RSS Discord Bridge Next v0.6.6",
-        "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
-        "guid": "github-release:501046786",
-        "imageUrl": "https://opengraph.githubassets.com/8582b682f4ff04680d0b019192e03a672598a0ae8e28addb5db5e217594ad588/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
-        "description": "Nouvelle version de RSS-Discord-Bridge-Next : v0.6.6.",
-        "publishedAt": "2026-12-28T15:10:16.000Z",
-        "categories": [
-          "version"
-        ],
-        "imageLookupAt": "2026-12-29T08:07:45.729Z",
-        "imageLookupStatus": "found",
-        "imageSource": "article",
-        "key": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
-        "sourceId": "rss-discord-bridge-next-releases",
-        "sourceName": "RSS Discord Bridge Next : nouvelles versions",
-        "observedAt": "2026-12-29T08:07:45.729Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
-            "ruleId": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ],
-        "imageValidation": {
-          "status": "verified",
-          "reason": "Format image reconnu",
-          "checkedAt": "2026-12-29T08:07:45.729Z"
-        }
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-29T08:08:29.610Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-29T08:08:32.106Z",
+      "imageDelivery": "attached"
     },
     "1c958384a8a9efafb6666b5c4f5133aa73cd64ae94567b74458b2ec8a28cc069": {
       "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
