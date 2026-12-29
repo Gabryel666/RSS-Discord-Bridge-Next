@@ -173,48 +173,11 @@
     "e8dfe4d8d72c958ca34c21b4e32d457da6873971297367fc48ebe07c794c6bf1": {
       "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
       "articleKey": "url:https://korben.info/stem-fission.html",
-      "article": {
-        "title": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",
-        "link": "https://korben.info/stem-fission.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
-        "guid": "https://korben.info/stem-fission.html",
-        "imageUrl": "https://korben.info/stem-fission/stem-fission-1-4f1db131.png",
-        "description": "Stem Fission, le nouveau modèle de Meta, sépare la voix, la batterie, la basse et le reste d'un morceau. Dans mon petit test, v1-Small bat Demucs sur la voix, mais sans carte graphique, il est très lent.",
-        "publishedAt": "2026-12-29T13:39:41.000Z",
-        "categories": [
-          "intelligence-artificielle/actualites-ia",
-          "multimedia-culture/musique",
-          "audio",
-          "intelligence artificielle",
-          "meta",
-          "musique",
-          "open source"
-        ],
-        "imageSource": "feed",
-        "key": "url:https://korben.info/stem-fission.html",
-        "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
-        "sourceName": "Korben",
-        "observedAt": "2026-12-29T22:21:03.436Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
-            "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ],
-        "imageValidation": {
-          "status": "verified",
-          "reason": "Format image reconnu",
-          "checkedAt": "2026-12-29T22:21:03.436Z"
-        }
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-29T22:22:10.979Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-29T22:22:16.429Z",
+      "imageDelivery": "attached"
     },
     "fbb368ee250c2d6876f3a9b4300f9084918076d95a46c12b58ebb69f5cd0cdda": {
       "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",

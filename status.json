@@ -708,15 +708,18 @@
           "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
       ],
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-29T22:21:03.436Z"
-      }
+      },
+      "imageWidth": 1920,
+      "imageHeight": 1080
     },
     {
       "title": "Tailscale - Limitez votre agent IA à une seule machine",
