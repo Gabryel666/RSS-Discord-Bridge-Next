@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T02:03:19.763Z",
+  "updatedAt": "2026-12-29T08:07:45.729Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-29T00:58:18.855Z",
-      "status": "error",
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
-      "error": "HTTP 415",
+      "lastCheck": "2026-12-29T08:07:45.729Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-29T08:07:45.729Z",
+      "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
       "feedTitle": "Le Fix",
       "itemCount": 10,
       "parserVersion": 3,
       "lastArticleAt": "2026-12-21T06:38:45.000Z",
-      "consecutiveErrors": 1,
-      "lastResult": "error",
+      "consecutiveErrors": 0,
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
         "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-29T00:58:18.855Z",
+      "lastCheck": "2026-12-29T08:07:45.729Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T00:58:18.855Z",
+      "lastSuccess": "2026-12-29T08:07:45.729Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-29T00:58:18.855Z",
+      "lastCheck": "2026-12-29T08:07:45.729Z",
       "status": "ok",
-      "lastSuccess": "2026-12-29T00:58:18.855Z",
+      "lastSuccess": "2026-12-29T08:07:45.729Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -470,19 +470,21 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T08:07:45.729Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T08:07:45.729Z",
       "error": null,
-      "etag": "W/\"333d8253f52372fa066ad33f9b5dbfff27f11eb0f14cca79b65e10cdd6b85966\"",
+      "etag": "W/\"5630dd5f39d7fc0c0ef1c6a82b38732e6f92fa92211a09ee42befed2db2f64e5\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
-      "itemCount": 7,
-      "lastArticleAt": "2026-12-28T14:48:37.000Z",
+      "itemCount": 9,
+      "lastArticleAt": "2026-12-28T15:10:16.000Z",
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "feedKeys": [
+        "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
+        "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.5",
         "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.4",
         "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.3",
         "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.2",
@@ -491,23 +493,23 @@
         "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.5.1",
         "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.5.0"
       ],
-      "imageCount": 7,
-      "lastImageLookup": "2026-12-28T14:54:43.536Z",
+      "imageCount": 9,
+      "lastImageLookup": "2026-12-29T08:07:45.729Z",
       "resolvedFeedUrl": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom"
     },
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-29T00:58:18.855Z",
+      "lastCheck": "2026-12-29T08:07:45.729Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T00:58:18.855Z",
+      "lastSuccess": "2026-12-29T08:07:45.729Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Tue, 29 Dec 2026 00:02:36 GMT",
-      "feedTitle": "Jeux gratuits - Korben",
+      "lastModified": "Tue, 29 Dec 2026 07:56:33 GMT",
+      "feedTitle": "Jeux vidéo gratuits - Korben",
       "itemCount": 28,
       "lastArticleAt": "2026-12-28T16:00:00.000Z",
       "feedKeys": [
@@ -546,19 +548,20 @@
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
       "name": "Korben",
       "url": "https://korben.info/categories/intelligence-artificielle/feed",
-      "lastCheck": "2026-12-28T14:54:43.536Z",
+      "lastCheck": "2026-12-29T08:07:45.729Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T14:54:43.536Z",
+      "lastSuccess": "2026-12-29T08:07:45.729Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Mon, 28 Dec 2026 14:06:13 GMT",
+      "lastModified": "Tue, 29 Dec 2026 07:56:32 GMT",
       "feedTitle": "Intelligence Artificielle - Korben",
-      "itemCount": 12,
-      "lastArticleAt": "2026-12-28T13:04:39.000Z",
+      "itemCount": 13,
+      "lastArticleAt": "2026-12-29T07:26:22.000Z",
       "feedKeys": [
+        "url:https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
         "url:https://korben.info/reseaux-neurones-super-mario-bros.html",
         "url:https://korben.info/chez-anthropic-des-agents-ia-trichent-et-cachent-parfois-les-preuves.html",
         "url:https://korben.info/chez-anthropic-des-agents-ia-trichent-et-cachent-parfois-les-preuves.html",
@@ -572,27 +575,28 @@
         "url:https://korben.info/google-code-graph-agents-tokens.html",
         "url:https://korben.info/meta-seeder-annas-archive.html"
       ],
-      "imageCount": 12,
+      "imageCount": 13,
       "resolvedFeedUrl": "https://korben.info/categories/intelligence-artificielle/feed"
     },
     "07ab8fdc-c638-4287-bbca-114394f7cbc1": {
       "name": "Hermes Agent",
       "url": "https://github.com/nousresearch/hermes-agent/releases.atom",
-      "lastCheck": "2026-12-28T15:36:04.566Z",
+      "lastCheck": "2026-12-29T08:07:45.729Z",
       "status": "ok",
       "resolvedFeedUrl": "https://github.com/nousresearch/hermes-agent/releases.atom",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T15:36:04.566Z",
+      "lastSuccess": "2026-12-29T08:07:45.729Z",
       "error": null,
       "consecutiveErrors": 0,
-      "lastResult": "unchanged",
-      "etag": "W/\"fc0560b53aa84eb59300d68096cbdafb\"",
+      "lastResult": "updated",
+      "etag": "W/\"e78d62d53f3cc63994e66749e6841212\"",
       "lastModified": null,
       "feedTitle": "Release notes from hermes-agent",
       "itemCount": 10,
-      "lastArticleAt": "2026-12-28T07:34:59.000Z",
-      "lastImageLookup": "2026-12-28T14:39:14.861Z",
+      "lastArticleAt": "2026-12-29T07:45:16.000Z",
+      "lastImageLookup": "2026-12-29T08:07:45.729Z",
       "feedKeys": [
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
@@ -601,19 +605,18 @@
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1",
-        "url:https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
-        "url:https://github.com/NousResearch/hermes-agent/releases/tag/rc.1-v1.1.1"
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1"
       ],
       "imageCount": 10
     },
     "01a27a57-e2cf-47e1-88d7-d10e273dd126": {
       "name": "Renaud Dekode",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
-      "lastCheck": "2026-12-28T15:47:54.982Z",
+      "lastCheck": "2026-12-29T08:07:45.729Z",
       "status": "ok",
       "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-28T15:47:54.982Z",
+      "lastSuccess": "2026-12-29T08:07:45.729Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
@@ -643,6 +646,134 @@
     }
   },
   "articles": [
+    {
+      "title": "Hermes Agent canary canary.20261229T064713Z-v1.1.2",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
+      "guid": "tag:github.com,2008:Repository/1024554267/canary.20261229T064713Z-v1.1.2",
+      "imageUrl": "https://opengraph.githubassets.com/41554015c55856492babe7693f50f1702d405979753d4f8b814c4168e4a5896b/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
+      "description": "Hermes Agent v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2) Release Date: December 29, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Desktop): explain subagent controls an older backend lacks (f8cc9165) ChatGPT-login Codex requests keep one WebSocket and send only new items (208d79e9) Skills): add gateway:talaria managed gateway skill guide (d8432def) — @kshitijk4poor Compaction): phase 2 foundation — engine roles, CompactionConfig, CompactionTurnState, apply_config, lint scope (712e72f6) — @kshitijk4poor Plugin-catalog): add agent-",
+      "publishedAt": "2026-12-29T07:45:16.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-29T08:07:45.729Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-29T08:07:45.729Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
+          "status": "filtered",
+          "mode": "auto"
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T08:07:45.729Z"
+      }
+    },
+    {
+      "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
+      "link": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
+      "imageUrl": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle-1-24a764cb.webp",
+      "description": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon test qui montre pourquoi il vaut mieux chercher en anglais.",
+      "publishedAt": "2026-12-29T07:26:22.000Z",
+      "categories": [
+        "intelligence-artificielle/generation-images",
+        "gestion de photos",
+        "rclip",
+        "recherche d'images IA"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-29T08:07:45.729Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T08:07:45.729Z"
+      }
+    },
+    {
+      "title": "RSS Discord Bridge Next v0.6.6",
+      "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
+      "guid": "github-release:501046786",
+      "imageUrl": "https://opengraph.githubassets.com/8582b682f4ff04680d0b019192e03a672598a0ae8e28addb5db5e217594ad588/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
+      "description": "Nouvelle version de RSS-Discord-Bridge-Next : v0.6.6.",
+      "publishedAt": "2026-12-28T15:10:16.000Z",
+      "categories": [
+        "version"
+      ],
+      "imageLookupAt": "2026-12-29T08:07:45.729Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
+      "sourceId": "rss-discord-bridge-next-releases",
+      "sourceName": "RSS Discord Bridge Next : nouvelles versions",
+      "observedAt": "2026-12-29T08:07:45.729Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T08:07:45.729Z"
+      }
+    },
+    {
+      "title": "RSS Discord Bridge Next v0.6.5",
+      "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.5",
+      "guid": "github-release:501033046",
+      "imageUrl": "https://opengraph.githubassets.com/a5bdda2bb07eadacaf9b107e466128ca995307223eff47cd4aeb45b98558420c/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.5",
+      "description": "Nouvelle version de RSS-Discord-Bridge-Next : v0.6.5.",
+      "publishedAt": "2026-12-28T15:00:15.000Z",
+      "categories": [
+        "version"
+      ],
+      "imageLookupAt": "2026-12-29T08:07:45.729Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.5",
+      "sourceId": "rss-discord-bridge-next-releases",
+      "sourceName": "RSS Discord Bridge Next : nouvelles versions",
+      "observedAt": "2026-12-29T08:07:45.729Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ]
+    },
     {
       "title": "Alien: Isolation gratuit sur Epic Games",
       "link": "https://korben.info/jeux-gratuits/alien-isolation/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
@@ -811,7 +942,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T08:07:45.729Z"
+      }
     },
     {
       "title": "Ca y est, l'IA se met en Pause ! Le moment est fou",
@@ -9741,10 +9877,10 @@
     }
   ],
   "summary": {
-    "checked": 0,
-    "newArticles": 0,
-    "stored": 317,
+    "checked": 8,
+    "newArticles": 4,
+    "stored": 321,
     "active": 17,
-    "errors": 1
+    "errors": 0
   }
 }

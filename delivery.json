@@ -133,6 +133,122 @@
       "reason": "Message accepté par Discord.",
       "updatedAt": "2026-12-29T00:58:42.003Z",
       "imageDelivery": "attached"
+    },
+    "4a406488476669eca268519267e0f1d176ebae10859821f9fb039328456c9f8a": {
+      "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+      "articleKey": "url:https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
+      "article": {
+        "title": "Un petit outil IA pour rechercher la bonne photo en un clin d'œil",
+        "link": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+        "guid": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
+        "imageUrl": "https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle-1-24a764cb.webp",
+        "description": "Rclip retrouve vos photos d'après ce qu'on voit dessus, en local et depuis le terminal. La version 5 est bien plus rapide et voit bien mieux les bords de vos photos. Installation, commandes, et mon test qui montre pourquoi il vaut mieux chercher en anglais.",
+        "publishedAt": "2026-12-29T07:26:22.000Z",
+        "categories": [
+          "intelligence-artificielle/generation-images",
+          "gestion de photos",
+          "rclip",
+          "recherche d'images IA"
+        ],
+        "imageSource": "feed",
+        "key": "url:https://korben.info/rclip-outil-ligne-commande-recherche-photos-contenu-intelligence-artificielle.html",
+        "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+        "sourceName": "Korben",
+        "observedAt": "2026-12-29T08:07:45.729Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+            "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ],
+        "imageValidation": {
+          "status": "verified",
+          "reason": "Format image reconnu",
+          "checkedAt": "2026-12-29T08:07:45.729Z"
+        }
+      },
+      "status": "pending",
+      "attempts": 0
+    },
+    "3bc6415dac9eee142f12f41aaf95c9fa222f585d935b448bbaa02f82866dbcfa": {
+      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+      "articleKey": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
+      "article": {
+        "title": "RSS Discord Bridge Next v0.6.6",
+        "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
+        "guid": "github-release:501046786",
+        "imageUrl": "https://opengraph.githubassets.com/8582b682f4ff04680d0b019192e03a672598a0ae8e28addb5db5e217594ad588/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
+        "description": "Nouvelle version de RSS-Discord-Bridge-Next : v0.6.6.",
+        "publishedAt": "2026-12-28T15:10:16.000Z",
+        "categories": [
+          "version"
+        ],
+        "imageLookupAt": "2026-12-29T08:07:45.729Z",
+        "imageLookupStatus": "found",
+        "imageSource": "article",
+        "key": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.6",
+        "sourceId": "rss-discord-bridge-next-releases",
+        "sourceName": "RSS Discord Bridge Next : nouvelles versions",
+        "observedAt": "2026-12-29T08:07:45.729Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+            "ruleId": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ],
+        "imageValidation": {
+          "status": "verified",
+          "reason": "Format image reconnu",
+          "checkedAt": "2026-12-29T08:07:45.729Z"
+        }
+      },
+      "status": "pending",
+      "attempts": 0
+    },
+    "1c958384a8a9efafb6666b5c4f5133aa73cd64ae94567b74458b2ec8a28cc069": {
+      "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+      "articleKey": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.5",
+      "article": {
+        "title": "RSS Discord Bridge Next v0.6.5",
+        "link": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.5",
+        "guid": "github-release:501033046",
+        "imageUrl": "https://opengraph.githubassets.com/a5bdda2bb07eadacaf9b107e466128ca995307223eff47cd4aeb45b98558420c/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.5",
+        "description": "Nouvelle version de RSS-Discord-Bridge-Next : v0.6.5.",
+        "publishedAt": "2026-12-28T15:00:15.000Z",
+        "categories": [
+          "version"
+        ],
+        "imageLookupAt": "2026-12-29T08:07:45.729Z",
+        "imageLookupStatus": "found",
+        "imageSource": "article",
+        "key": "url:https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases/tag/v0.6.5",
+        "sourceId": "rss-discord-bridge-next-releases",
+        "sourceName": "RSS Discord Bridge Next : nouvelles versions",
+        "observedAt": "2026-12-29T08:07:45.729Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+            "ruleId": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ]
+      },
+      "status": "pending",
+      "attempts": 0
     }
   }
 }
