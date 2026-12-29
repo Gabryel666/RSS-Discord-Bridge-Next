@@ -32,6 +32,14 @@ L'application Windows sert à piloter la veille. GitHub Actions collecte et diff
 
 **Compatible avec les dépôts GitHub publics et privés.** L'aperçu web est facultatif ; l'application Windows est le mode d'administration recommandé.
 
+<div align="center">
+
+<img src=".github/readme/discord-preview.jpg" alt="Atelier de présentation Discord avec aperçu en temps réel d’une carte moderne" width="900">
+
+*Atelier Discord — capture réelle de l'interface 0.6.6 avec un article fictif.*
+
+</div>
+
 ### Ce que vous pouvez faire
 
 | Espace | Fonction |
@@ -131,6 +139,14 @@ Exemple de configuration (à adapter librement) :
 | **Paramètres → Collections → Diffusion** | Filtrer, salon par salon, par mots inclus/exclus ; sélectionner le champ et le mode de correspondance. |
 | **Publications** | Bloquer individuellement un article ou réautoriser ses futures diffusions. |
 
+<div align="center">
+
+<img src=".github/readme/editorial-filters.jpg" alt="Filtres par catégorie RSS et fragments d’URL" width="420">
+
+*Filtres éditoriaux d'un nouveau flux — capture réelle.*
+
+</div>
+
 Les articles exclus ou bloqués restent visibles en niveaux de gris, avec leur motif. La décision éditoriale est distincte du statut de l'envoi : un article déjà envoyé garde son historique si vous le bloquez ensuite. Le blocage ne supprime pas le message Discord déjà publié.
 
 Un envoi manuel vers un salon affecté peut contourner le filtre de diffusion de ce salon, mais pas les exclusions du flux ni le blocage individuel. Il peut créer une nouvelle copie d'un message déjà publié.
@@ -217,7 +233,7 @@ The Windows application is your control center. GitHub Actions collects and deli
 
 **Works with both public and private GitHub repositories.** The web preview is optional; the Windows application is the recommended administration interface.
 
-The application currently uses French interface labels; their English meanings are provided throughout this guide.
+The application currently uses French interface labels; their English meanings are provided throughout this guide. See the [Discord live preview](.github/readme/discord-preview.jpg) and [editorial filters](.github/readme/editorial-filters.jpg) screenshots above.
 
 ### What you can do
 
