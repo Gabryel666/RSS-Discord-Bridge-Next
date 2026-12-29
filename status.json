@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T00:58:18.855Z",
+  "updatedAt": "2026-12-29T02:03:19.763Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -699,7 +699,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T02:03:19.763Z"
+      }
     },
     {
       "title": "Google et Anthropic s'y mettent : votre prochain collègue est une IA !",
@@ -722,7 +727,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T02:03:19.763Z"
+      }
     },
     {
       "title": "Muse est en France, Nano banana bluffe, Jensen avoue : dingueries IA",
@@ -745,7 +755,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T02:03:19.763Z"
+      }
     },
     {
       "title": "Google fixe une DATE, même la NSA a peur de l'IA !",
@@ -768,7 +783,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T02:03:19.763Z"
+      }
     },
     {
       "title": "Les Dots d'OpenAI sont là... et c'est loin d'être le plus dingue",
@@ -9721,8 +9741,8 @@
     }
   ],
   "summary": {
-    "checked": 4,
-    "newArticles": 1,
+    "checked": 0,
+    "newArticles": 0,
     "stored": 317,
     "active": 17,
     "errors": 1
