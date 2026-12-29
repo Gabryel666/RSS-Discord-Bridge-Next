@@ -667,15 +667,18 @@
           "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
       ],
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-29T22:21:03.436Z"
-      }
+      },
+      "imageWidth": 1200,
+      "imageHeight": 630
     },
     {
       "title": "J'ai testé Stem Fission, l'IA qui vire la voix des chansons",

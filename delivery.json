@@ -164,42 +164,11 @@
     "c22c839f3ead669c050bda91e7288149a7e37f18f13d0cde793dc35159726a91": {
       "destinationId": "news",
       "articleKey": "url:https://korben.info/jeux-gratuits/the-survivalists/",
-      "article": {
-        "title": "The Survivalists gratuit sur Epic Games",
-        "link": "https://korben.info/jeux-gratuits/the-survivalists/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
-        "guid": "korben-jeux-epic-the-survivalists-20261229",
-        "imageUrl": "https://korben.info/img/jeux/epic-the-survivalists-large-a45dd146_hu_3bec4307a3b08bb3.jpg",
-        "description": "A living world full of surprises, secrets and danger awaits in The Survivalists, an adventure-filled survival sandbox set in The Escapists universe. Explore, build, craft and even train monkeys with up to three friends in a desperate bid to survive. Gratuit jusqu’au mercredi 30 décembre à 17 h, heure de Paris (24,99 € d’habitude)",
-        "publishedAt": "2026-12-29T16:00:00.000Z",
-        "categories": [
-          "Epic Games"
-        ],
-        "imageSource": "feed",
-        "key": "url:https://korben.info/jeux-gratuits/the-survivalists/",
-        "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
-        "sourceName": "Jeux gratuits",
-        "observedAt": "2026-12-29T22:21:03.436Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "news",
-            "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ],
-        "imageValidation": {
-          "status": "verified",
-          "reason": "Format image reconnu",
-          "checkedAt": "2026-12-29T22:21:03.436Z"
-        }
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-29T22:21:37.776Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-29T22:21:40.545Z",
+      "imageDelivery": "attached"
     },
     "e8dfe4d8d72c958ca34c21b4e32d457da6873971297367fc48ebe07c794c6bf1": {
       "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
