@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T15:55:38.877Z",
+  "updatedAt": "2026-12-29T16:29:39.736Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -1067,7 +1067,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T16:29:39.736Z"
+      }
     },
     {
       "title": "Anthropic casse tout, Gemini Néon est dingue, OpenAI floppe, Genie est bluffant",
@@ -1090,7 +1095,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T16:29:39.736Z"
+      }
     },
     {
       "title": "Jensen Huang tombe, Chatgpt et Anthropic se lachent",
@@ -1113,7 +1123,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T16:29:39.736Z"
+      }
     },
     {
       "title": "Fable 5.2 surpuissant, Carbon dans l'ombre, Jensen Huang dans le pétrin",
@@ -1136,7 +1151,12 @@
           "status": "preview",
           "mode": "auto"
         }
-      ]
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-29T16:29:39.736Z"
+      }
     },
     {
       "title": "GPT-6 Cyber attaque, nouvelle IA vidéo, agent autonome et robots",
@@ -9905,7 +9925,7 @@
     }
   ],
   "summary": {
-    "checked": 13,
+    "checked": 0,
     "newArticles": 0,
     "stored": 321,
     "active": 17,
