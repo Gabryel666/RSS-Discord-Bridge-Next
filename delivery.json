@@ -182,44 +182,11 @@
     "fbb368ee250c2d6876f3a9b4300f9084918076d95a46c12b58ebb69f5cd0cdda": {
       "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
       "articleKey": "url:https://korben.info/tailscale-agents-ia-acces-reseau.html",
-      "article": {
-        "title": "Tailscale - Limitez votre agent IA à une seule machine",
-        "link": "https://korben.info/tailscale-agents-ia-acces-reseau.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
-        "guid": "https://korben.info/tailscale-agents-ia-acces-reseau.html",
-        "imageUrl": "https://korben.info/tailscale-agents-ia-acces-reseau/tailscale-agents-ia-acces-reseau-1-5408d9c4.png",
-        "description": "Connecté avec votre compte, un agent IA passe pour vous sur votre réseau Tailscale. Voici comment n'y laisser qu'une machine et un port TCP à sa portée, règles essayées en labo sous Headscale.",
-        "publishedAt": "2026-12-29T13:25:21.000Z",
-        "categories": [
-          "cybersecurite/outils-securite",
-          "intelligence-artificielle/automatisation-ia",
-          "agents IA",
-          "auto-hébergement",
-          "Headscale",
-          "sécurité réseau",
-          "Tailscale",
-          "VPN"
-        ],
-        "imageSource": "feed",
-        "key": "url:https://korben.info/tailscale-agents-ia-acces-reseau.html",
-        "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
-        "sourceName": "Korben",
-        "observedAt": "2026-12-29T22:21:03.436Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
-            "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ]
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-29T22:22:17.757Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-29T22:22:22.647Z",
+      "imageDelivery": "attached"
     }
   }
 }
