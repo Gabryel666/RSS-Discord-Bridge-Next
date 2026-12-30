@@ -732,8 +732,8 @@
           "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "pending",
-          "deliveryReason": ""
+          "deliveryStatus": "sending",
+          "deliveryReason": "Envoi réservé."
         }
       ],
       "imageValidation": {
