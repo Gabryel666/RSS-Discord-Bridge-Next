@@ -187,6 +187,51 @@
       "reason": "Message accepté par Discord.",
       "updatedAt": "2026-12-29T22:22:22.647Z",
       "imageDelivery": "attached"
+    },
+    "38e59fe7c86d8cfd073ebce1cec27a9bc6293a0593bdf33761cb9d68e8f08215": {
+      "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+      "articleKey": "url:https://korben.info/une-ia-lit-sur-votre-visage-vos-chances-de-survie-aux-urgences.html",
+      "article": {
+        "title": "Une IA lit sur votre visage vos chances de survie aux urgences",
+        "link": "https://korben.info/une-ia-lit-sur-votre-visage-vos-chances-de-survie-aux-urgences.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+        "guid": "https://korben.info/une-ia-lit-sur-votre-visage-vos-chances-de-survie-aux-urgences.html",
+        "imageUrl": "https://korben.info/une-ia-lit-sur-votre-visage-vos-chances-de-survie-aux-urgences/une-ia-lit-sur-votre-visage-vos-chances-de-survie-aux-urgences-1-a82c17e9.png",
+        "description": "Des chercheurs de l'université de Copenhague ont entraîné une IA à estimer, à partir d'une photo du visage, le risque de décès à un jour, une semaine et un mois des patients arrivant aux urgences. Testé sur 27 660 patients danois, l'outil, encore préliminaire, n'est pas prêt à être utilisé pour les soins.",
+        "publishedAt": "2026-12-30T08:40:52.000Z",
+        "categories": [
+          "actualites-business/science-recherche",
+          "intelligence-artificielle/actualites-ia",
+          "GP",
+          "intelligence artificielle",
+          "Korben",
+          "Nature Communications",
+          "santé",
+          "urgences"
+        ],
+        "imageSource": "feed",
+        "key": "url:https://korben.info/une-ia-lit-sur-votre-visage-vos-chances-de-survie-aux-urgences.html",
+        "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+        "sourceName": "Korben",
+        "observedAt": "2026-12-30T11:45:15.987Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+            "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ],
+        "imageValidation": {
+          "status": "verified",
+          "reason": "Format image reconnu",
+          "checkedAt": "2026-12-30T11:45:15.987Z"
+        }
+      },
+      "status": "pending",
+      "attempts": 0
     }
   }
 }
