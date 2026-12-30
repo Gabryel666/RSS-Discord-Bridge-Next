@@ -196,6 +196,82 @@
       "reason": "Message accepté par Discord.",
       "updatedAt": "2026-12-30T11:45:55.485Z",
       "imageDelivery": "attached"
+    },
+    "a9f7cf4213cef19ca1aa76f3214518200ebc2eadb19d63fdad6a8649bcf7ad73": {
+      "destinationId": "news",
+      "articleKey": "url:https://korben.info/jeux-gratuits/another-crabs-treasure/",
+      "article": {
+        "title": "Another Crab's Treasure gratuit sur Epic Games",
+        "link": "https://korben.info/jeux-gratuits/another-crabs-treasure/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+        "guid": "korben-jeux-epic-another-crabs-treasure-20261230",
+        "imageUrl": "https://korben.info/img/jeux/epic-another-crabs-treasure-large-e7735b08_hu_b8af7a414b6ab813.jpg",
+        "description": "Une aventure dans la lignée du genre Souls, dans un monde sous-marin en péril. Gratuit jusqu’au jeudi 31 décembre à 17 h, heure de Paris (29,99 € d’habitude)",
+        "publishedAt": "2026-12-30T16:00:00.000Z",
+        "categories": [
+          "Epic Games"
+        ],
+        "imageSource": "feed",
+        "key": "url:https://korben.info/jeux-gratuits/another-crabs-treasure/",
+        "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+        "sourceName": "Jeux gratuits",
+        "observedAt": "2026-12-30T19:24:47.648Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ],
+        "imageValidation": {
+          "status": "verified",
+          "reason": "Format image reconnu",
+          "checkedAt": "2026-12-30T19:24:47.648Z"
+        }
+      },
+      "status": "pending",
+      "attempts": 0
+    },
+    "ed51ac5ddd325d629bbb31efc537c63fc0621960045a45163b10458e1d86b212": {
+      "destinationId": "news",
+      "articleKey": "url:https://korben.info/jeux-gratuits/annas-quest/",
+      "article": {
+        "title": "Anna's Quest gratuit sur GOG",
+        "link": "https://korben.info/jeux-gratuits/annas-quest/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+        "guid": "korben-jeux-gog-annas-quest",
+        "imageUrl": "https://korben.info/img/jeux/gog-annas-quest-large-c805f835_hu_c861692c9f7b1524.jpg",
+        "description": "Des dragons, des sorcières, des trolls... Rien ni personne ne peut arrêter Anna. Grâce à la télékinésie, son utilisation peu orthodoxe des instruments de torture, son talent d’impr Gratuit jusqu’au samedi 2 janvier à 15 h, heure de Paris (19,99 € d’habitude)",
+        "publishedAt": null,
+        "categories": [
+          "GOG"
+        ],
+        "imageSource": "feed",
+        "key": "url:https://korben.info/jeux-gratuits/annas-quest/",
+        "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+        "sourceName": "Jeux gratuits",
+        "observedAt": "2026-12-30T19:24:47.648Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "news",
+            "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ],
+        "imageValidation": {
+          "status": "verified",
+          "reason": "Format image reconnu",
+          "checkedAt": "2026-12-30T19:24:47.648Z"
+        }
+      },
+      "status": "pending",
+      "attempts": 0
     }
   }
 }

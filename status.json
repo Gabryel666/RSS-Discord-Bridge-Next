@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T15:29:37.447Z",
+  "updatedAt": "2026-12-30T19:24:47.648Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-30T11:45:15.987Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
-      "lastSuccess": "2026-12-30T11:45:15.987Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -35,19 +35,20 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-30T11:45:15.987Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
-      "lastSuccess": "2026-12-30T11:45:15.987Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": null,
       "lastModified": null,
       "feedTitle": "Guide du Rôliste Galactique : les dernières news du jeu de rôles",
       "itemCount": 40,
       "parserVersion": 3,
-      "lastArticleAt": "2026-12-27T23:00:00.000Z",
+      "lastArticleAt": "2026-12-30T17:00:00.000Z",
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "feedKeys": [
+        "url:https://www.legrog.org/biographies/ruslan-svobodin",
         "url:https://www.legrog.org/grog/hebdo/28-12-2026",
         "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/world-of-warcraft-dungeons-master-s-screen-en",
         "url:https://www.legrog.org/jeux/d-d5-dungeons-and-dragons-cinquieme-edition/d-d-5-5e/arcana-unleashed-map-pack-en",
@@ -86,8 +87,7 @@
         "url:https://www.legrog.org/jeux/legacy-of-the-crown/creatures-rencontres-et-sombres-secrets-fr",
         "url:https://www.legrog.org/jeux/legacy-of-the-crown/livre-de-regles-fr",
         "url:https://www.legrog.org/jeux/cyberpunk/red/interface-red-volume-3-fr",
-        "url:https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice",
-        "url:https://www.legrog.org/biographies/cyril-cyroul-rimbaud"
+        "url:https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice"
       ],
       "imageCount": 40,
       "resolvedFeedUrl": "https://www.legrog.org/informations/syndication/accueil"
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-30T11:45:15.987Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
-      "lastSuccess": "2026-12-30T11:45:15.987Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -130,10 +130,10 @@
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-29T15:55:38.877Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T15:55:38.877Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -160,10 +160,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-29T15:55:38.877Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T15:55:38.877Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -185,10 +185,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-29T15:55:38.877Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T15:55:38.877Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -216,10 +216,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-29T15:55:38.877Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T15:55:38.877Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -242,10 +242,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-29T15:55:38.877Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T15:55:38.877Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -342,10 +342,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-29T15:55:38.877Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T15:55:38.877Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -373,10 +373,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-29T15:55:38.877Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T15:55:38.877Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -404,10 +404,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-29T15:55:38.877Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T15:55:38.877Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -435,10 +435,10 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-29T15:55:38.877Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-29T15:55:38.877Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -500,20 +500,20 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-30T11:45:15.987Z",
+      "lastCheck": "2026-12-30T19:24:47.648Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T11:45:15.987Z",
+      "lastSuccess": "2026-12-30T19:24:47.648Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Wed, 30 Dec 2026 10:55:10 GMT",
+      "lastModified": "Wed, 30 Dec 2026 18:23:26 GMT",
       "feedTitle": "Jeux vidéo gratuits - Korben",
-      "itemCount": 26,
-      "lastArticleAt": "2026-12-29T16:00:00.000Z",
+      "itemCount": 27,
+      "lastArticleAt": "2026-12-30T16:00:00.000Z",
       "feedKeys": [
-        "url:https://korben.info/jeux-gratuits/the-survivalists/",
+        "url:https://korben.info/jeux-gratuits/another-crabs-treasure/",
         "url:https://korben.info/jeux-gratuits/two-skateboards-driving-simulator/",
         "url:https://korben.info/jeux-gratuits/together-after-dark/",
         "url:https://korben.info/jeux-gratuits/calico/",
@@ -529,6 +529,7 @@
         "url:https://korben.info/jeux-gratuits/liminal-lane/",
         "url:https://korben.info/jeux-gratuits/liminal-space-holiday/",
         "url:https://korben.info/jeux-gratuits/the-lost-painter/",
+        "url:https://korben.info/jeux-gratuits/annas-quest/",
         "url:https://korben.info/jeux-gratuits/assassin-at-crimson-keep/",
         "url:https://korben.info/jeux-gratuits/will-glow-the-wisp/",
         "url:https://korben.info/jeux-gratuits/easy-as-pi/",
@@ -540,7 +541,7 @@
         "url:https://korben.info/jeux-gratuits/gigabash/",
         "url:https://korben.info/jeux-gratuits/mysterious-house/"
       ],
-      "imageCount": 26,
+      "imageCount": 27,
       "resolvedFeedUrl": "https://korben.info/jeux-gratuits/feed"
     },
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
@@ -646,6 +647,98 @@
     }
   },
   "articles": [
+    {
+      "title": "Ruslan Svobodin",
+      "link": "https://www.legrog.org/biographies/ruslan-svobodin",
+      "guid": "https://www.legrog.org/biographies/ruslan-svobodin",
+      "imageUrl": "https://www.legrog.org/visuels/homepage/vignettes/11584.jpg",
+      "description": "Passionné de dessin depuis qu'il est enfant, il a travaillé dans les jeux vidéo, les jeux de cartes, et les couvertures de livres et jeux. En JdR, il a participé aux illustrations de Seeds of Wars.",
+      "publishedAt": "2026-12-30T17:00:00.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.legrog.org/biographies/ruslan-svobodin",
+      "sourceId": "grog",
+      "sourceName": "Le Grog",
+      "observedAt": "2026-12-30T19:24:47.648Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "31adc438-b260-42b6-b707-d9cf04ee7164",
+          "status": "filtered",
+          "mode": "auto"
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-30T19:24:47.648Z"
+      }
+    },
+    {
+      "title": "Another Crab's Treasure gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/another-crabs-treasure/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-another-crabs-treasure-20261230",
+      "imageUrl": "https://korben.info/img/jeux/epic-another-crabs-treasure-large-e7735b08_hu_b8af7a414b6ab813.jpg",
+      "description": "Une aventure dans la lignée du genre Souls, dans un monde sous-marin en péril. Gratuit jusqu’au jeudi 31 décembre à 17 h, heure de Paris (29,99 € d’habitude)",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/another-crabs-treasure/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-30T19:24:47.648Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-30T19:24:47.648Z"
+      }
+    },
+    {
+      "title": "Anna's Quest gratuit sur GOG",
+      "link": "https://korben.info/jeux-gratuits/annas-quest/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-gog-annas-quest",
+      "imageUrl": "https://korben.info/img/jeux/gog-annas-quest-large-c805f835_hu_c861692c9f7b1524.jpg",
+      "description": "Des dragons, des sorcières, des trolls... Rien ni personne ne peut arrêter Anna. Grâce à la télékinésie, son utilisation peu orthodoxe des instruments de torture, son talent d’impr Gratuit jusqu’au samedi 2 janvier à 15 h, heure de Paris (19,99 € d’habitude)",
+      "publishedAt": null,
+      "categories": [
+        "GOG"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/annas-quest/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-30T19:24:47.648Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-30T19:24:47.648Z"
+      }
+    },
     {
       "title": "Une IA lit sur votre visage vos chances de survie aux urgences",
       "link": "https://korben.info/une-ia-lit-sur-votre-visage-vos-chances-de-survie-aux-urgences.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
@@ -10121,9 +10214,9 @@
     }
   ],
   "summary": {
-    "checked": 0,
-    "newArticles": 0,
-    "stored": 326,
+    "checked": 13,
+    "newArticles": 3,
+    "stored": 329,
     "active": 17,
     "errors": 0
   }
