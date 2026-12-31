@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T21:36:40.165Z",
+  "updatedAt": "2026-12-31T00:59:07.393Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -470,12 +470,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-30T11:45:15.987Z",
+      "lastCheck": "2026-12-31T00:59:07.393Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T11:45:15.987Z",
+      "lastSuccess": "2026-12-31T00:59:07.393Z",
       "error": null,
-      "etag": "W/\"368514467e001fe69dc25b5f885f146be134e4a50d243217e5246ac148ac476b\"",
+      "etag": "W/\"e19d197374d5bef8c1df1d0fd0a7fc01781b678cd07da20923705e8c4c4980a7\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 9,
@@ -547,19 +547,20 @@
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
       "name": "Korben",
       "url": "https://korben.info/categories/intelligence-artificielle/feed",
-      "lastCheck": "2026-12-30T11:45:15.987Z",
+      "lastCheck": "2026-12-31T00:59:07.393Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T11:45:15.987Z",
+      "lastSuccess": "2026-12-31T00:59:07.393Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Wed, 30 Dec 2026 10:55:10 GMT",
+      "lastModified": "Thu, 31 Dec 2026 00:04:13 GMT",
       "feedTitle": "Intelligence Artificielle - Korben",
       "itemCount": 15,
-      "lastArticleAt": "2026-12-30T08:40:52.000Z",
+      "lastArticleAt": "2026-12-30T12:01:14.000Z",
       "feedKeys": [
+        "url:https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html",
         "url:https://korben.info/une-ia-lit-sur-votre-visage-vos-chances-de-survie-aux-urgences.html",
         "url:https://korben.info/stem-fission.html",
         "url:https://korben.info/tailscale-agents-ia-acces-reseau.html",
@@ -573,8 +574,7 @@
         "url:https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html",
         "url:https://korben.info/openai-debranche-en-urgence-des-agents-ia-qui-voulaient-exister-pour-toujours.html",
         "url:https://korben.info/claude-opus-5-6-genere-des-objets-3d-prets-pour-limpression.html",
-        "url:https://korben.info/openai-gpt-6-2-cyber-binaires.html",
-        "url:https://korben.info/google-code-graph-agents-tokens.html"
+        "url:https://korben.info/openai-gpt-6-2-cyber-binaires.html"
       ],
       "imageCount": 15,
       "resolvedFeedUrl": "https://korben.info/categories/intelligence-artificielle/feed"
@@ -582,14 +582,14 @@
     "07ab8fdc-c638-4287-bbca-114394f7cbc1": {
       "name": "Hermes Agent",
       "url": "https://github.com/nousresearch/hermes-agent/releases.atom",
-      "lastCheck": "2026-12-30T11:45:15.987Z",
+      "lastCheck": "2026-12-31T00:59:07.393Z",
       "status": "ok",
       "resolvedFeedUrl": "https://github.com/nousresearch/hermes-agent/releases.atom",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T11:45:15.987Z",
+      "lastSuccess": "2026-12-31T00:59:07.393Z",
       "error": null,
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "etag": "W/\"8f9608b0a6dd4061bafbeaf64d93d194\"",
       "lastModified": null,
       "feedTitle": "Release notes from hermes-agent",
@@ -613,11 +613,11 @@
     "01a27a57-e2cf-47e1-88d7-d10e273dd126": {
       "name": "Renaud Dekode",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
-      "lastCheck": "2026-12-30T11:45:15.987Z",
+      "lastCheck": "2026-12-31T00:59:07.393Z",
       "status": "ok",
       "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T11:45:15.987Z",
+      "lastSuccess": "2026-12-31T00:59:07.393Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
@@ -647,6 +647,45 @@
     }
   },
   "articles": [
+    {
+      "title": "Google s'est fait voler du code de Gemini 4 pendant Noël",
+      "link": "https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html",
+      "imageUrl": "https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel-1-4efbad74.webp",
+      "description": "Google a annoncé qu'un intrus a volé, les 24 et 25 décembre, une partie du code des modèles Gemini 4 Hydrogen et Carbon, via un environnement de test cloud et une faille liée à un identifiant d'employé. Aucun accès aux données des clients n'a été constaté à ce stade et l'enquête se poursuit.",
+      "publishedAt": "2026-12-30T12:01:14.000Z",
+      "categories": [
+        "cybersecurite/failles-vulnerabilites",
+        "intelligence-artificielle/actualites-ia",
+        "cyberattaque",
+        "gemini 4",
+        "google gemini",
+        "GP",
+        "intelligence artificielle",
+        "sécurité informatique"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-31T00:59:07.393Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-31T00:59:07.393Z"
+      }
+    },
     {
       "title": "Ruslan Svobodin",
       "link": "https://www.legrog.org/biographies/ruslan-svobodin",
@@ -10220,9 +10259,9 @@
     }
   ],
   "summary": {
-    "checked": 0,
-    "newArticles": 0,
-    "stored": 329,
+    "checked": 4,
+    "newArticles": 1,
+    "stored": 330,
     "active": 17,
     "errors": 0
   }

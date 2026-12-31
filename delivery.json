@@ -214,6 +214,51 @@
       "reason": "Message accepté par Discord.",
       "updatedAt": "2026-12-30T19:25:23.632Z",
       "imageDelivery": "attached"
+    },
+    "ba3576bcf5fcf19afdf5d16bd8c70285dbd8ad6527cc7256f6f06ba1e1ca6612": {
+      "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+      "articleKey": "url:https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html",
+      "article": {
+        "title": "Google s'est fait voler du code de Gemini 4 pendant Noël",
+        "link": "https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+        "guid": "https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html",
+        "imageUrl": "https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel-1-4efbad74.webp",
+        "description": "Google a annoncé qu'un intrus a volé, les 24 et 25 décembre, une partie du code des modèles Gemini 4 Hydrogen et Carbon, via un environnement de test cloud et une faille liée à un identifiant d'employé. Aucun accès aux données des clients n'a été constaté à ce stade et l'enquête se poursuit.",
+        "publishedAt": "2026-12-30T12:01:14.000Z",
+        "categories": [
+          "cybersecurite/failles-vulnerabilites",
+          "intelligence-artificielle/actualites-ia",
+          "cyberattaque",
+          "gemini 4",
+          "google gemini",
+          "GP",
+          "intelligence artificielle",
+          "sécurité informatique"
+        ],
+        "imageSource": "feed",
+        "key": "url:https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html",
+        "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+        "sourceName": "Korben",
+        "observedAt": "2026-12-31T00:59:07.393Z",
+        "baseline": false,
+        "routes": [
+          {
+            "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+            "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+            "status": "preview",
+            "mode": "auto",
+            "deliveryStatus": "pending",
+            "deliveryReason": ""
+          }
+        ],
+        "imageValidation": {
+          "status": "verified",
+          "reason": "Format image reconnu",
+          "checkedAt": "2026-12-31T00:59:07.393Z"
+        }
+      },
+      "status": "pending",
+      "attempts": 0
     }
   }
 }
