@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:17:42.692Z",
+  "updatedAt": "2026-12-31T22:05:47.052Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-31T15:39:10.334Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
-      "lastSuccess": "2026-12-31T15:39:10.334Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": "\"1b8481a6c78ee4f6ce55393cfe921ad9\"",
       "lastModified": null,
@@ -16,7 +16,7 @@
       "parserVersion": 3,
       "lastArticleAt": "2026-12-21T06:38:45.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "feedKeys": [
         "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
         "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-31T15:39:10.334Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
-      "lastSuccess": "2026-12-31T15:39:10.334Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -77,8 +77,6 @@
         "url:https://www.legrog.org/grog/hebdo/07-12-2026",
         "url:https://www.legrog.org/jeux/susanoo/chronique-des-faits-heroiques-fr",
         "url:https://www.legrog.org/jeux/ombre-du-seigneur-demon/heritage-du-seigneur-demon-fr",
-        "url:https://www.legrog.org/jeux/susanoo/dit-des-cieux-fr",
-        "url:https://www.legrog.org/jeux/susanoo/susanoo-fr",
         "url:https://www.legrog.org/jeux/cats/2e-edition/-2eme-ed-de-zh",
         "url:https://www.legrog.org/informations/actualites/01-12-2026-l-escorte",
         "url:https://www.legrog.org/grog/hebdo/30-11-2026",
@@ -87,7 +85,9 @@
         "url:https://www.legrog.org/jeux/legacy-of-the-crown/creatures-rencontres-et-sombres-secrets-fr",
         "url:https://www.legrog.org/jeux/legacy-of-the-crown/livre-de-regles-fr",
         "url:https://www.legrog.org/jeux/cyberpunk/red/interface-red-volume-3-fr",
-        "url:https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice"
+        "url:https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice",
+        "url:https://www.legrog.org/biographies/cyril-cyroul-rimbaud",
+        "url:https://www.legrog.org/informations/actualites/24-11-2026-nephilim-syllabaire-d-alcyone"
       ],
       "imageCount": 40,
       "resolvedFeedUrl": "https://www.legrog.org/informations/syndication/accueil"
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-31T15:39:10.334Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
-      "lastSuccess": "2026-12-31T15:39:10.334Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -130,10 +130,10 @@
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -160,10 +160,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -185,10 +185,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -216,10 +216,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -242,10 +242,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -342,10 +342,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -373,10 +373,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -404,10 +404,10 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
       "lastModified": null,
@@ -435,19 +435,20 @@
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "etag": null,
       "lastModified": null,
       "feedTitle": "Carter Foundry VTT",
       "itemCount": 15,
-      "lastArticleAt": "2026-12-13T15:26:59.000Z",
+      "lastArticleAt": "2026-12-31T11:26:20.000Z",
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "feedKeys": [
+        "url:https://www.youtube.com/watch?v=kFufxg75csY",
         "url:https://www.youtube.com/watch?v=PtZ0LSutAgw",
         "url:https://www.youtube.com/watch?v=OqqwxestQWU",
         "url:https://www.youtube.com/watch?v=Nd7oLse1iWE",
@@ -461,8 +462,7 @@
         "url:https://www.youtube.com/watch?v=rxSx0lI-JTs",
         "url:https://www.youtube.com/watch?v=YZue4NJIepY",
         "url:https://www.youtube.com/watch?v=pVKFCXCD6eE",
-        "url:https://www.youtube.com/watch?v=lK2B42kefsE",
-        "url:https://www.youtube.com/watch?v=S11Larbyp0Q"
+        "url:https://www.youtube.com/watch?v=lK2B42kefsE"
       ],
       "imageCount": 15,
       "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A"
@@ -500,28 +500,27 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-31T15:39:10.334Z",
+      "lastCheck": "2026-12-31T22:05:47.052Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T15:39:10.334Z",
+      "lastSuccess": "2026-12-31T22:05:47.052Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Thu, 31 Dec 2026 15:35:09 GMT",
+      "lastModified": "Thu, 31 Dec 2026 21:42:25 GMT",
       "feedTitle": "Jeux vidéo gratuits - Korben",
-      "itemCount": 25,
-      "lastArticleAt": "2026-12-30T16:00:00.000Z",
+      "itemCount": 24,
+      "lastArticleAt": "2026-12-31T16:00:00.000Z",
       "feedKeys": [
-        "url:https://korben.info/jeux-gratuits/another-crabs-treasure/",
+        "url:https://korben.info/jeux-gratuits/mark-of-the-deep/",
+        "url:https://korben.info/jeux-gratuits/payday-3/",
         "url:https://korben.info/jeux-gratuits/two-skateboards-driving-simulator/",
         "url:https://korben.info/jeux-gratuits/together-after-dark/",
-        "url:https://korben.info/jeux-gratuits/calico/",
         "url:https://korben.info/jeux-gratuits/courier-of-the-dead/",
         "url:https://korben.info/jeux-gratuits/bunnyhop/",
         "url:https://korben.info/jeux-gratuits/pinlody-midnight-gold/",
         "url:https://korben.info/jeux-gratuits/wondering-heart/",
-        "url:https://korben.info/jeux-gratuits/rulebound/",
         "url:https://korben.info/jeux-gratuits/hotdog-killer-full-game/",
         "url:https://korben.info/jeux-gratuits/sleep-demon/",
         "url:https://korben.info/jeux-gratuits/liminal-lane/",
@@ -539,7 +538,7 @@
         "url:https://korben.info/jeux-gratuits/gigabash/",
         "url:https://korben.info/jeux-gratuits/mysterious-house/"
       ],
-      "imageCount": 25,
+      "imageCount": 24,
       "resolvedFeedUrl": "https://korben.info/jeux-gratuits/feed"
     },
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
@@ -646,6 +645,100 @@
     }
   },
   "articles": [
+    {
+      "title": "Mark of the Deep gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/mark-of-the-deep/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-mobile-mark-of-the-deep-20261231",
+      "imageUrl": "https://korben.info/img/jeux/epic-mobile-mark-of-the-deep-large-14e3f781_hu_9e4bb73e7a81192.jpg",
+      "description": "Mark of the Deep is an epic pirate-themed adventure with a strong narrative and a thrilling mix of Metroidvania and Souls-Like elements. Embark on this journey, explore the mysteries of a cursed island and find your missing pirate crew! Gratuit jusqu’au jeudi 7 janvier à 17 h, heure de Paris (19,50 € d’habitude)",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/mark-of-the-deep/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-31T22:05:47.052Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-31T22:05:47.052Z"
+      }
+    },
+    {
+      "title": "PAYDAY 3 gratuit sur Epic Games",
+      "link": "https://korben.info/jeux-gratuits/payday-3/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
+      "guid": "korben-jeux-epic-payday-3-20261231",
+      "imageUrl": "https://korben.info/img/jeux/epic-payday-3-large-4845cd28_hu_f50d7d37eb6640e2.jpg",
+      "description": "PAYDAY 3 est le jeu de tir à la première personne ultime dans le monde du crime. Travaillez en solo ou complotez en mode coop, choisissez une méthode discrète ou tapageuse, rassemblez un arsenal dévastateur et réussissez le braquage parfait. Gratuit jusqu’au jeudi 7 janvier à 17 h, heure de Paris (28,49 € d’habitude)",
+      "publishedAt": "2026-12-31T16:00:00.000Z",
+      "categories": [
+        "Epic Games"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/jeux-gratuits/payday-3/",
+      "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
+      "sourceName": "Jeux gratuits",
+      "observedAt": "2026-12-31T22:05:47.052Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "news",
+          "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-31T22:05:47.052Z"
+      }
+    },
+    {
+      "title": "Bilan Foundry VTT 2026",
+      "link": "https://www.youtube.com/watch?v=kFufxg75csY",
+      "guid": "yt:video:kFufxg75csY",
+      "imageUrl": "https://i4.ytimg.com/vi/kFufxg75csY/hqdefault.jpg",
+      "description": "",
+      "publishedAt": "2026-12-31T11:26:20.000Z",
+      "categories": [],
+      "imageSource": "feed",
+      "key": "url:https://www.youtube.com/watch?v=kFufxg75csY",
+      "sourceId": "fvt-carter",
+      "sourceName": "Carter",
+      "observedAt": "2026-12-31T22:05:47.052Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "3841e20b-634f-4f72-8a7c-07381a54cb12",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-31T22:05:47.052Z"
+      }
+    },
     {
       "title": "FrostWire - Une IA aux commandes du client BitTorrent",
       "link": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
@@ -9913,7 +10006,8 @@
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-28T13:53:17.459Z"
-      }
+      },
+      "imageSource": "feed"
     },
     {
       "title": "Ioannis Fiore",
@@ -10331,9 +10425,9 @@
     }
   ],
   "summary": {
-    "checked": 0,
-    "newArticles": 0,
-    "stored": 332,
+    "checked": 13,
+    "newArticles": 3,
+    "stored": 335,
     "active": 17,
     "errors": 0
   }
