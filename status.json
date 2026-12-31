@@ -702,15 +702,18 @@
           "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
       ],
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-31T22:05:47.052Z"
-      }
+      },
+      "imageWidth": 1200,
+      "imageHeight": 630
     },
     {
       "title": "Bilan Foundry VTT 2026",
