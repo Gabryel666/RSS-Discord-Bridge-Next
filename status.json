@@ -676,15 +676,18 @@
           "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
       ],
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-31T00:59:07.393Z"
-      }
+      },
+      "imageWidth": 1600,
+      "imageHeight": 900
     },
     {
       "title": "Ruslan Svobodin",
