@@ -227,47 +227,11 @@
     "9dcb1a85cbd3531ddfa1183c26e72e2f814d1c2b9e11be848b72fa769cb11e46": {
       "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
       "articleKey": "url:https://korben.info/frostwire-bittorrent-agents-ia.html",
-      "article": {
-        "title": "FrostWire - Une IA aux commandes du client BitTorrent",
-        "link": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
-        "guid": "https://korben.info/frostwire-bittorrent-agents-ia.html",
-        "imageUrl": "https://korben.info/frostwire-bittorrent-agents-ia/frostwire-bittorrent-agents-ia-1-7ee101be.png",
-        "description": "FrostWire sort un client BitTorrent en ligne de commande, avec un guide pour agents IA. Des idées d'usage, un essai avec Debian et la consigne à ne pas oublier.",
-        "publishedAt": "2026-12-31T08:00:00.000Z",
-        "categories": [
-          "intelligence-artificielle/automatisation-ia",
-          "linux-open-source/terminal-shell",
-          "agents IA",
-          "BitTorrent",
-          "ligne de commande",
-          "P2P"
-        ],
-        "imageSource": "feed",
-        "key": "url:https://korben.info/frostwire-bittorrent-agents-ia.html",
-        "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
-        "sourceName": "Korben",
-        "observedAt": "2026-12-31T15:39:10.334Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
-            "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ],
-        "imageValidation": {
-          "status": "verified",
-          "reason": "Format image reconnu",
-          "checkedAt": "2026-12-31T15:39:10.334Z"
-        }
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-31T15:39:41.691Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-31T15:39:44.606Z",
+      "imageDelivery": "attached"
     }
   }
 }

@@ -673,15 +673,18 @@
           "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
       ],
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-31T15:39:10.334Z"
-      }
+      },
+      "imageWidth": 1920,
+      "imageHeight": 1080
     },
     {
       "title": "Hermes Agent canary canary.20261231T064742Z-v1.1.2",
