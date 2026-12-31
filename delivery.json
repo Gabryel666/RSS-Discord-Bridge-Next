@@ -272,42 +272,11 @@
     "b78ec6357d1e4d8876606edd00d9855034e643d9c21997b2ebf44d45822b3715": {
       "destinationId": "news",
       "articleKey": "url:https://korben.info/jeux-gratuits/mark-of-the-deep/",
-      "article": {
-        "title": "Mark of the Deep gratuit sur Epic Games",
-        "link": "https://korben.info/jeux-gratuits/mark-of-the-deep/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
-        "guid": "korben-jeux-epic-mobile-mark-of-the-deep-20261231",
-        "imageUrl": "https://korben.info/img/jeux/epic-mobile-mark-of-the-deep-large-14e3f781_hu_9e4bb73e7a81192.jpg",
-        "description": "Mark of the Deep is an epic pirate-themed adventure with a strong narrative and a thrilling mix of Metroidvania and Souls-Like elements. Embark on this journey, explore the mysteries of a cursed island and find your missing pirate crew! Gratuit jusqu’au jeudi 7 janvier à 17 h, heure de Paris (19,50 € d’habitude)",
-        "publishedAt": "2026-12-31T16:00:00.000Z",
-        "categories": [
-          "Epic Games"
-        ],
-        "imageSource": "feed",
-        "key": "url:https://korben.info/jeux-gratuits/mark-of-the-deep/",
-        "sourceId": "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23",
-        "sourceName": "Jeux gratuits",
-        "observedAt": "2026-12-31T22:05:47.052Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "news",
-            "ruleId": "00a2afe4-cd49-44ee-8fda-3c4bbe143e4b",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ],
-        "imageValidation": {
-          "status": "verified",
-          "reason": "Format image reconnu",
-          "checkedAt": "2026-12-31T22:05:47.052Z"
-        }
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-31T22:06:14.398Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-31T22:06:17.393Z",
+      "imageDelivery": "attached"
     },
     "5654ab5f390ec96690b95d2941f465611debde1663217ed2ef2176149434e74a": {
       "destinationId": "news",
