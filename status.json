@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T07:53:14.853Z",
+  "updatedAt": "2026-12-31T15:39:10.334Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-31T07:53:14.853Z",
+      "lastCheck": "2026-12-31T15:39:10.334Z",
       "status": "ok",
-      "lastSuccess": "2026-12-31T07:53:14.853Z",
+      "lastSuccess": "2026-12-31T15:39:10.334Z",
       "error": null,
-      "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
+      "etag": "\"1b8481a6c78ee4f6ce55393cfe921ad9\"",
       "lastModified": null,
       "feedTitle": "Le Fix",
       "itemCount": 10,
       "parserVersion": 3,
       "lastArticleAt": "2026-12-21T06:38:45.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "unchanged",
+      "lastResult": "updated",
       "feedKeys": [
         "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
         "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-31T07:53:14.853Z",
+      "lastCheck": "2026-12-31T15:39:10.334Z",
       "status": "ok",
-      "lastSuccess": "2026-12-31T07:53:14.853Z",
+      "lastSuccess": "2026-12-31T15:39:10.334Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -95,18 +95,18 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-31T07:53:14.853Z",
-      "status": "error",
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
-      "error": "HTTP 503",
+      "lastCheck": "2026-12-31T15:39:10.334Z",
+      "status": "ok",
+      "lastSuccess": "2026-12-31T15:39:10.334Z",
+      "error": null,
       "etag": null,
       "lastModified": null,
       "feedTitle": "Romaric Briand",
       "itemCount": 15,
       "parserVersion": 3,
       "lastArticleAt": "2026-12-17T12:35:47.000Z",
-      "consecutiveErrors": 1,
-      "lastResult": "error",
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
       "feedKeys": [
         "url:https://www.youtube.com/watch?v=flyqd9ycXtI",
         "url:https://www.youtube.com/watch?v=P5xptfoaiao",
@@ -470,12 +470,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-31T00:59:07.393Z",
+      "lastCheck": "2026-12-31T15:39:10.334Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T00:59:07.393Z",
+      "lastSuccess": "2026-12-31T15:39:10.334Z",
       "error": null,
-      "etag": "W/\"e19d197374d5bef8c1df1d0fd0a7fc01781b678cd07da20923705e8c4c4980a7\"",
+      "etag": "W/\"3779aecb4ecbc64619d6b2f3977c64269a586d12326005b966b0f12231f7d586\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 9,
@@ -500,17 +500,17 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-31T07:53:14.853Z",
+      "lastCheck": "2026-12-31T15:39:10.334Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T07:53:14.853Z",
+      "lastSuccess": "2026-12-31T15:39:10.334Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Thu, 31 Dec 2026 06:57:01 GMT",
+      "lastModified": "Thu, 31 Dec 2026 15:35:09 GMT",
       "feedTitle": "Jeux vidéo gratuits - Korben",
-      "itemCount": 27,
+      "itemCount": 25,
       "lastArticleAt": "2026-12-30T16:00:00.000Z",
       "feedKeys": [
         "url:https://korben.info/jeux-gratuits/another-crabs-treasure/",
@@ -521,8 +521,6 @@
         "url:https://korben.info/jeux-gratuits/bunnyhop/",
         "url:https://korben.info/jeux-gratuits/pinlody-midnight-gold/",
         "url:https://korben.info/jeux-gratuits/wondering-heart/",
-        "url:https://korben.info/jeux-gratuits/nightbell/",
-        "url:https://korben.info/jeux-gratuits/dire-echo/",
         "url:https://korben.info/jeux-gratuits/rulebound/",
         "url:https://korben.info/jeux-gratuits/hotdog-killer-full-game/",
         "url:https://korben.info/jeux-gratuits/sleep-demon/",
@@ -541,25 +539,26 @@
         "url:https://korben.info/jeux-gratuits/gigabash/",
         "url:https://korben.info/jeux-gratuits/mysterious-house/"
       ],
-      "imageCount": 27,
+      "imageCount": 25,
       "resolvedFeedUrl": "https://korben.info/jeux-gratuits/feed"
     },
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
       "name": "Korben",
       "url": "https://korben.info/categories/intelligence-artificielle/feed",
-      "lastCheck": "2026-12-31T00:59:07.393Z",
+      "lastCheck": "2026-12-31T15:39:10.334Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T00:59:07.393Z",
+      "lastSuccess": "2026-12-31T15:39:10.334Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Thu, 31 Dec 2026 00:04:13 GMT",
+      "lastModified": "Thu, 31 Dec 2026 15:35:09 GMT",
       "feedTitle": "Intelligence Artificielle - Korben",
-      "itemCount": 15,
-      "lastArticleAt": "2026-12-30T12:01:14.000Z",
+      "itemCount": 16,
+      "lastArticleAt": "2026-12-31T08:00:00.000Z",
       "feedKeys": [
+        "url:https://korben.info/frostwire-bittorrent-agents-ia.html",
         "url:https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html",
         "url:https://korben.info/une-ia-lit-sur-votre-visage-vos-chances-de-survie-aux-urgences.html",
         "url:https://korben.info/stem-fission.html",
@@ -576,27 +575,28 @@
         "url:https://korben.info/claude-opus-5-6-genere-des-objets-3d-prets-pour-limpression.html",
         "url:https://korben.info/openai-gpt-6-2-cyber-binaires.html"
       ],
-      "imageCount": 15,
+      "imageCount": 16,
       "resolvedFeedUrl": "https://korben.info/categories/intelligence-artificielle/feed"
     },
     "07ab8fdc-c638-4287-bbca-114394f7cbc1": {
       "name": "Hermes Agent",
       "url": "https://github.com/nousresearch/hermes-agent/releases.atom",
-      "lastCheck": "2026-12-31T00:59:07.393Z",
+      "lastCheck": "2026-12-31T15:39:10.334Z",
       "status": "ok",
       "resolvedFeedUrl": "https://github.com/nousresearch/hermes-agent/releases.atom",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T00:59:07.393Z",
+      "lastSuccess": "2026-12-31T15:39:10.334Z",
       "error": null,
       "consecutiveErrors": 0,
-      "lastResult": "unchanged",
-      "etag": "W/\"8f9608b0a6dd4061bafbeaf64d93d194\"",
+      "lastResult": "updated",
+      "etag": "W/\"b48d0089ffda1c3a047301100c00cfa8\"",
       "lastModified": null,
       "feedTitle": "Release notes from hermes-agent",
       "itemCount": 10,
-      "lastArticleAt": "2026-12-30T07:24:50.000Z",
-      "lastImageLookup": "2026-12-30T11:45:15.987Z",
+      "lastArticleAt": "2026-12-31T07:30:29.000Z",
+      "lastImageLookup": "2026-12-31T15:39:10.334Z",
       "feedKeys": [
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
@@ -605,19 +605,18 @@
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
-        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1",
-        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1"
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1"
       ],
       "imageCount": 10
     },
     "01a27a57-e2cf-47e1-88d7-d10e273dd126": {
       "name": "Renaud Dekode",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
-      "lastCheck": "2026-12-31T00:59:07.393Z",
+      "lastCheck": "2026-12-31T15:39:10.334Z",
       "status": "ok",
       "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T00:59:07.393Z",
+      "lastSuccess": "2026-12-31T15:39:10.334Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
@@ -647,6 +646,73 @@
     }
   },
   "articles": [
+    {
+      "title": "FrostWire - Une IA aux commandes du client BitTorrent",
+      "link": "https://korben.info/frostwire-bittorrent-agents-ia.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
+      "guid": "https://korben.info/frostwire-bittorrent-agents-ia.html",
+      "imageUrl": "https://korben.info/frostwire-bittorrent-agents-ia/frostwire-bittorrent-agents-ia-1-7ee101be.png",
+      "description": "FrostWire sort un client BitTorrent en ligne de commande, avec un guide pour agents IA. Des idées d'usage, un essai avec Debian et la consigne à ne pas oublier.",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "categories": [
+        "intelligence-artificielle/automatisation-ia",
+        "linux-open-source/terminal-shell",
+        "agents IA",
+        "BitTorrent",
+        "ligne de commande",
+        "P2P"
+      ],
+      "imageSource": "feed",
+      "key": "url:https://korben.info/frostwire-bittorrent-agents-ia.html",
+      "sourceId": "bb184bba-1aef-44eb-b955-3d3a92624a58",
+      "sourceName": "Korben",
+      "observedAt": "2026-12-31T15:39:10.334Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "5b7842d7-c91a-408c-93cf-6c3841df0509",
+          "ruleId": "09ba24e9-0f04-438f-97e9-76573a3d0900",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-31T15:39:10.334Z"
+      }
+    },
+    {
+      "title": "Hermes Agent canary canary.20261231T064742Z-v1.1.2",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
+      "guid": "tag:github.com,2008:Repository/1024554267/canary.20261231T064742Z-v1.1.2",
+      "imageUrl": "https://opengraph.githubassets.com/7f915743ea1cbc3e158745bec6a431fa8f74fb2dc2514b4343b6c6c3a1cf7bac/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
+      "description": "Hermes Agent v1.1.2+canary.20261231T064742Z (canary.20261231T064742Z-v1.1.2) Release Date: December 31, 2026 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Review): a short chat can save a plain fact to memory (1200ac1e) Review): learn from evidence, and look when something was learned (5e8fb38f) Desktop): search inside Library text files on request (#179953) (#179953) Desktop): offer Ask Hermes on errors that have no fix button (ef210218) Desktop): keep the file editor open after Ctrl/Cmd+S (31044ce1) Agent): add strictly-typed TurnTraceFact boundary con",
+      "publishedAt": "2026-12-31T07:30:29.000Z",
+      "categories": [],
+      "imageLookupAt": "2026-12-31T15:39:10.334Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2026-12-31T15:39:10.334Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
+          "status": "filtered",
+          "mode": "auto"
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2026-12-31T15:39:10.334Z"
+      }
+    },
     {
       "title": "Google s'est fait voler du code de Gemini 4 pendant Noël",
       "link": "https://korben.info/google-sest-fait-voler-du-code-de-gemini-4-pendant-noel.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-rubrique",
@@ -10262,10 +10328,10 @@
     }
   ],
   "summary": {
-    "checked": 4,
-    "newArticles": 0,
-    "stored": 330,
+    "checked": 8,
+    "newArticles": 2,
+    "stored": 332,
     "active": 17,
-    "errors": 1
+    "errors": 0
   }
 }
