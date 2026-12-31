@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T00:59:07.393Z",
+  "updatedAt": "2026-12-31T07:53:14.853Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T07:53:14.853Z",
       "status": "ok",
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T07:53:14.853Z",
       "error": null,
       "etag": "\"5ff16c2d75029beda7f04aa72ed245e7\"",
       "lastModified": null,
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T07:53:14.853Z",
       "status": "ok",
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T07:53:14.853Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -95,18 +95,18 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
-      "status": "ok",
+      "lastCheck": "2026-12-31T07:53:14.853Z",
+      "status": "error",
       "lastSuccess": "2026-12-30T19:24:47.648Z",
-      "error": null,
+      "error": "HTTP 503",
       "etag": null,
       "lastModified": null,
       "feedTitle": "Romaric Briand",
       "itemCount": 15,
       "parserVersion": 3,
       "lastArticleAt": "2026-12-17T12:35:47.000Z",
-      "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "consecutiveErrors": 1,
+      "lastResult": "error",
       "feedKeys": [
         "url:https://www.youtube.com/watch?v=flyqd9ycXtI",
         "url:https://www.youtube.com/watch?v=P5xptfoaiao",
@@ -500,15 +500,15 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-30T19:24:47.648Z",
+      "lastCheck": "2026-12-31T07:53:14.853Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-30T19:24:47.648Z",
+      "lastSuccess": "2026-12-31T07:53:14.853Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Wed, 30 Dec 2026 18:23:26 GMT",
+      "lastModified": "Thu, 31 Dec 2026 06:57:01 GMT",
       "feedTitle": "Jeux vidéo gratuits - Korben",
       "itemCount": 27,
       "lastArticleAt": "2026-12-30T16:00:00.000Z",
@@ -10263,9 +10263,9 @@
   ],
   "summary": {
     "checked": 4,
-    "newArticles": 1,
+    "newArticles": 0,
     "stored": 330,
     "active": 17,
-    "errors": 0
+    "errors": 1
   }
 }
