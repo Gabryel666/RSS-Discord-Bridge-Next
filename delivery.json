@@ -264,8 +264,10 @@
           "checkedAt": "2026-12-31T15:39:10.334Z"
         }
       },
-      "status": "pending",
-      "attempts": 0
+      "status": "sending",
+      "attempts": 1,
+      "reason": "Envoi réservé.",
+      "updatedAt": "2026-12-31T15:39:41.691Z"
     }
   }
 }
