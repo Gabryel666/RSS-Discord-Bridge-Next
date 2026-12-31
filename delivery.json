@@ -236,40 +236,11 @@
     "8c63a6d5a086a6fa8f2d22401159b51753fbc83063d9461bf5bd8d7df77b19b1": {
       "destinationId": "fvt",
       "articleKey": "url:https://www.youtube.com/watch?v=kFufxg75csY",
-      "article": {
-        "title": "Bilan Foundry VTT 2026",
-        "link": "https://www.youtube.com/watch?v=kFufxg75csY",
-        "guid": "yt:video:kFufxg75csY",
-        "imageUrl": "https://i4.ytimg.com/vi/kFufxg75csY/hqdefault.jpg",
-        "description": "",
-        "publishedAt": "2026-12-31T11:26:20.000Z",
-        "categories": [],
-        "imageSource": "feed",
-        "key": "url:https://www.youtube.com/watch?v=kFufxg75csY",
-        "sourceId": "fvt-carter",
-        "sourceName": "Carter",
-        "observedAt": "2026-12-31T22:05:47.052Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "fvt",
-            "ruleId": "3841e20b-634f-4f72-8a7c-07381a54cb12",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ],
-        "imageValidation": {
-          "status": "verified",
-          "reason": "Format image reconnu",
-          "checkedAt": "2026-12-31T22:05:47.052Z"
-        }
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2026-12-31T22:06:44.207Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2026-12-31T22:06:46.917Z",
+      "imageDelivery": "attached"
     },
     "b78ec6357d1e4d8876606edd00d9855034e643d9c21997b2ebf44d45822b3715": {
       "destinationId": "news",

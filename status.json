@@ -735,15 +735,18 @@
           "ruleId": "3841e20b-634f-4f72-8a7c-07381a54cb12",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
       ],
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-31T22:05:47.052Z"
-      }
+      },
+      "imageWidth": 480,
+      "imageHeight": 360
     },
     {
       "title": "FrostWire - Une IA aux commandes du client BitTorrent",
