@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:44:02.206Z",
+  "updatedAt": "2027-01-01T12:34:59.676Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T12:34:59.676Z",
       "status": "ok",
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T12:34:59.676Z",
       "error": null,
-      "etag": "\"1b8481a6c78ee4f6ce55393cfe921ad9\"",
+      "etag": "\"a6ceb49311ffc08db659a71cfb16026e\"",
       "lastModified": null,
       "feedTitle": "Le Fix",
       "itemCount": 10,
       "parserVersion": 3,
       "lastArticleAt": "2026-12-21T06:38:45.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "unchanged",
+      "lastResult": "updated",
       "feedKeys": [
         "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
         "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T12:34:59.676Z",
       "status": "ok",
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T12:34:59.676Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -87,7 +87,7 @@
         "url:https://www.legrog.org/jeux/cyberpunk/red/interface-red-volume-3-fr",
         "url:https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice",
         "url:https://www.legrog.org/biographies/cyril-cyroul-rimbaud",
-        "url:https://www.legrog.org/informations/actualites/24-11-2026-nephilim-syllabaire-d-alcyone"
+        "url:https://www.legrog.org/informations/actualites/24-11-2026-conventions-semaine-48"
       ],
       "imageCount": 40,
       "resolvedFeedUrl": "https://www.legrog.org/informations/syndication/accueil"
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T12:34:59.676Z",
       "status": "ok",
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T12:34:59.676Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -500,17 +500,17 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T12:34:59.676Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T12:34:59.676Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Thu, 31 Dec 2026 21:42:25 GMT",
+      "lastModified": "Fri, 01 Jan 2027 12:22:26 GMT",
       "feedTitle": "Jeux vidéo gratuits - Korben",
-      "itemCount": 24,
+      "itemCount": 23,
       "lastArticleAt": "2026-12-31T16:00:00.000Z",
       "feedKeys": [
         "url:https://korben.info/jeux-gratuits/mark-of-the-deep/",
@@ -518,7 +518,6 @@
         "url:https://korben.info/jeux-gratuits/two-skateboards-driving-simulator/",
         "url:https://korben.info/jeux-gratuits/together-after-dark/",
         "url:https://korben.info/jeux-gratuits/courier-of-the-dead/",
-        "url:https://korben.info/jeux-gratuits/bunnyhop/",
         "url:https://korben.info/jeux-gratuits/pinlody-midnight-gold/",
         "url:https://korben.info/jeux-gratuits/wondering-heart/",
         "url:https://korben.info/jeux-gratuits/hotdog-killer-full-game/",
@@ -538,7 +537,7 @@
         "url:https://korben.info/jeux-gratuits/gigabash/",
         "url:https://korben.info/jeux-gratuits/mysterious-house/"
       ],
-      "imageCount": 24,
+      "imageCount": 23,
       "resolvedFeedUrl": "https://korben.info/jeux-gratuits/feed"
     },
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
@@ -10070,7 +10069,8 @@
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2026-12-28T13:56:33.590Z"
-      }
+      },
+      "imageSource": "feed"
     },
     {
       "title": "Hebdo du 23 novembre 2026",
