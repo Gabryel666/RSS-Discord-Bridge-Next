@@ -263,42 +263,11 @@
     "8d7b57639b88f5c7fd072ca5da411a35f54cf7dc097aa8f9fb223ad7e34731f8": {
       "destinationId": "fvt",
       "articleKey": "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.7.0",
-      "article": {
-        "title": "Shadowrun Anarchy 2 v14.7.0",
-        "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.7.0",
-        "guid": "tag:github.com,2008:Repository/1048699330/v14.7.0",
-        "imageUrl": "https://opengraph.githubassets.com/42f216abf57d1407b6e9eb71757d08b0537a2602129eb482193dcf40cf658ea6/VincentVk9373/sra2/releases/tag/v14.7.0",
-        "description": "Shadowrun Anarchy 2 - v14.7.0 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed feat: session feedback (Stim patch, AR vision, linked creatures, vehicle rolls, device actors) by @dbyzero in #159 Full Changelog: v14.6.0...v14.7.0",
-        "publishedAt": "2027-01-01T16:31:06.000Z",
-        "categories": [],
-        "imageLookupAt": "2027-01-01T22:25:15.644Z",
-        "imageLookupStatus": "found",
-        "imageSource": "article",
-        "key": "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.7.0",
-        "sourceId": "fvt-systeme-shadowrun-anarchy-ii",
-        "sourceName": "Système Shadowrun Anarchy II",
-        "observedAt": "2027-01-01T22:25:15.644Z",
-        "baseline": false,
-        "routes": [
-          {
-            "destinationId": "fvt",
-            "ruleId": "3841e20b-634f-4f72-8a7c-07381a54cb12",
-            "status": "preview",
-            "mode": "auto",
-            "deliveryStatus": "pending",
-            "deliveryReason": ""
-          }
-        ],
-        "imageValidation": {
-          "status": "verified",
-          "reason": "Format image reconnu",
-          "checkedAt": "2027-01-01T22:25:15.644Z"
-        }
-      },
-      "status": "sending",
+      "status": "sent",
       "attempts": 1,
-      "reason": "Envoi réservé.",
-      "updatedAt": "2027-01-01T22:25:45.908Z"
+      "reason": "Message accepté par Discord.",
+      "updatedAt": "2027-01-01T22:25:48.478Z",
+      "imageDelivery": "attached"
     }
   }
 }
