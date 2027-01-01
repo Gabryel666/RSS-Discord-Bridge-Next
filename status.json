@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:34:59.676Z",
+  "updatedAt": "2027-01-01T15:58:53.550Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -470,12 +470,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2027-01-01T03:44:02.206Z",
+      "lastCheck": "2027-01-01T15:58:53.550Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2027-01-01T03:44:02.206Z",
+      "lastSuccess": "2027-01-01T15:58:53.550Z",
       "error": null,
-      "etag": "W/\"95cb886f66ae5fc9a0b58bbd0b656cdb532b26555c4b833ab7bc5fac7c3326cb\"",
+      "etag": "W/\"bdcf2f7ebfdd238c98505c161677ebf9ace3dac804cb002b592324079b96f2e2\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 9,
@@ -543,17 +543,17 @@
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
       "name": "Korben",
       "url": "https://korben.info/categories/intelligence-artificielle/feed",
-      "lastCheck": "2027-01-01T03:44:02.206Z",
+      "lastCheck": "2027-01-01T15:58:53.550Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2027-01-01T03:44:02.206Z",
+      "lastSuccess": "2027-01-01T15:58:53.550Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Fri, 01 Jan 2027 03:03:07 GMT",
+      "lastModified": "Fri, 01 Jan 2027 15:34:45 GMT",
       "feedTitle": "Intelligence Artificielle - Korben",
-      "itemCount": 16,
+      "itemCount": 13,
       "lastArticleAt": "2026-12-31T08:00:00.000Z",
       "feedKeys": [
         "url:https://korben.info/frostwire-bittorrent-agents-ia.html",
@@ -568,32 +568,30 @@
         "url:https://korben.info/ia-idees-fausses-cinq-minutes.html",
         "url:https://korben.info/claude-peut-desormais-retenir-vos-mots-de-passe-et-se-connecter-pour-vous.html",
         "url:https://korben.info/payeriez-vous-999-dollars-par-mois-pour-un-ami-ia-friend-dit-oui.html",
-        "url:https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html",
-        "url:https://korben.info/openai-debranche-en-urgence-des-agents-ia-qui-voulaient-exister-pour-toujours.html",
-        "url:https://korben.info/claude-opus-5-6-genere-des-objets-3d-prets-pour-limpression.html",
-        "url:https://korben.info/openai-gpt-6-2-cyber-binaires.html"
+        "url:https://korben.info/ustm-1-chatbot-tsundere-calculatrice-casio.html"
       ],
-      "imageCount": 16,
+      "imageCount": 13,
       "resolvedFeedUrl": "https://korben.info/categories/intelligence-artificielle/feed"
     },
     "07ab8fdc-c638-4287-bbca-114394f7cbc1": {
       "name": "Hermes Agent",
       "url": "https://github.com/nousresearch/hermes-agent/releases.atom",
-      "lastCheck": "2027-01-01T03:44:02.206Z",
+      "lastCheck": "2027-01-01T15:58:53.550Z",
       "status": "ok",
       "resolvedFeedUrl": "https://github.com/nousresearch/hermes-agent/releases.atom",
       "parserVersion": 3,
-      "lastSuccess": "2027-01-01T03:44:02.206Z",
+      "lastSuccess": "2027-01-01T15:58:53.550Z",
       "error": null,
       "consecutiveErrors": 0,
-      "lastResult": "unchanged",
-      "etag": "W/\"b48d0089ffda1c3a047301100c00cfa8\"",
+      "lastResult": "updated",
+      "etag": "W/\"c4dcfc192de7f5cf9f90f91da4a972fc\"",
       "lastModified": null,
       "feedTitle": "Release notes from hermes-agent",
       "itemCount": 10,
-      "lastArticleAt": "2026-12-31T07:30:29.000Z",
-      "lastImageLookup": "2026-12-31T15:39:10.334Z",
+      "lastArticleAt": "2027-01-01T07:22:21.000Z",
+      "lastImageLookup": "2027-01-01T15:58:53.550Z",
       "feedKeys": [
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2",
@@ -602,22 +600,21 @@
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2",
         "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1",
-        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1",
-        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T064437Z-v1.1.1"
+        "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1"
       ],
       "imageCount": 10
     },
     "01a27a57-e2cf-47e1-88d7-d10e273dd126": {
       "name": "Renaud Dekode",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
-      "lastCheck": "2027-01-01T03:44:02.206Z",
-      "status": "error",
+      "lastCheck": "2027-01-01T15:58:53.550Z",
+      "status": "ok",
       "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T15:39:10.334Z",
-      "error": "HTTP 503",
-      "consecutiveErrors": 1,
-      "lastResult": "error",
+      "lastSuccess": "2027-01-01T15:58:53.550Z",
+      "error": null,
+      "consecutiveErrors": 0,
+      "lastResult": "updated",
       "etag": null,
       "lastModified": null,
       "feedTitle": "Les actus web, digital, IA, tech de Renaud Dékode.",
@@ -644,6 +641,36 @@
     }
   },
   "articles": [
+    {
+      "title": "Hermes Agent canary canary.20270101T064715Z-v1.1.2",
+      "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
+      "guid": "tag:github.com,2008:Repository/1024554267/canary.20270101T064715Z-v1.1.2",
+      "imageUrl": "https://opengraph.githubassets.com/2022e9741c51a43093adf219d764d061de255bede5d5208eedf728e5e293e024/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
+      "description": "Hermes Agent v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2) Release Date: January 01, 2027 Downloads Hermes Desktop OS Architecture Download macOS Apple Silicon (M-series) DMG Windows x86 (64-bit) MSIXBUNDLE (manual install and updates) Windows ARM (arm64 / aarch64) MSIXBUNDLE (manual install and updates) Native install/chat smoke Download availability is independent of smoke status. Each result covers all native legs in that format group. Diagnostic Linux AppImage install/chat smokes run independently of the required table below; unsigned Store envelopes are not install-smoked. No-upload dry tags have no download handoff and are not smoke-qualified. Packages Smoke status macOS DMG + ZIP (arm64) Passed Windows MSIX (arm64) Passed Windows MSIX (x64) Passed ✨ Features Desktop): add native /mail page for zero-portal mailbox setup, approvals, held mail, and calendar (6cd41392) — @kshitijk4poor Tui): add interactive /mail overlay for claiming, approvals, held mail, compose, and calendar (e049360d) — @kshitijk4poor Cli): add interactive hermes mail / /mail UI for zero-portal setup and approvals (1a2d3678) — @kshitijk4poor Hermes-mail): add native Portal control client, g",
+      "publishedAt": "2027-01-01T07:22:21.000Z",
+      "categories": [],
+      "imageLookupAt": "2027-01-01T15:58:53.550Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
+      "sourceId": "07ab8fdc-c638-4287-bbca-114394f7cbc1",
+      "sourceName": "Hermes Agent",
+      "observedAt": "2027-01-01T15:58:53.550Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "a98498d2-17d3-4fc9-8bf7-4bdb848a1ba6",
+          "ruleId": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
+          "status": "filtered",
+          "mode": "auto"
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2027-01-01T15:58:53.550Z"
+      }
+    },
     {
       "title": "Mark of the Deep gratuit sur Epic Games",
       "link": "https://korben.info/jeux-gratuits/mark-of-the-deep/?utm_source=rss&utm_medium=feed&utm_campaign=jeux-gratuits",
@@ -10435,9 +10462,9 @@
   ],
   "summary": {
     "checked": 4,
-    "newArticles": 0,
-    "stored": 335,
+    "newArticles": 1,
+    "stored": 336,
     "active": 17,
-    "errors": 1
+    "errors": 0
   }
 }
