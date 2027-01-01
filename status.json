@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T22:37:00.830Z",
+  "updatedAt": "2027-01-01T03:44:02.206Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -470,12 +470,12 @@
     "rss-discord-bridge-next-releases": {
       "name": "RSS Discord Bridge Next : nouvelles versions",
       "url": "https://github.com/Gabryel666/RSS-Discord-Bridge-Next/releases.atom",
-      "lastCheck": "2026-12-31T15:39:10.334Z",
+      "lastCheck": "2027-01-01T03:44:02.206Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T15:39:10.334Z",
+      "lastSuccess": "2027-01-01T03:44:02.206Z",
       "error": null,
-      "etag": "W/\"3779aecb4ecbc64619d6b2f3977c64269a586d12326005b966b0f12231f7d586\"",
+      "etag": "W/\"95cb886f66ae5fc9a0b58bbd0b656cdb532b26555c4b833ab7bc5fac7c3326cb\"",
       "lastModified": null,
       "feedTitle": "RSS-Discord-Bridge-Next · Versions",
       "itemCount": 9,
@@ -544,15 +544,15 @@
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
       "name": "Korben",
       "url": "https://korben.info/categories/intelligence-artificielle/feed",
-      "lastCheck": "2026-12-31T15:39:10.334Z",
+      "lastCheck": "2027-01-01T03:44:02.206Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T15:39:10.334Z",
+      "lastSuccess": "2027-01-01T03:44:02.206Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Thu, 31 Dec 2026 15:35:09 GMT",
+      "lastModified": "Fri, 01 Jan 2027 03:03:07 GMT",
       "feedTitle": "Intelligence Artificielle - Korben",
       "itemCount": 16,
       "lastArticleAt": "2026-12-31T08:00:00.000Z",
@@ -580,14 +580,14 @@
     "07ab8fdc-c638-4287-bbca-114394f7cbc1": {
       "name": "Hermes Agent",
       "url": "https://github.com/nousresearch/hermes-agent/releases.atom",
-      "lastCheck": "2026-12-31T15:39:10.334Z",
+      "lastCheck": "2027-01-01T03:44:02.206Z",
       "status": "ok",
       "resolvedFeedUrl": "https://github.com/nousresearch/hermes-agent/releases.atom",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T15:39:10.334Z",
+      "lastSuccess": "2027-01-01T03:44:02.206Z",
       "error": null,
       "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "lastResult": "unchanged",
       "etag": "W/\"b48d0089ffda1c3a047301100c00cfa8\"",
       "lastModified": null,
       "feedTitle": "Release notes from hermes-agent",
@@ -611,14 +611,14 @@
     "01a27a57-e2cf-47e1-88d7-d10e273dd126": {
       "name": "Renaud Dekode",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
-      "lastCheck": "2026-12-31T15:39:10.334Z",
-      "status": "ok",
+      "lastCheck": "2027-01-01T03:44:02.206Z",
+      "status": "error",
       "resolvedFeedUrl": "https://www.youtube.com/feeds/videos.xml?playlist_id=PLlPLi1cNWVtWs0spMG6YbDQQ4IDx-4OgI",
       "parserVersion": 3,
       "lastSuccess": "2026-12-31T15:39:10.334Z",
-      "error": null,
-      "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "error": "HTTP 503",
+      "consecutiveErrors": 1,
+      "lastResult": "error",
       "etag": null,
       "lastModified": null,
       "feedTitle": "Les actus web, digital, IA, tech de Renaud Dékode.",
@@ -10434,10 +10434,10 @@
     }
   ],
   "summary": {
-    "checked": 0,
+    "checked": 4,
     "newArticles": 0,
     "stored": 335,
     "active": 17,
-    "errors": 0
+    "errors": 1
   }
 }
