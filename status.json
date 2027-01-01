@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T15:58:53.550Z",
+  "updatedAt": "2027-01-01T20:47:58.784Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2027-01-01T12:34:59.676Z",
-      "status": "ok",
+      "lastCheck": "2027-01-01T20:47:58.784Z",
+      "status": "error",
       "lastSuccess": "2027-01-01T12:34:59.676Z",
-      "error": null,
+      "error": "HTTP 415",
       "etag": "\"a6ceb49311ffc08db659a71cfb16026e\"",
       "lastModified": null,
       "feedTitle": "Le Fix",
       "itemCount": 10,
       "parserVersion": 3,
       "lastArticleAt": "2026-12-21T06:38:45.000Z",
-      "consecutiveErrors": 0,
-      "lastResult": "updated",
+      "consecutiveErrors": 1,
+      "lastResult": "error",
       "feedKeys": [
         "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
         "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2027-01-01T12:34:59.676Z",
+      "lastCheck": "2027-01-01T20:47:58.784Z",
       "status": "ok",
-      "lastSuccess": "2027-01-01T12:34:59.676Z",
+      "lastSuccess": "2027-01-01T20:47:58.784Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -87,7 +87,7 @@
         "url:https://www.legrog.org/jeux/cyberpunk/red/interface-red-volume-3-fr",
         "url:https://www.legrog.org/informations/actualites/26-11-2026-pumpkin-spice",
         "url:https://www.legrog.org/biographies/cyril-cyroul-rimbaud",
-        "url:https://www.legrog.org/informations/actualites/24-11-2026-conventions-semaine-48"
+        "url:https://www.legrog.org/informations/actualites/24-11-2026-nephilim-syllabaire-d-alcyone"
       ],
       "imageCount": 40,
       "resolvedFeedUrl": "https://www.legrog.org/informations/syndication/accueil"
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2027-01-01T12:34:59.676Z",
+      "lastCheck": "2027-01-01T20:47:58.784Z",
       "status": "ok",
-      "lastSuccess": "2027-01-01T12:34:59.676Z",
+      "lastSuccess": "2027-01-01T20:47:58.784Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -500,17 +500,17 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2027-01-01T12:34:59.676Z",
+      "lastCheck": "2027-01-01T20:47:58.784Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2027-01-01T12:34:59.676Z",
+      "lastSuccess": "2027-01-01T20:47:58.784Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Fri, 01 Jan 2027 12:22:26 GMT",
+      "lastModified": "Fri, 01 Jan 2027 20:09:46 GMT",
       "feedTitle": "Jeux vidéo gratuits - Korben",
-      "itemCount": 23,
+      "itemCount": 22,
       "lastArticleAt": "2026-12-31T16:00:00.000Z",
       "feedKeys": [
         "url:https://korben.info/jeux-gratuits/mark-of-the-deep/",
@@ -520,7 +520,6 @@
         "url:https://korben.info/jeux-gratuits/courier-of-the-dead/",
         "url:https://korben.info/jeux-gratuits/pinlody-midnight-gold/",
         "url:https://korben.info/jeux-gratuits/wondering-heart/",
-        "url:https://korben.info/jeux-gratuits/hotdog-killer-full-game/",
         "url:https://korben.info/jeux-gratuits/sleep-demon/",
         "url:https://korben.info/jeux-gratuits/liminal-lane/",
         "url:https://korben.info/jeux-gratuits/liminal-space-holiday/",
@@ -537,7 +536,7 @@
         "url:https://korben.info/jeux-gratuits/gigabash/",
         "url:https://korben.info/jeux-gratuits/mysterious-house/"
       ],
-      "imageCount": 23,
+      "imageCount": 22,
       "resolvedFeedUrl": "https://korben.info/jeux-gratuits/feed"
     },
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
@@ -10462,9 +10461,9 @@
   ],
   "summary": {
     "checked": 4,
-    "newArticles": 1,
+    "newArticles": 0,
     "stored": 336,
     "active": 17,
-    "errors": 0
+    "errors": 1
   }
 }
