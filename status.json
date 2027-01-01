@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T20:47:58.784Z",
+  "updatedAt": "2027-01-01T22:25:15.644Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -130,10 +130,10 @@
     "fvt-systeme-agone": {
       "name": "Système Agone",
       "url": "https://github.com/Dellatosa/Agone/releases.atom",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T22:25:15.644Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T22:25:15.644Z",
       "error": null,
       "etag": "W/\"b61f8fafc40ed3218e2672705c435930\"",
       "lastModified": null,
@@ -160,10 +160,10 @@
     "fvt-systeme-wallow-wide": {
       "name": "Système Wallow Wide",
       "url": "https://github.com/Dellatosa/wallow-wide/releases.atom",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T22:25:15.644Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T22:25:15.644Z",
       "error": null,
       "etag": "W/\"75c44f7c23bf367747e80c6cd82736f6\"",
       "lastModified": null,
@@ -185,10 +185,10 @@
     "fvt-module-expanse-ui": {
       "name": "Module expanse-ui",
       "url": "https://github.com/Dellatosa/expanse-ui/releases.atom",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T22:25:15.644Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T22:25:15.644Z",
       "error": null,
       "etag": "W/\"70c60c7dadf70e7ceeef1808c4a8f2d3\"",
       "lastModified": null,
@@ -216,10 +216,10 @@
     "fvt-systeme-dune-2d20-dellatosa": {
       "name": "Système Dune 2D20 Dellatosa",
       "url": "https://github.com/Dellatosa/dune2d20/releases.atom",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T22:25:15.644Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T22:25:15.644Z",
       "error": null,
       "etag": "W/\"aa16b10de292d6c9431d988a21b82734\"",
       "lastModified": null,
@@ -242,10 +242,10 @@
     "fvt-systeme-legends-of-the-five-rings": {
       "name": "Système Legends of the Five Rings",
       "url": "https://gitlab.com/team-l5r4/l5r4/-/releases.atom",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T22:25:15.644Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T22:25:15.644Z",
       "error": null,
       "etag": "W/\"6a080e1af19991f3e8a14798f8a950cb\"",
       "lastModified": null,
@@ -342,10 +342,10 @@
     "fvt-systeme-penombre": {
       "name": "Système Pénombre",
       "url": "https://github.com/AEther-Labs-Editions/foundry-penombre/releases.atom",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T22:25:15.644Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T22:25:15.644Z",
       "error": null,
       "etag": "W/\"efc1a3dbcbff4f7e16566ed64c03e952\"",
       "lastModified": null,
@@ -373,10 +373,10 @@
     "fvt-module-sra2-enhancements": {
       "name": "Module SRA2 Enhancements",
       "url": "https://github.com/Gabryel666/SRA2-Enhancements/releases.atom",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T22:25:15.644Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T22:25:15.644Z",
       "error": null,
       "etag": "W/\"970bfe9c93218be64d1287b19bb3ebd0\"",
       "lastModified": null,
@@ -404,19 +404,20 @@
     "fvt-systeme-shadowrun-anarchy-ii": {
       "name": "Système Shadowrun Anarchy II",
       "url": "https://github.com/VincentVk9373/sra2/releases.atom",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T22:25:15.644Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T22:25:15.644Z",
       "error": null,
-      "etag": "W/\"05f84f10118bc30e959eeb361270a4f8\"",
+      "etag": "W/\"552acc46d83e8655f765a62db01b5c0d\"",
       "lastModified": null,
       "feedTitle": "Release notes from sra2",
       "itemCount": 10,
-      "lastArticleAt": "2026-12-18T09:04:26.000Z",
+      "lastArticleAt": "2027-01-01T16:31:06.000Z",
       "consecutiveErrors": 0,
-      "lastResult": "unchanged",
+      "lastResult": "updated",
       "feedKeys": [
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.7.0",
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.6.0",
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.5.0",
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.4.2",
@@ -425,20 +426,19 @@
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.3",
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.2",
         "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.1",
-        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.0",
-        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.2.0"
+        "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.3.0"
       ],
       "imageCount": 10,
-      "lastImageLookup": "2026-12-28T11:20:13.642Z",
+      "lastImageLookup": "2027-01-01T22:25:15.644Z",
       "resolvedFeedUrl": "https://github.com/VincentVk9373/sra2/releases.atom"
     },
     "fvt-carter": {
       "name": "Carter",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCI2-0NWbGsKeKyferFiLP1A",
-      "lastCheck": "2026-12-31T22:05:47.052Z",
+      "lastCheck": "2027-01-01T22:25:15.644Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2026-12-31T22:05:47.052Z",
+      "lastSuccess": "2027-01-01T22:25:15.644Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -640,6 +640,38 @@
     }
   },
   "articles": [
+    {
+      "title": "Shadowrun Anarchy 2 v14.7.0",
+      "link": "https://github.com/VincentVk9373/sra2/releases/tag/v14.7.0",
+      "guid": "tag:github.com,2008:Repository/1048699330/v14.7.0",
+      "imageUrl": "https://opengraph.githubassets.com/42f216abf57d1407b6e9eb71757d08b0537a2602129eb482193dcf40cf658ea6/VincentVk9373/sra2/releases/tag/v14.7.0",
+      "description": "Shadowrun Anarchy 2 - v14.7.0 Installation Manifest URL (for auto-updates): https://raw.githubusercontent.com/VincentVk9373/sra2/master/public/system.json Direct Download: Data/systems/ folder. Compatible with Foundry VTT v14 What's Changed feat: session feedback (Stim patch, AR vision, linked creatures, vehicle rolls, device actors) by @dbyzero in #159 Full Changelog: v14.6.0...v14.7.0",
+      "publishedAt": "2027-01-01T16:31:06.000Z",
+      "categories": [],
+      "imageLookupAt": "2027-01-01T22:25:15.644Z",
+      "imageLookupStatus": "found",
+      "imageSource": "article",
+      "key": "url:https://github.com/VincentVk9373/sra2/releases/tag/v14.7.0",
+      "sourceId": "fvt-systeme-shadowrun-anarchy-ii",
+      "sourceName": "Système Shadowrun Anarchy II",
+      "observedAt": "2027-01-01T22:25:15.644Z",
+      "baseline": false,
+      "routes": [
+        {
+          "destinationId": "fvt",
+          "ruleId": "3841e20b-634f-4f72-8a7c-07381a54cb12",
+          "status": "preview",
+          "mode": "auto",
+          "deliveryStatus": "pending",
+          "deliveryReason": ""
+        }
+      ],
+      "imageValidation": {
+        "status": "verified",
+        "reason": "Format image reconnu",
+        "checkedAt": "2027-01-01T22:25:15.644Z"
+      }
+    },
     {
       "title": "Hermes Agent canary canary.20270101T064715Z-v1.1.2",
       "link": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2",
@@ -10460,9 +10492,9 @@
     }
   ],
   "summary": {
-    "checked": 4,
-    "newArticles": 0,
-    "stored": 336,
+    "checked": 9,
+    "newArticles": 1,
+    "stored": 337,
     "active": 17,
     "errors": 1
   }
