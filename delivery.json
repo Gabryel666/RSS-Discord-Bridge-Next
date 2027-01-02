@@ -304,8 +304,10 @@
           "checkedAt": "2027-01-02T08:59:40.932Z"
         }
       },
-      "status": "pending",
-      "attempts": 0
+      "status": "sending",
+      "attempts": 1,
+      "reason": "Envoi réservé.",
+      "updatedAt": "2027-01-02T09:00:13.188Z"
     }
   }
 }
