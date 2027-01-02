@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T08:59:40.932Z",
+  "updatedAt": "2027-01-02T14:45:26.324Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
@@ -10615,8 +10615,8 @@
     }
   ],
   "summary": {
-    "checked": 8,
-    "newArticles": 4,
+    "checked": 0,
+    "newArticles": 0,
     "stored": 341,
     "active": 17,
     "errors": 0
