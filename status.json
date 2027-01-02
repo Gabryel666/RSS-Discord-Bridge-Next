@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T14:45:26.324Z",
+  "updatedAt": "2027-01-02T16:09:51.912Z",
   "sources": {
     "fix": {
       "name": "Le Fix",
       "url": "https://lefix.di6dent.fr/feed",
-      "lastCheck": "2027-01-02T08:59:40.932Z",
-      "status": "ok",
+      "lastCheck": "2027-01-02T16:09:51.912Z",
+      "status": "error",
       "lastSuccess": "2027-01-02T08:59:40.932Z",
-      "error": null,
+      "error": "HTTP 415",
       "etag": "\"a6ceb49311ffc08db659a71cfb16026e\"",
       "lastModified": null,
       "feedTitle": "Le Fix",
       "itemCount": 10,
       "parserVersion": 3,
       "lastArticleAt": "2026-12-21T06:38:45.000Z",
-      "consecutiveErrors": 0,
-      "lastResult": "unchanged",
+      "consecutiveErrors": 1,
+      "lastResult": "error",
       "feedKeys": [
         "url:https://lefix.di6dent.fr/archives/muter-sans-rester-mute-linterview-de-lynkus/",
         "url:https://lefix.di6dent.fr/archives/participafix-du-samedi-19-decembre-2026/",
@@ -35,9 +35,9 @@
     "grog": {
       "name": "Le Grog",
       "url": "https://www.legrog.org/informations/syndication/accueil",
-      "lastCheck": "2027-01-02T08:59:40.932Z",
+      "lastCheck": "2027-01-02T16:09:51.912Z",
       "status": "ok",
-      "lastSuccess": "2027-01-02T08:59:40.932Z",
+      "lastSuccess": "2027-01-02T16:09:51.912Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -95,9 +95,9 @@
     "cellule": {
       "name": "La Cellule",
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSZik8DTUb6idR2t9easRBQ",
-      "lastCheck": "2027-01-02T08:59:40.932Z",
+      "lastCheck": "2027-01-02T16:09:51.912Z",
       "status": "ok",
-      "lastSuccess": "2027-01-02T08:59:40.932Z",
+      "lastSuccess": "2027-01-02T16:09:51.912Z",
       "error": null,
       "etag": null,
       "lastModified": null,
@@ -500,17 +500,17 @@
     "cee3b8eb-dd8d-470a-8f85-9f2a57b84d23": {
       "name": "Jeux gratuits",
       "url": "https://korben.info/jeux-gratuits/feed",
-      "lastCheck": "2027-01-02T08:59:40.932Z",
+      "lastCheck": "2027-01-02T16:09:51.912Z",
       "status": "ok",
       "parserVersion": 3,
-      "lastSuccess": "2027-01-02T08:59:40.932Z",
+      "lastSuccess": "2027-01-02T16:09:51.912Z",
       "error": null,
       "consecutiveErrors": 0,
       "lastResult": "updated",
       "etag": null,
-      "lastModified": "Sat, 02 Jan 2027 08:46:47 GMT",
+      "lastModified": "Sat, 02 Jan 2027 16:03:38 GMT",
       "feedTitle": "Jeux vidéo gratuits - Korben",
-      "itemCount": 17,
+      "itemCount": 16,
       "lastArticleAt": "2026-12-31T16:00:00.000Z",
       "feedKeys": [
         "url:https://korben.info/jeux-gratuits/mark-of-the-deep/",
@@ -519,7 +519,6 @@
         "url:https://korben.info/jeux-gratuits/courier-of-the-dead/",
         "url:https://korben.info/jeux-gratuits/pinlody-midnight-gold/",
         "url:https://korben.info/jeux-gratuits/wondering-heart/",
-        "url:https://korben.info/jeux-gratuits/annas-quest/",
         "url:https://korben.info/jeux-gratuits/assassin-at-crimson-keep/",
         "url:https://korben.info/jeux-gratuits/will-glow-the-wisp/",
         "url:https://korben.info/jeux-gratuits/easy-as-pi/",
@@ -531,7 +530,7 @@
         "url:https://korben.info/jeux-gratuits/gigabash/",
         "url:https://korben.info/jeux-gratuits/mysterious-house/"
       ],
-      "imageCount": 17,
+      "imageCount": 16,
       "resolvedFeedUrl": "https://korben.info/jeux-gratuits/feed"
     },
     "bb184bba-1aef-44eb-b955-3d3a92624a58": {
@@ -10615,10 +10614,10 @@
     }
   ],
   "summary": {
-    "checked": 0,
+    "checked": 4,
     "newArticles": 0,
     "stored": 341,
     "active": 17,
-    "errors": 0
+    "errors": 1
   }
 }
