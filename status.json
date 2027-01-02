@@ -717,15 +717,18 @@
           "ruleId": "713469d4-9b74-4b7b-a975-c6fd2ca69611",
           "status": "preview",
           "mode": "auto",
-          "deliveryStatus": "sending",
-          "deliveryReason": "Envoi réservé."
+          "deliveryStatus": "sent",
+          "deliveryReason": "Message accepté par Discord.",
+          "imageDelivery": "attached"
         }
       ],
       "imageValidation": {
         "status": "verified",
         "reason": "Format image reconnu",
         "checkedAt": "2027-01-02T08:59:40.932Z"
-      }
+      },
+      "imageWidth": 1200,
+      "imageHeight": 600
     },
     {
       "title": "rc.1-v1.1.3",
